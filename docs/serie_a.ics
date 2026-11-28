@@ -1820,28 +1820,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Parma @ Frosinone
+SUMMARY:⚽ Parma @ Frosinone (0-3)
 DTSTART:20261128T140000Z
 DTEND:20261128T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261128T204932Z
 UID:a4f83f4f164cacc1f9691c172cb9956b@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: Parma\nCircuit
- o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: scheduled
+ o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nRisultato: Frosinone 3 -
+  0 Parma\nStato: finished
 LOCATION:Stadio Benito Stirpe\, Frosinone
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Lazio @ Torino
+SUMMARY:⚽ Lazio @ Torino (2-1)
 DTSTART:20261128T170000Z
 DTEND:20261128T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261128T204932Z
 UID:5180257fcf29ddb62601bb325f74b91f@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Torino\nOspite: Lazio\nCircuito/A
- rena: Stadio Olimpico Grande Torino\nCittà: Torino\nStato: scheduled
+ rena: Stadio Olimpico Grande Torino\nCittà: Torino\nRisultato: Torino 1 -
+  2 Lazio\nStato: finished
 LOCATION:Stadio Olimpico Grande Torino\, Torino
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1851,13 +1853,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Genoa @ Internazionale
 DTSTART:20261128T194500Z
 DTEND:20261128T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261128T204932Z
 UID:53d43159abb6f7ae9e65cfcd54c42bdd@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Internazionale\nOspite: Genoa\nCi
- rcuito/Arena: San Siro\nCittà: Milano\nStato: scheduled
+ rcuito/Arena: San Siro\nCittà: Milano\nStato: live
 LOCATION:San Siro\, Milano
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
