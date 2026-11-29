@@ -1880,28 +1880,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Napoli @ Sassuolo
+SUMMARY:⚽ Napoli @ Sassuolo (0-0)
 DTSTART:20261129T140000Z
 DTEND:20261129T163000Z
-DTSTAMP:20261129T140149Z
+DTSTAMP:20261129T211252Z
 UID:725d5137ec35e26ee5e70b44b8c427ca@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Napoli\nCircuit
- o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: live
+ o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nRisultato: Sassuolo 0 - 0 N
+ apoli\nStato: finished
 LOCATION:Mapei Stadium\, Reggio Emilia
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Monza @ AS Roma
+SUMMARY:⚽ Monza @ AS Roma (0-4)
 DTSTART:20261129T170000Z
 DTEND:20261129T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261129T211252Z
 UID:2892d282e6afbaa267fd5e29bec26664@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AS Roma\nOspite: Monza\nCircuito/
- Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ Arena: Olimpico\nCittà: Roma\nRisultato: AS Roma 4 - 0 Monza\nStato: fini
+ shed
 LOCATION:Olimpico\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1911,13 +1913,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Juventus @ Como
 DTSTART:20261129T194500Z
 DTEND:20261129T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261129T211252Z
 UID:01a59719789ad366aabb66d4b24ebe4f@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Juventus\nCircuito/
- Arena: Giuseppe Sinigaglia\nCittà: Como\nStato: scheduled
+ Arena: Giuseppe Sinigaglia\nCittà: Como\nStato: live
 LOCATION:Giuseppe Sinigaglia\, Como
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

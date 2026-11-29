@@ -764,13 +764,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Miami Heat @ Cleveland Cavaliers
 DTSTART:20261129T203000Z
 DTEND:20261129T230000Z
-DTSTAMP:20261122T023122Z
+DTSTAMP:20261129T211239Z
 UID:077ebb4e98b9fb2a82904eb03588dcf0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: Miami He
- at\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: scheduled
+ at\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: live
 LOCATION:Rocket Arena\, Cleveland
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -778,13 +778,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Los Angeles Lakers @ Memphis Grizzlies
 DTSTART:20261129T210000Z
 DTEND:20261129T233000Z
-DTSTAMP:20261122T023122Z
+DTSTAMP:20261129T211239Z
 UID:1b5ce8625c4dfcebff3f6a2578fc6302@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: Los Angele
- s Lakers\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: scheduled
+ s Lakers\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: live
 LOCATION:FedExForum\, Memphis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -792,14 +792,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Boston Celtics @ San Antonio Spurs
 DTSTART:20261129T210000Z
 DTEND:20261129T233000Z
-DTSTAMP:20261122T023122Z
+DTSTAMP:20261129T211239Z
 UID:644f589c31b7ed4617dfe2f0a884cf73@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: San Antonio Spurs\nOspite: Boston Cel
- tics\nCircuito/Arena: Frost Bank Center\nCittà: San Antonio\nStato: sched
- uled
+ tics\nCircuito/Arena: Frost Bank Center\nCittà: San Antonio\nStato: live
 LOCATION:Frost Bank Center\, San Antonio
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
