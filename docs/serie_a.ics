@@ -1850,16 +1850,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Genoa @ Internazionale
+SUMMARY:⚽ Genoa @ Internazionale (0-4)
 DTSTART:20261128T194500Z
 DTEND:20261128T221500Z
-DTSTAMP:20261128T204932Z
+DTSTAMP:20261129T030956Z
 UID:53d43159abb6f7ae9e65cfcd54c42bdd@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Internazionale\nOspite: Genoa\nCi
- rcuito/Arena: San Siro\nCittà: Milano\nStato: live
+ rcuito/Arena: San Siro\nCittà: Milano\nRisultato: Internazionale 4 - 0 Ge
+ noa\nStato: finished
 LOCATION:San Siro\, Milano
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
