@@ -1865,14 +1865,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Fiorentina @ Udinese
+SUMMARY:⚽ Fiorentina @ Udinese (0-1)
 DTSTART:20261129T113000Z
 DTEND:20261129T140000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261129T140149Z
 UID:4156a792fed4f6eded6819dc63dbba5d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Udinese\nOspite: Fiorentina\nCirc
- uito/Arena: Stadio Friuli\nCittà: Udine\nStato: scheduled
+ uito/Arena: Stadio Friuli\nCittà: Udine\nRisultato: Udinese 1 - 0 Fiorent
+ ina\nStato: finished
 LOCATION:Stadio Friuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1882,13 +1883,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli @ Sassuolo
 DTSTART:20261129T140000Z
 DTEND:20261129T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261129T140149Z
 UID:725d5137ec35e26ee5e70b44b8c427ca@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Napoli\nCircuit
- o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: scheduled
+ o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: live
 LOCATION:Mapei Stadium\, Reggio Emilia
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

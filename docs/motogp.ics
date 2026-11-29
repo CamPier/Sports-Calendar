@@ -329,12 +329,12 @@ BEGIN:VEVENT
 SUMMARY:🏍 MOTUL GRAND PRIX OF VALENCIA
 DTSTART:20261129T130000Z
 DTEND:20261129T150000Z
-DTSTAMP:20261002T195650Z
+DTSTAMP:20261129T140151Z
 UID:eafc5c2ed4ed1f94395c7bd19470ca67@basketball-calendar.github.io
 COLOR:#CC0000
 DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF VALENCIA\nOspi
  te: Gara\nCircuito/Arena: Circuit Ricardo Tormo\nGiornata/Round: Round 22\
- nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+ nFase: MotoGP\, Moto2\, Moto3\nStato: finished
 LOCATION:Circuit Ricardo Tormo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

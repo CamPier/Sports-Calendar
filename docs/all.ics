@@ -716,45 +716,47 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Indiana Pacers @ Chicago Bulls
+SUMMARY:🏀 Indiana Pacers @ Chicago Bulls (107-108)
 DTSTART:20261129T010000Z
 DTEND:20261129T033000Z
-DTSTAMP:20261129T030959Z
+DTSTAMP:20261129T140151Z
 UID:a2ea41e33e1b47b319f62906e03337c5@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Indiana Pacers
- \nCircuito/Arena: United Center\nCittà: Chicago\nStato: live
+ \nCircuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bulls
+  108 - 107 Indiana Pacers\nStato: finished
 LOCATION:United Center\, Chicago
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Oklahoma City Thunder @ Milwaukee Bucks
+SUMMARY:🏀 Oklahoma City Thunder @ Milwaukee Bucks (111-119)
 DTSTART:20261129T010000Z
 DTEND:20261129T033000Z
-DTSTAMP:20261129T030959Z
+DTSTAMP:20261129T140151Z
 UID:28b3280f9aeb24b9c0c1bed2aae9e671@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: Oklahoma Cit
- y Thunder\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nStato: live
+ y Thunder\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nRisultato: Mil
+ waukee Bucks 119 - 111 Oklahoma City Thunder\nStato: finished
 LOCATION:Fiserv Forum\, Milwaukee
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Houston Rockets
+SUMMARY:🏀 Philadelphia 76ers @ Houston Rockets (93-131)
 DTSTART:20261129T013000Z
 DTEND:20261129T040000Z
-DTSTAMP:20261129T030959Z
+DTSTAMP:20261129T140151Z
 UID:d6a557fa3c372fc1f1ead044a97775be@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Houston Rockets\nOspite: Philadelphia
-  76ers\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nStato: l
- ive
+  76ers\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nRisultat
+ o: Houston Rockets 131 - 93 Philadelphia 76ers\nStato: finished
 LOCATION:Toyota Center (Houston)\, Houston
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -16263,14 +16265,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Fiorentina @ Udinese
+SUMMARY:⚽ Fiorentina @ Udinese (0-1)
 DTSTART:20261129T113000Z
 DTEND:20261129T140000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261129T140151Z
 UID:4156a792fed4f6eded6819dc63dbba5d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Udinese\nOspite: Fiorentina\nCirc
- uito/Arena: Stadio Friuli\nCittà: Udine\nStato: scheduled
+ uito/Arena: Stadio Friuli\nCittà: Udine\nRisultato: Udinese 1 - 0 Fiorent
+ ina\nStato: finished
 LOCATION:Stadio Friuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -16280,13 +16283,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Napoli @ Sassuolo
 DTSTART:20261129T140000Z
 DTEND:20261129T163000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261129T140151Z
 UID:725d5137ec35e26ee5e70b44b8c427ca@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Napoli\nCircuit
- o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: scheduled
+ o/Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: live
 LOCATION:Mapei Stadium\, Reggio Emilia
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
@@ -23703,12 +23706,12 @@ BEGIN:VEVENT
 SUMMARY:🏍 MOTUL GRAND PRIX OF VALENCIA
 DTSTART:20261129T130000Z
 DTEND:20261129T150000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261129T140151Z
 UID:eafc5c2ed4ed1f94395c7bd19470ca67@basketball-calendar.github.io
 COLOR:#CC0000
 DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF VALENCIA\nOspi
  te: Gara\nCircuito/Arena: Circuit Ricardo Tormo\nGiornata/Round: Round 22\
- nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+ nFase: MotoGP\, Moto2\, Moto3\nStato: finished
 LOCATION:Circuit Ricardo Tormo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
