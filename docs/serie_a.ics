@@ -1910,16 +1910,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Juventus @ Como
+SUMMARY:⚽ Juventus @ Como (0-3)
 DTSTART:20261129T194500Z
 DTEND:20261129T221500Z
-DTSTAMP:20261129T211252Z
+DTSTAMP:20261130T033845Z
 UID:01a59719789ad366aabb66d4b24ebe4f@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Juventus\nCircuito/
- Arena: Giuseppe Sinigaglia\nCittà: Como\nStato: live
+ Arena: Giuseppe Sinigaglia\nCittà: Como\nRisultato: Como 3 - 0 Juventus\n
+ Stato: finished
 LOCATION:Giuseppe Sinigaglia\, Como
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
