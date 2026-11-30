@@ -776,31 +776,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 LA Clippers @ Golden State Warriors
+SUMMARY:🏀 LA Clippers @ Golden State Warriors (103-105)
 DTSTART:20261130T013000Z
 DTEND:20261130T040000Z
-DTSTAMP:20261130T033833Z
+DTSTAMP:20261130T164309Z
 UID:946ddd68097fd84fcc4c3032802b8c73@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: LA Cli
- ppers\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: live
+ ppers\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRisultato: Gol
+ den State Warriors 105 - 103 LA Clippers\nStato: finished
 LOCATION:Chase Center\, San Francisco
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ Sacramento Kings
+SUMMARY:🏀 Minnesota Timberwolves @ Sacramento Kings (116-98)
 DTSTART:20261130T020000Z
 DTEND:20261130T043000Z
-DTSTAMP:20261130T033833Z
+DTSTAMP:20261130T164309Z
 UID:7b1c9cc148de6cba605d144122bc02a9@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Minnesota T
- imberwolves\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: l
- ive
+ imberwolves\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultat
+ o: Sacramento Kings 98 - 116 Minnesota Timberwolves\nStato: finished
 LOCATION:Golden 1 Center\, Sacramento
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
