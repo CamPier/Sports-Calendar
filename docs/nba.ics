@@ -821,17 +821,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 New Orleans Pelicans @ Sacramento Kings
+SUMMARY:🏀 New Orleans Pelicans @ Sacramento Kings (113-105)
 DTSTART:20261201T030000Z
 DTEND:20261201T053000Z
-DTSTAMP:20261201T034136Z
+DTSTAMP:20261201T110638Z
 UID:e5883ec5f35c1a3ef2c424b0b2e105e0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: New Orleans
-  Pelicans\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: liv
- e
+  Pelicans\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultato:
+  Sacramento Kings 105 - 113 New Orleans Pelicans\nStato: finished
 LOCATION:Golden 1 Center\, Sacramento
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
