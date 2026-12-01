@@ -1925,28 +1925,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Atalanta @ Lecce
+SUMMARY:⚽ Atalanta @ Lecce (2-1)
 DTSTART:20261130T173000Z
 DTEND:20261130T200000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261201T034147Z
 UID:44a585b5c827d5ce272f4a20a8838ce9@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Atalanta\nCircuito
- /Arena: Via Del Mare\nCittà: Lecce\nStato: scheduled
+ /Arena: Via Del Mare\nCittà: Lecce\nRisultato: Lecce 1 - 2 Atalanta\nStat
+ o: finished
 LOCATION:Via Del Mare\, Lecce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ AC Milan @ Cagliari
+SUMMARY:⚽ AC Milan @ Cagliari (1-0)
 DTSTART:20261130T194500Z
 DTEND:20261130T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261201T034147Z
 UID:cdc1c798203fba4321cd952ffc5705f5@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Cagliari\nOspite: AC Milan\nCircu
- ito/Arena: Unipol Domus\nCittà: Cagliari\nStato: scheduled
+ ito/Arena: Unipol Domus\nCittà: Cagliari\nRisultato: Cagliari 0 - 1 AC Mi
+ lan\nStato: finished
 LOCATION:Unipol Domus\, Cagliari
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
