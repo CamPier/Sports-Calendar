@@ -4764,30 +4764,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Paris Basketball @ FC Bayern Munich
+SUMMARY:🇪🇺 Paris Basketball @ FC Bayern Munich (87-77)
 DTSTART:20261203T190000Z
 DTEND:20261203T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261203T214235Z
 UID:f5e96bbffff7a74bc8a2e1584f6e93a2@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Bayern Munich\nOspite: Pari
  s Basketball\nCircuito/Arena: SAP GARDEN\nGiornata/Round: 15\nFase: Group 
- Regular Season\nStato: scheduled
+ Regular Season\nRisultato: FC Bayern Munich 77 - 87 Paris Basketball\nStat
+ o: finished
 LOCATION:SAP GARDEN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Armani Olimpia Milan @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 Armani Olimpia Milan @ Hapoel IBI Tel Aviv (83-74)
 DTSTART:20261203T184500Z
 DTEND:20261203T211500Z
-DTSTAMP:20261029T185410Z
+DTSTAMP:20261203T214235Z
 UID:ba719eda0167636f4eb66bff88f7ce10@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: A
  rmani Olimpia Milan\nCircuito/Arena: ARENA BOTEVGRAD\nGiornata/Round: 15\n
- Fase: Group Regular Season\nStato: scheduled
+ Fase: Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 74 - 83 Armani 
+ Olimpia Milan\nStato: finished
 LOCATION:ARENA BOTEVGRAD
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4795,31 +4797,33 @@ X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Fenerbahce Tarfin Is
- tanbul
+ tanbul (85-95)
 DTSTART:20261203T174500Z
 DTEND:20261203T201500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261203T214235Z
 UID:f9de5a4b0a756e4e794994e6f11844b7@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Crvena Zvezda Meridianbet Belgrade\nCircuito/Arena: ULKER SPORTS AND
-  EVENT HALL\nGiornata/Round: 15\nFase: Group Regular Season\nStato: schedu
- led
+  EVENT HALL\nGiornata/Round: 15\nFase: Group Regular Season\nRisultato: Fe
+ nerbahce Tarfin Istanbul 95 - 85 Crvena Zvezda Meridianbet Belgrade\nStato
+ : finished
 LOCATION:ULKER SPORTS AND EVENT HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Valencia Basket @ Anadolu Efes Istanbul
+SUMMARY:🇪🇺 Valencia Basket @ Anadolu Efes Istanbul (79-78)
 DTSTART:20261203T173000Z
 DTEND:20261203T200000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261203T214235Z
 UID:67b43e5f0a93b8ad0b6556d175838ce9@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Anadolu Efes Istanbul\nOspite:
   Valencia Basket\nCircuito/Arena: TURKCELL BASKETBALL DEVELOPMENT CENTER\n
- Giornata/Round: 15\nFase: Group Regular Season\nStato: scheduled
+ Giornata/Round: 15\nFase: Group Regular Season\nRisultato: Anadolu Efes Is
+ tanbul 78 - 79 Valencia Basket\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
