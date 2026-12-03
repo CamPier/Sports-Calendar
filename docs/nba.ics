@@ -897,16 +897,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ LA Clippers
+SUMMARY:🏀 Minnesota Timberwolves @ LA Clippers (124-122)
 DTSTART:20261203T033000Z
 DTEND:20261203T060000Z
-DTSTAMP:20261203T044538Z
+DTSTAMP:20261203T154444Z
 UID:cebe9228025b48bf0234273870009ca4@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Minnesota Timber
- wolves\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: live
+ wolves\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clip
+ pers 122 - 124 Minnesota Timberwolves\nStato: finished
 LOCATION:Intuit Dome\, Inglewood
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
