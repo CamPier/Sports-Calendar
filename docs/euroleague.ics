@@ -3531,45 +3531,48 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Virtus Bologna
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Virtus Bologna (89-83)
 DTSTART:20261203T200000Z
 DTEND:20261203T223000Z
-DTSTAMP:20261029T185355Z
+DTSTAMP:20261204T054918Z
 UID:a534d76ffebdcab7790e296ff830c095@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Partiz
  an Mozzart Bet Belgrade\nCircuito/Arena: PALADOZZA\nGiornata/Round: 15\nFa
- se: Group Regular Season\nStato: scheduled
+ se: Group Regular Season\nRisultato: Virtus Bologna 83 - 89 Partizan Mozza
+ rt Bet Belgrade\nStato: finished
 LOCATION:PALADOZZA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Kosner Baskonia Vitoria-Gasteiz
+SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Kosner Baskonia Vitoria-Gasteiz 
+ (64-89)
 DTSTART:20261203T200000Z
 DTEND:20261203T223000Z
-DTSTAMP:20261123T154811Z
+DTSTAMP:20261204T054918Z
 UID:ac133d0f017130fad45768e5aa094192@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Kosner Baskonia Vitoria-Gastei
  z\nOspite: Maccabi Rapyd Tel Aviv\nCircuito/Arena: BUESA ARENA\nGiornata/R
- ound: 15\nFase: Group Regular Season\nStato: scheduled
+ ound: 15\nFase: Group Regular Season\nRisultato: Kosner Baskonia Vitoria-G
+ asteiz 89 - 64 Maccabi Rapyd Tel Aviv\nStato: finished
 LOCATION:BUESA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ Real Madrid
+SUMMARY:🇪🇺 FC Barcelona @ Real Madrid (77-89)
 DTSTART:20261203T194500Z
 DTEND:20261203T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261204T054918Z
 UID:db4ef098d288816b911e43a90995dcf1@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Real Madrid\nOspite: FC Barcel
  ona\nCircuito/Arena: MOVISTAR ARENA\nGiornata/Round: 15\nFase: Group Regul
- ar Season\nStato: scheduled
+ ar Season\nRisultato: Real Madrid 89 - 77 FC Barcelona\nStato: finished
 LOCATION:MOVISTAR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
