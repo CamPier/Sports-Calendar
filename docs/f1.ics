@@ -1356,12 +1356,12 @@ BEGIN:VEVENT
 SUMMARY:🏎 FP2 — Abu Dhabi Grand Prix
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261128T204933Z
+DTSTAMP:20261204T212547Z
 UID:76c27cdde910acf19c4ccd0b31eb4a40@basketball-calendar.github.io
 COLOR:#E10600
 DESCRIPTION:Competizione: F1\nCasa: Abu Dhabi Grand Prix\nOspite: 🏎 FP2
  \nCircuito/Arena: Yas Marina Circuit\nCittà: Abu Dhabi\, UAE\nGiornata/Ro
- und: Round 23\nFase: SecondPractice\nStato: scheduled
+ und: Round 23\nFase: SecondPractice\nStato: finished
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

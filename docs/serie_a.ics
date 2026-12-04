@@ -1958,13 +1958,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ AS Roma @ Bologna
 DTSTART:20261204T194500Z
 DTEND:20261204T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261204T212545Z
 UID:d4ad7061689e360b087d3d1f4402aef7@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Bologna\nOspite: AS Roma\nCircuit
- o/Arena: Renato Dall'Ara\nCittà: Bologna\nStato: scheduled
+ o/Arena: Renato Dall'Ara\nCittà: Bologna\nStato: live
 LOCATION:Renato Dall'Ara\, Bologna
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

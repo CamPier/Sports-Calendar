@@ -1505,6 +1505,21 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🇮🇹 Pallacanestro Trieste @ Maxima Roma
+DTSTART:20261220T110000Z
+DTEND:20261220T133000Z
+DTSTAMP:20261204T212543Z
+UID:60d9216c4187b8b2e866d840251c7579@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Pallacanestro Tr
+ ieste\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Roun
+ d: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Palazzetto dello Sport\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🇮🇹 Armani Olimpia Milano @ Umana Reyer Venezia
 DTSTART:20261220T150000Z
 DTEND:20261220T173000Z
@@ -1516,21 +1531,6 @@ DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Armani O
  ata/Round: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sc
  heduled
 LOCATION:Palasport Taliercio\, Venezia
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Pallacanestro Trieste @ Maxima Roma
-DTSTART:20261220T160000Z
-DTEND:20261220T183000Z
-DTSTAMP:20261116T132754Z
-UID:60d9216c4187b8b2e866d840251c7579@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Pallacanestro Tr
- ieste\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Roun
- d: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
-LOCATION:Palazzetto dello Sport\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751

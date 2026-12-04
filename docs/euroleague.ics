@@ -2488,21 +2488,6 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Bayern Munich @ Maccabi Rapyd Tel Aviv
-DTSTART:20270112T193000Z
-DTEND:20270112T220000Z
-DTSTAMP:20261105T125944Z
-UID:4f9a3a71343d368f86894b24ed12ebc5@basketball-calendar.github.io
-COLOR:#003DA5
-DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
- : FC Bayern Munich\nCircuito/Arena: SPYROS KYPRIANOU ATHLETIC CENTER\nGior
- nata/Round: 22\nFase: Group Regular Season\nStato: scheduled
-LOCATION:SPYROS KYPRIANOU ATHLETIC CENTER
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#003DA5
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🇪🇺 Valencia Basket @ Panathinaikos AKTOR Athens
 DTSTART:20270112T191500Z
 DTEND:20270112T214500Z
@@ -2513,6 +2498,21 @@ DESCRIPTION:Competizione: EuroLeague\nCasa: Panathinaikos AKTOR Athens\nOs
  pite: Valencia Basket\nCircuito/Arena: TELEKOM CENTER ATHENS\nGiornata/Rou
  nd: 22\nFase: Group Regular Season\nStato: scheduled
 LOCATION:TELEKOM CENTER ATHENS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#003DA5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇪🇺 FC Bayern Munich @ Maccabi Rapyd Tel Aviv
+DTSTART:20270112T190500Z
+DTEND:20270112T213500Z
+DTSTAMP:20261204T212538Z
+UID:4f9a3a71343d368f86894b24ed12ebc5@basketball-calendar.github.io
+COLOR:#003DA5
+DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
+ : FC Bayern Munich\nCircuito/Arena: SPYROS KYPRIANOU ATHLETIC CENTER\nGior
+ nata/Round: 22\nFase: Group Regular Season\nStato: scheduled
+LOCATION:SPYROS KYPRIANOU ATHLETIC CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2701,9 +2701,9 @@ X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Maccabi Rapyd Tel Aviv
-DTSTART:20270107T170000Z
-DTEND:20270107T193000Z
-DTSTAMP:20261105T125944Z
+DTSTART:20270107T172000Z
+DTEND:20270107T195000Z
+DTSTAMP:20261204T212538Z
 UID:4c4dc566669f2c383408c21bcf8474ec@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
@@ -3338,13 +3338,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 FC Barcelona @ Partizan Mozzart Bet Belgrade
 DTSTART:20261211T194500Z
 DTEND:20261211T221500Z
-DTSTAMP:20261023T174828Z
+DTSTAMP:20261204T212538Z
 UID:ef0b7aa756a1f0362dbb3201a06834b3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Partizan Mozzart Bet Belgrade\
- nOspite: FC Barcelona\nCircuito/Arena: BELGRADE ARENA\nGiornata/Round: 16\
- nFase: Group Regular Season\nStato: scheduled
-LOCATION:BELGRADE ARENA
+ nOspite: FC Barcelona\nCircuito/Arena: ALEKSANDAR NIKOLIC HALL\nGiornata/R
+ ound: 16\nFase: Group Regular Season\nStato: scheduled
+LOCATION:ALEKSANDAR NIKOLIC HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3443,13 +3443,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Hapoel IBI Tel Aviv
 DTSTART:20261210T184500Z
 DTEND:20261210T211500Z
-DTSTAMP:20261204T111105Z
+DTSTAMP:20261204T212538Z
 UID:a5629847257df69881a18374c0617021@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: L
- DLC ASVEL Villeurbanne\nCircuito/Arena: ARENA BOTEVGRAD\nGiornata/Round: 1
- 6\nFase: Group Regular Season\nStato: scheduled
-LOCATION:ARENA BOTEVGRAD
+ DLC ASVEL Villeurbanne\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/Round: 
+ 16\nFase: Group Regular Season\nStato: scheduled
+LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3500,31 +3500,33 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Dubai Basketball @ Zalgiris Kaunas
+SUMMARY:🇪🇺 Dubai Basketball @ Zalgiris Kaunas (109-90)
 DTSTART:20261204T180000Z
 DTEND:20261204T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261204T212538Z
 UID:ef48b35b344610561535f14885594036@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Zalgiris Kaunas\nOspite: Dubai
   Basketball\nCircuito/Arena: ZALGIRIO ARENA\nGiornata/Round: 15\nFase: Gro
- up Regular Season\nStato: scheduled
+ up Regular Season\nRisultato: Zalgiris Kaunas 90 - 109 Dubai Basketball\nS
+ tato: finished
 LOCATION:ZALGIRIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Besiktas Fuzul Istanbul
+SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Besiktas Fuzul Istanbul (84-
+ 72)
 DTSTART:20261204T170000Z
 DTEND:20261204T193000Z
-DTSTAMP:20261120T135445Z
+DTSTAMP:20261204T212538Z
 UID:417dfdcdedb5c6e50e98c59563597948@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Besiktas Fuzul Istanbul\nOspit
  e: Panathinaikos AKTOR Athens\nCircuito/Arena: TURKCELL BASKETBALL DEVELOP
- MENT CENTER\nGiornata/Round: 15\nFase: Group Regular Season\nStato: schedu
- led
+ MENT CENTER\nGiornata/Round: 15\nFase: Group Regular Season\nRisultato: Be
+ siktas Fuzul Istanbul 72 - 84 Panathinaikos AKTOR Athens\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
