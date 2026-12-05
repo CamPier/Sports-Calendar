@@ -1371,12 +1371,12 @@ BEGIN:VEVENT
 SUMMARY:🏎 FP3 — Abu Dhabi Grand Prix
 DTSTART:20261205T103000Z
 DTEND:20261205T113000Z
-DTSTAMP:20261128T204933Z
+DTSTAMP:20261205T140731Z
 UID:387c82d69a26aef53d7eba5b421ce47c@basketball-calendar.github.io
 COLOR:#E10600
 DESCRIPTION:Competizione: F1\nCasa: Abu Dhabi Grand Prix\nOspite: 🏎 FP3
  \nCircuito/Arena: Yas Marina Circuit\nCittà: Abu Dhabi\, UAE\nGiornata/Ro
- und: Round 23\nFase: ThirdPractice\nStato: scheduled
+ und: Round 23\nFase: ThirdPractice\nStato: finished
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1386,12 +1386,12 @@ BEGIN:VEVENT
 SUMMARY:🏎 Qualifiche — Abu Dhabi Grand Prix
 DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
-DTSTAMP:20261128T204933Z
+DTSTAMP:20261205T140731Z
 UID:fb7deb8bbb33ab6b70baafc183a0f994@basketball-calendar.github.io
 COLOR:#E10600
 DESCRIPTION:Competizione: F1\nCasa: Abu Dhabi Grand Prix\nOspite: 🏎 Qua
  lifiche\nCircuito/Arena: Yas Marina Circuit\nCittà: Abu Dhabi\, UAE\nGior
- nata/Round: Round 23\nFase: Qualifying\nStato: scheduled
+ nata/Round: Round 23\nFase: Qualifying\nStato: finished
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

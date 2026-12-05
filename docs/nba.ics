@@ -851,17 +851,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks
+SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks (129-122)
 DTSTART:20261205T023000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261205T034441Z
+DTSTAMP:20261205T140714Z
 UID:e256040cf8701d9920d04eac8eaa9e23@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: San Antonio
-  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: l
- ive
+  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultat
+ o: Dallas Mavericks 122 - 129 San Antonio Spurs\nStato: finished
 LOCATION:American Airlines Center\, Dallas
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT

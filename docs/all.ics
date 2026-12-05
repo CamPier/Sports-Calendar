@@ -851,17 +851,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks
+SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks (129-122)
 DTSTART:20261205T023000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261205T034458Z
+DTSTAMP:20261205T140733Z
 UID:e256040cf8701d9920d04eac8eaa9e23@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: San Antonio
-  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: l
- ive
+  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultat
+ o: Dallas Mavericks 122 - 129 San Antonio Spurs\nStato: finished
 LOCATION:American Airlines Center\, Dallas
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -16206,13 +16206,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Como @ Monza
 DTSTART:20261205T140000Z
 DTEND:20261205T163000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261205T140733Z
 UID:2bd438140c9cc34013050d9d63f527fc@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Monza\nOspite: Como\nCircuito/Are
- na: U-Power Stadium\nCittà: Monza\nStato: scheduled
+ na: U-Power Stadium\nCittà: Monza\nStato: live
 LOCATION:U-Power Stadium\, Monza
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
@@ -23198,12 +23198,12 @@ BEGIN:VEVENT
 SUMMARY:🏎 FP3 — Abu Dhabi Grand Prix
 DTSTART:20261205T103000Z
 DTEND:20261205T113000Z
-DTSTAMP:20261128T204935Z
+DTSTAMP:20261205T140733Z
 UID:387c82d69a26aef53d7eba5b421ce47c@basketball-calendar.github.io
 COLOR:#E10600
 DESCRIPTION:Competizione: F1\nCasa: Abu Dhabi Grand Prix\nOspite: 🏎 FP3
  \nCircuito/Arena: Yas Marina Circuit\nCittà: Abu Dhabi\, UAE\nGiornata/Ro
- und: Round 23\nFase: ThirdPractice\nStato: scheduled
+ und: Round 23\nFase: ThirdPractice\nStato: finished
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -23213,12 +23213,12 @@ BEGIN:VEVENT
 SUMMARY:🏎 Qualifiche — Abu Dhabi Grand Prix
 DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
-DTSTAMP:20261128T204935Z
+DTSTAMP:20261205T140733Z
 UID:fb7deb8bbb33ab6b70baafc183a0f994@basketball-calendar.github.io
 COLOR:#E10600
 DESCRIPTION:Competizione: F1\nCasa: Abu Dhabi Grand Prix\nOspite: 🏎 Qua
  lifiche\nCircuito/Arena: Yas Marina Circuit\nCittà: Abu Dhabi\, UAE\nGior
- nata/Round: Round 23\nFase: Qualifying\nStato: scheduled
+ nata/Round: Round 23\nFase: Qualifying\nStato: finished
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
