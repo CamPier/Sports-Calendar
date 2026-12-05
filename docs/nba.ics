@@ -836,14 +836,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Atlanta Hawks
+SUMMARY:🏀 Philadelphia 76ers @ Atlanta Hawks (98-107)
 DTSTART:20261205T000000Z
 DTEND:20261205T023000Z
-DTSTAMP:20261128T135925Z
+DTSTAMP:20261205T034441Z
 UID:20ed1f8562839d0d3a0d028219e5edca@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Philadelphia 7
- 6ers\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+ 6ers\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atlant
+ a Hawks 107 - 98 Philadelphia 76ers\nStato: finished
 LOCATION:State Farm Arena\, Atlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -853,14 +854,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ Dallas Mavericks
 DTSTART:20261205T023000Z
 DTEND:20261205T050000Z
-DTSTAMP:20261128T135925Z
+DTSTAMP:20261205T034441Z
 UID:e256040cf8701d9920d04eac8eaa9e23@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: San Antonio
-  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: s
- cheduled
+  Spurs\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: l
+ ive
 LOCATION:American Airlines Center\, Dallas
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1215,6 +1216,20 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 Milwaukee Bucks @ Memphis Grizzlies
+DTSTART:20261212T220000Z
+DTEND:20261213T003000Z
+DTSTAMP:20261205T034441Z
+UID:3f673c344a65efab31a468444b905083@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: Milwaukee 
+ Bucks\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: scheduled
+LOCATION:FedExForum\, Memphis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 TBD @ TBD
 DTSTART:20261208T050000Z
 DTEND:20261208T073000Z
@@ -1234,6 +1249,20 @@ DTSTAMP:20261201T034136Z
 UID:06c2b395cf3f7fa8a6ea105a246f9393@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nOspite: TBD\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 TBD @ TBD
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+DTSTAMP:20261205T034441Z
+UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nOspite: TBD\nCircuito/Arena: Hinkle Fieldho
+ use\nCittà: Indianapolis\nStato: scheduled
+LOCATION:Hinkle Fieldhouse\, Indianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A

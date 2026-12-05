@@ -3485,15 +3485,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Olympiacos Piraeus
+SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Olympiacos Piraeus (81-97)
 DTSTART:20261204T191500Z
 DTEND:20261204T214500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261205T034443Z
 UID:cbcf2141441db3f0f398391b9cab008d@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Olympiacos Piraeus\nOspite: LD
  LC ASVEL Villeurbanne\nCircuito/Arena: SUNEL ARENA\nGiornata/Round: 15\nFa
- se: Group Regular Season\nStato: scheduled
+ se: Group Regular Season\nRisultato: Olympiacos Piraeus 97 - 81 LDLC ASVEL
+  Villeurbanne\nStato: finished
 LOCATION:SUNEL ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
