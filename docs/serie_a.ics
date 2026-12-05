@@ -1970,29 +1970,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Como @ Monza
+SUMMARY:⚽ Como @ Monza (0-2)
 DTSTART:20261205T140000Z
 DTEND:20261205T163000Z
-DTSTAMP:20261205T140729Z
+DTSTAMP:20261205T211307Z
 UID:2bd438140c9cc34013050d9d63f527fc@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Monza\nOspite: Como\nCircuito/Are
- na: U-Power Stadium\nCittà: Monza\nStato: live
+ na: U-Power Stadium\nCittà: Monza\nRisultato: Monza 2 - 0 Como\nStato: fi
+ nished
 LOCATION:U-Power Stadium\, Monza
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Internazionale @ Frosinone
+SUMMARY:⚽ Internazionale @ Frosinone (4-4)
 DTSTART:20261205T170000Z
 DTEND:20261205T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261205T211307Z
 UID:e2e35f448fbcfd11ed17487e8081dd49@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: Internazionale
- \nCircuito/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: schedule
- d
+ \nCircuito/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nRisultato: Fros
+ inone 4 - 4 Internazionale\nStato: finished
 LOCATION:Stadio Benito Stirpe\, Frosinone
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2002,13 +2003,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lecce @ Napoli
 DTSTART:20261205T194500Z
 DTEND:20261205T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261205T211307Z
 UID:92fb07965e207e624d89938c7d33e141@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Napoli\nOspite: Lecce\nCircuito/A
- rena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: scheduled
+ rena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: live
 LOCATION:Stadio Diego Armando Maradona\, Napoli
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

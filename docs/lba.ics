@@ -1194,16 +1194,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Bertram Derthona Tortona @ Umana Reyer Venezia
+SUMMARY:🇮🇹 Bertram Derthona Tortona @ Umana Reyer Venezia (73-92)
 DTSTART:20261205T183000Z
 DTEND:20261205T210000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261205T211306Z
 UID:1c1a55724692738a0612ab7417a2cac2@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Bertram 
  Derthona Tortona\nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGi
- ornata/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nStato:
-  scheduled
+ ornata/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRisult
+ ato: Umana Reyer Venezia 92 - 73 Bertram Derthona Tortona\nStato: finished
 LOCATION:Palasport Taliercio\, Venezia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
