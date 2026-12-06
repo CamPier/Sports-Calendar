@@ -2000,16 +2000,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Lecce @ Napoli
+SUMMARY:⚽ Lecce @ Napoli (1-0)
 DTSTART:20261205T194500Z
 DTEND:20261205T221500Z
-DTSTAMP:20261205T211307Z
+DTSTAMP:20261206T032404Z
 UID:92fb07965e207e624d89938c7d33e141@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Napoli\nOspite: Lecce\nCircuito/A
- rena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: live
+ rena: Stadio Diego Armando Maradona\nCittà: Napoli\nRisultato: Napoli 0 -
+  1 Lecce\nStato: finished
 LOCATION:Stadio Diego Armando Maradona\, Napoli
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
