@@ -1210,15 +1210,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Tezenis Verona @ Napoli Basketball
+SUMMARY:🇮🇹 Tezenis Verona @ Napoli Basketball (90-93)
 DTSTART:20261206T110000Z
 DTEND:20261206T133000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T141622Z
 UID:4113f73e4098ce8105b3706fe795f18c@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Tezenis Ve
  rona\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Round: 10� 
- Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Napoli Basketba
+ ll 93 - 90 Tezenis Verona\nStato: finished
 LOCATION:Alcott Arena\, Napoli
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

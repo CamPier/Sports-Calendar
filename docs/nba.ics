@@ -686,16 +686,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Memphis Grizzlies @ Portland Trail Blazers
+SUMMARY:🏀 Memphis Grizzlies @ Portland Trail Blazers (102-88)
 DTSTART:20261206T030000Z
 DTEND:20261206T053000Z
-DTSTAMP:20261206T032349Z
+DTSTAMP:20261206T141614Z
 UID:183d141c1c775e1862d6aa7f8ad9739a@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Memph
- is Grizzlies\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
+ is Grizzlies\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Po
+ rtland Trail Blazers 88 - 102 Memphis Grizzlies\nStato: finished
 LOCATION:Moda Center\, Portland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -861,9 +862,9 @@ X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏀 Boston Celtics @ Atlanta Hawks
-DTSTART:20261208T050000Z
-DTEND:20261208T073000Z
-DTSTAMP:20261206T032349Z
+DTSTART:20261209T000000Z
+DTEND:20261209T023000Z
+DTSTAMP:20261206T141614Z
 UID:3ee78d4056efe19a69e206b36849f29b@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Boston Celtics
@@ -874,14 +875,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ TBD
-DTSTART:20261208T050000Z
-DTEND:20261208T073000Z
-DTSTAMP:20261206T032349Z
+SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies
+DTSTART:20261209T023000Z
+DTEND:20261209T050000Z
+DTSTAMP:20261206T141614Z
 UID:06c2b395cf3f7fa8a6ea105a246f9393@basketball-calendar.github.io
 COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: TBD\nOspite: San Antonio Spurs\nStato
- : scheduled
+DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: San Antoni
+ o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: scheduled
+LOCATION:FedExForum\, Memphis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -984,6 +986,21 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: Toronto Rapt
  ors\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nStato: scheduled
 LOCATION:Fiserv Forum\, Milwaukee
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Portland Trail Blazers @ Dallas Mavericks
+DTSTART:20261211T010000Z
+DTEND:20261211T033000Z
+DTSTAMP:20261206T141614Z
+UID:1361b4f1aa9e32cee2e67d64a1d611a0@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Portland Tr
+ ail Blazers\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nSta
+ to: scheduled
+LOCATION:American Airlines Center\, Dallas
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A

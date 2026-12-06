@@ -2015,14 +2015,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Torino @ Genoa
+SUMMARY:⚽ Torino @ Genoa (2-2)
 DTSTART:20261206T113000Z
 DTEND:20261206T140000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261206T141623Z
 UID:c404e23ed4227c4a30650f26e0a83f20@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Torino\nCircuito/A
- rena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
+ rena: Stadio Luigi Ferraris\nCittà: Genova\nRisultato: Genoa 2 - 2 Torino
+ \nStato: finished
 LOCATION:Stadio Luigi Ferraris\, Genova
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2032,13 +2033,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Atalanta @ Lazio
 DTSTART:20261206T140000Z
 DTEND:20261206T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261206T141623Z
 UID:60a336b76fd82b1a96dec14de6f27d53@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lazio\nOspite: Atalanta\nCircuito
- /Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ /Arena: Olimpico\nCittà: Roma\nStato: live
 LOCATION:Olimpico\, Roma
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
