@@ -2030,28 +2030,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Atalanta @ Lazio
+SUMMARY:⚽ Atalanta @ Lazio (2-2)
 DTSTART:20261206T140000Z
 DTEND:20261206T163000Z
-DTSTAMP:20261206T141623Z
+DTSTAMP:20261206T210949Z
 UID:60a336b76fd82b1a96dec14de6f27d53@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lazio\nOspite: Atalanta\nCircuito
- /Arena: Olimpico\nCittà: Roma\nStato: live
+ /Arena: Olimpico\nCittà: Roma\nRisultato: Lazio 2 - 2 Atalanta\nStato: fi
+ nished
 LOCATION:Olimpico\, Roma
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Udinese @ Juventus
+SUMMARY:⚽ Udinese @ Juventus (0-4)
 DTSTART:20261206T170000Z
 DTEND:20261206T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261206T210949Z
 UID:caeb06af43e9a0c01d4689f3a83b2d65@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Udinese\nCircui
- to/Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
+ to/Arena: Allianz Stadium\nCittà: Torino\nRisultato: Juventus 4 - 0 Udine
+ se\nStato: finished
 LOCATION:Allianz Stadium\, Torino
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2061,13 +2063,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Parma @ AC Milan
 DTSTART:20261206T194500Z
 DTEND:20261206T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261206T210949Z
 UID:282ec161b1c390fb9e7117e52166a400@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Parma\nCircuito
- /Arena: San Siro\nCittà: Milano\nStato: scheduled
+ /Arena: San Siro\nCittà: Milano\nStato: live
 LOCATION:San Siro\, Milano
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

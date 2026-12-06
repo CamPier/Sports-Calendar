@@ -704,14 +704,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Phoenix Suns @ Houston Rockets
 DTSTART:20261206T203000Z
 DTEND:20261206T230000Z
-DTSTAMP:20261129T030943Z
+DTSTAMP:20261206T210937Z
 UID:b78f55667bb4a3cac21bc86c06bd8c61@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Houston Rockets\nOspite: Phoenix Suns
- \nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nStato: schedul
- ed
+ \nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nStato: live
 LOCATION:Toyota Center (Houston)\, Houston
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT

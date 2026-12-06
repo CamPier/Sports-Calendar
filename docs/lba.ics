@@ -1226,78 +1226,81 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Openjobmetis Varese @ Acqua S.Bernardo Cantù
+SUMMARY:🇮🇹 Openjobmetis Varese @ Acqua S.Bernardo Cantù (91-86)
 DTSTART:20261206T150000Z
 DTEND:20261206T173000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T210948Z
 UID:28ed23836192007c9247959f26b4aece@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Open
  jobmetis Varese\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/Round:
-  10� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+  10� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Acqua S.
+ Bernardo Cantù 86 - 91 Openjobmetis Varese\nStato: finished
 LOCATION:PalaDesio\, Desio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Maxima Roma @ UNA Hotels Reggio Emilia
+SUMMARY:🇮🇹 Maxima Roma @ UNA Hotels Reggio Emilia (90-89)
 DTSTART:20261206T160000Z
 DTEND:20261206T183000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T210948Z
 UID:9e86d70f7116845a54d298fca91fa3af@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Max
  ima Roma\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGiornata/R
- ound: 10� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedul
- ed
+ ound: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: UNA
+  Hotels Reggio Emilia 89 - 90 Maxima Roma\nStato: finished
 LOCATION:PalaBigi\, Reggio nell'Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Longobardi Scafati Basket @ Armani Olimpia Milano
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ Armani Olimpia Milano (77-95)
 DTSTART:20261206T163000Z
 DTEND:20261206T190000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T210948Z
 UID:9fd4db7cfc41d6e4c933ce421d2d1f11@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Longob
  ardi Scafati Basket\nCircuito/Arena: Unipol Forum\nCittà: Assago\nGiornat
- a/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sche
- duled
+ a/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: 
+ Armani Olimpia Milano 95 - 77 Longobardi Scafati Basket\nStato: finished
 LOCATION:Unipol Forum\, Assago
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Dolomiti Energia Trentino @ BC Roma
+SUMMARY:🇮🇹 Dolomiti Energia Trentino @ BC Roma (102-106)
 DTSTART:20261206T170000Z
 DTEND:20261206T193000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T210948Z
 UID:7d503dcf71cc58f3e3a158384440a8f0@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Dolomiti Energia Tre
  ntino\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Roun
- d: 10� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ d: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: BC Rom
+ a 106 - 102 Dolomiti Energia Trentino\nStato: finished
 LOCATION:Palazzetto dello Sport\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Pallacanestro Trieste @ APU Old Wild West Udine
+SUMMARY:🇮🇹 Pallacanestro Trieste @ APU Old Wild West Udine (70-81)
 DTSTART:20261206T180000Z
 DTEND:20261206T203000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261206T210948Z
 UID:c964e2fa8cfa0a82fe5b50cb685dca20@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Pall
  acanestro Trieste\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udine\
- nGiornata/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nSta
- to: scheduled
+ nGiornata/Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRis
+ ultato: APU Old Wild West Udine 81 - 70 Pallacanestro Trieste\nStato: fini
+ shed
 LOCATION:PalaCarnera Credifriuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
