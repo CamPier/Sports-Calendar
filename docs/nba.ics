@@ -626,16 +626,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Sacramento Kings @ Denver Nuggets
+SUMMARY:🏀 Sacramento Kings @ Denver Nuggets (102-115)
 DTSTART:20261207T020000Z
 DTEND:20261207T043000Z
-DTSTAMP:20261207T034400Z
+DTSTAMP:20261207T164642Z
 UID:80dc40c7fdc863f6f53c05d5e284a18f@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Sacramento Ki
- ngs\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: live
+ ngs\nCircuito/Arena: Ball Arena\nCittà: Denver\nRisultato: Denver Nuggets
+  115 - 102 Sacramento Kings\nStato: finished
 LOCATION:Ball Arena\, Denver
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
