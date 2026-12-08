@@ -521,45 +521,48 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Charlotte Hornets @ Toronto Raptors
+SUMMARY:🏀 Charlotte Hornets @ Toronto Raptors (111-117)
 DTSTART:20261208T003000Z
 DTEND:20261208T030000Z
-DTSTAMP:20261208T025212Z
+DTSTAMP:20261208T074936Z
 UID:26f251583b3f9d48405b1c72e7b1b1c6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: Charlotte Ho
- rnets\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nStato: live
+ rnets\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nRisultato: Toron
+ to Raptors 117 - 111 Charlotte Hornets\nStato: finished
 LOCATION:Scotiabank Arena\, Toronto
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Brooklyn Nets @ Chicago Bulls
+SUMMARY:🏀 Brooklyn Nets @ Chicago Bulls (118-91)
 DTSTART:20261208T010000Z
 DTEND:20261208T033000Z
-DTSTAMP:20261208T025212Z
+DTSTAMP:20261208T074936Z
 UID:1eb8e1a4bbbaa315aeedc0566e91ec3d@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Brooklyn Nets\
- nCircuito/Arena: United Center\nCittà: Chicago\nStato: live
+ nCircuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bulls 
+ 91 - 118 Brooklyn Nets\nStato: finished
 LOCATION:United Center\, Chicago
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ New Orleans Pelicans
+SUMMARY:🏀 Golden State Warriors @ New Orleans Pelicans (120-119)
 DTSTART:20261208T010000Z
 DTEND:20261208T033000Z
-DTSTAMP:20261208T025212Z
+DTSTAMP:20261208T074936Z
 UID:e56d8a5af534acc06a297939c40d9fb3@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Golden 
  State Warriors\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\
- nStato: live
+ nRisultato: New Orleans Pelicans 119 - 120 Golden State Warriors\nStato: f
+ inished
 LOCATION:Smoothie King Center\, New Orleans
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
