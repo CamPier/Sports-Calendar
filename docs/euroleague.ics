@@ -7276,90 +7276,95 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ London Lions @ La Laguna Tenerife
+SUMMARY:⭐ London Lions @ La Laguna Tenerife (69-90)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:b69f3dbd2b49a6c51e36971e826ae197@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: La Laguna Tenerife\nOspite: Londo
  n Lions\nCircuito/Arena: PABELLON SANTIAGO MARTIN\nGiornata/Round: 9\nFase
- : Group B\nStato: scheduled
+ : Group B\nRisultato: La Laguna Tenerife 90 - 69 London Lions\nStato: fini
+ shed
 LOCATION:PABELLON SANTIAGO MARTIN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Baglietto Derthona Tortona @ Le Mans Sarthe Basket
+SUMMARY:⭐ Baglietto Derthona Tortona @ Le Mans Sarthe Basket (95-81)
 DTSTART:20261208T190000Z
 DTEND:20261208T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:c6d05126db204ccf7c121268c2e9cbed@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Le Mans Sarthe Basket\nOspite: Ba
  glietto Derthona Tortona\nCircuito/Arena: ANTARES ARENA\nGiornata/Round: 9
- \nFase: Group A\nStato: scheduled
+ \nFase: Group A\nRisultato: Le Mans Sarthe Basket 81 - 95 Baglietto Dertho
+ na Tortona\nStato: finished
 LOCATION:ANTARES ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ PAOK Thessaloniki
+SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ PAOK Thessaloniki (71-92)
 DTSTART:20261208T180000Z
 DTEND:20261208T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:68512cc676b27401e48904a0edd8bd8e@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: PAOK Thessaloniki\nOspite: BOSNA 
  BH Telecom Sarajevo\nCircuito/Arena: PAOK SPORTS ARENA\nGiornata/Round: 9\
- nFase: Group D\nStato: scheduled
+ nFase: Group D\nRisultato: PAOK Thessaloniki 92 - 71 BOSNA BH Telecom Sara
+ jevo\nStato: finished
 LOCATION:PAOK SPORTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ NINERS Chemnitz @ Neptunas Klaipeda
+SUMMARY:⭐ NINERS Chemnitz @ Neptunas Klaipeda (82-78)
 DTSTART:20261208T170000Z
 DTEND:20261208T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:17eb0b10291ddc17ff0037d1504ec29c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Neptunas Klaipeda\nOspite: NINERS
   Chemnitz\nCircuito/Arena: SVYTURIO ARENA\nGiornata/Round: 9\nFase: Group 
- C\nStato: scheduled
+ C\nRisultato: Neptunas Klaipeda 78 - 82 NINERS Chemnitz\nStato: finished
 LOCATION:SVYTURIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Skyliners Frankfurt @ Siauliai Basketball
+SUMMARY:⭐ Skyliners Frankfurt @ Siauliai Basketball (92-85)
 DTSTART:20261208T163000Z
 DTEND:20261208T190000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:269eebcb2b2cdb4283cdb856027a8a7d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Siauliai Basketball\nOspite: Skyl
  iners Frankfurt\nCircuito/Arena: SIAULIAI ARENA\nGiornata/Round: 9\nFase: 
- Group B\nStato: scheduled
+ Group B\nRisultato: Siauliai Basketball 85 - 92 Skyliners Frankfurt\nStato
+ : finished
 LOCATION:SIAULIAI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Balkan Botevgrad @ Bahcesehir College Istanbul
+SUMMARY:⭐ Balkan Botevgrad @ Bahcesehir College Istanbul (68-108)
 DTSTART:20261208T160000Z
 DTEND:20261208T183000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261208T235835Z
 UID:f07d481ef0551a5e3b672ccb3f3d9885@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Bahcesehir College Istanbul\nOspi
  te: Balkan Botevgrad\nCircuito/Arena: SINAN ERDEM SPORTS HALL\nGiornata/Ro
- und: 9\nFase: Group D\nStato: scheduled
+ und: 9\nFase: Group D\nRisultato: Bahcesehir College Istanbul 108 - 68 Bal
+ kan Botevgrad\nStato: finished
 LOCATION:SINAN ERDEM SPORTS HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

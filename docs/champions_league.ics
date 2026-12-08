@@ -1359,133 +1359,135 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Feyenoord Rotterdam @ Viking FK
+SUMMARY:⭐ Feyenoord Rotterdam @ Viking FK (2-3)
 DTSTART:20261208T174500Z
 DTEND:20261208T201500Z
-DTSTAMP:20261019T002300Z
+DTSTAMP:20261208T235848Z
 UID:52820c29ded5c8b93150f2c1bc77c974@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Viking FK\nOspite: Feyen
- oord Rotterdam\nCircuito/Arena: Viking Stadion\nCittà: Stavanger\nStato: 
- scheduled
+ oord Rotterdam\nCircuito/Arena: Viking Stadion\nCittà: Stavanger\nRisulta
+ to: Viking FK 3 - 2 Feyenoord Rotterdam\nStato: finished
 LOCATION:Viking Stadion\, Stavanger
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Sabah FK @ Villarreal
+SUMMARY:⭐ Sabah FK @ Villarreal (2-4)
 DTSTART:20261208T174500Z
 DTEND:20261208T201500Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:960b7f547296b51a2bbb37c1f542a209@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Villarreal\nOspite: Saba
- h FK\nCircuito/Arena: Estadio de la Cerámica\nCittà: Villarreal\nStato: 
- scheduled
+ h FK\nCircuito/Arena: Estadio de la Cerámica\nCittà: Villarreal\nRisulta
+ to: Villarreal 4 - 2 Sabah FK\nStato: finished
 LOCATION:Estadio de la Cerámica\, Villarreal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Galatasaray @ AEK Athens
+SUMMARY:⭐ Galatasaray @ AEK Athens (3-3)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:0c0a601490d977c1fbfa62a09959192b@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: AEK Athens\nOspite: Gala
- tasaray\nCircuito/Arena: OPAP Arena\nCittà: Athens\nStato: scheduled
+ tasaray\nCircuito/Arena: OPAP Arena\nCittà: Athens\nRisultato: AEK Athens
+  3 - 3 Galatasaray\nStato: finished
 LOCATION:OPAP Arena\, Athens
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Sporting CP @ AS Roma
+SUMMARY:⭐ Sporting CP @ AS Roma (0-0)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:f7cdd7a975c475a1ab6a79288aab4abd@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: AS Roma\nOspite: Sportin
- g CP\nCircuito/Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ g CP\nCircuito/Arena: Olimpico\nCittà: Roma\nRisultato: AS Roma 0 - 0 Spo
+ rting CP\nStato: finished
 LOCATION:Olimpico\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Paris Saint-Germain @ Aston Villa
+SUMMARY:⭐ Paris Saint-Germain @ Aston Villa (1-1)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:11cdba097b7cc073f6b412f1eab5c0e8@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Aston Villa\nOspite: Par
- is Saint-Germain\nCircuito/Arena: Villa Park\nCittà: Birmingham\nStato: s
- cheduled
+ is Saint-Germain\nCircuito/Arena: Villa Park\nCittà: Birmingham\nRisultat
+ o: Aston Villa 1 - 1 Paris Saint-Germain\nStato: finished
 LOCATION:Villa Park\, Birmingham
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Manchester City @ Barcelona
+SUMMARY:⭐ Manchester City @ Barcelona (1-2)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:6a08d7e9cf09654ce23eb5c554d15b68@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Barcelona\nOspite: Manch
- ester City\nCircuito/Arena: Spotify Camp Nou\nCittà: Barcelona\nStato: sc
- heduled
+ ester City\nCircuito/Arena: Spotify Camp Nou\nCittà: Barcelona\nRisultato
+ : Barcelona 2 - 1 Manchester City\nStato: finished
 LOCATION:Spotify Camp Nou\, Barcelona
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Slavia Prague @ Bayern Munich
+SUMMARY:⭐ Slavia Prague @ Bayern Munich (5-3)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:75c8960ae8f96deedb02c2dd1e05d1ce@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Bayern Munich\nOspite: S
- lavia Prague\nCircuito/Arena: Allianz Arena\nCittà: München\nStato: sche
- duled
+ lavia Prague\nCircuito/Arena: Allianz Arena\nCittà: München\nRisultato: 
+ Bayern Munich 3 - 5 Slavia Prague\nStato: finished
 LOCATION:Allianz Arena\, München
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ RB Leipzig @ Manchester United
+SUMMARY:⭐ RB Leipzig @ Manchester United (1-1)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:e0ae599024c24d2631d5781acf181a4c@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Manchester United\nOspit
- e: RB Leipzig\nCircuito/Arena: Old Trafford\nCittà: Manchester\nStato: sc
- heduled
+ e: RB Leipzig\nCircuito/Arena: Old Trafford\nCittà: Manchester\nRisultato
+ : Manchester United 1 - 1 RB Leipzig\nStato: finished
 LOCATION:Old Trafford\, Manchester
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Club Brugge @ Napoli
+SUMMARY:⭐ Club Brugge @ Napoli (1-2)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261208T235848Z
 UID:621bd2053fa96cd5d2f751cfec0b3c99@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Napoli\nOspite: Club Bru
- gge\nCircuito/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato:
-  scheduled
+ gge\nCircuito/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nRisult
+ ato: Napoli 2 - 1 Club Brugge\nStato: finished
 LOCATION:Stadio Diego Armando Maradona\, Napoli
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

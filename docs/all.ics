@@ -8429,90 +8429,95 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ London Lions @ La Laguna Tenerife
+SUMMARY:⭐ London Lions @ La Laguna Tenerife (69-90)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:b69f3dbd2b49a6c51e36971e826ae197@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: La Laguna Tenerife\nOspite: Londo
  n Lions\nCircuito/Arena: PABELLON SANTIAGO MARTIN\nGiornata/Round: 9\nFase
- : Group B\nStato: scheduled
+ : Group B\nRisultato: La Laguna Tenerife 90 - 69 London Lions\nStato: fini
+ shed
 LOCATION:PABELLON SANTIAGO MARTIN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Baglietto Derthona Tortona @ Le Mans Sarthe Basket
+SUMMARY:⭐ Baglietto Derthona Tortona @ Le Mans Sarthe Basket (95-81)
 DTSTART:20261208T190000Z
 DTEND:20261208T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:c6d05126db204ccf7c121268c2e9cbed@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Le Mans Sarthe Basket\nOspite: Ba
  glietto Derthona Tortona\nCircuito/Arena: ANTARES ARENA\nGiornata/Round: 9
- \nFase: Group A\nStato: scheduled
+ \nFase: Group A\nRisultato: Le Mans Sarthe Basket 81 - 95 Baglietto Dertho
+ na Tortona\nStato: finished
 LOCATION:ANTARES ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ PAOK Thessaloniki
+SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ PAOK Thessaloniki (71-92)
 DTSTART:20261208T180000Z
 DTEND:20261208T203000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:68512cc676b27401e48904a0edd8bd8e@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: PAOK Thessaloniki\nOspite: BOSNA 
  BH Telecom Sarajevo\nCircuito/Arena: PAOK SPORTS ARENA\nGiornata/Round: 9\
- nFase: Group D\nStato: scheduled
+ nFase: Group D\nRisultato: PAOK Thessaloniki 92 - 71 BOSNA BH Telecom Sara
+ jevo\nStato: finished
 LOCATION:PAOK SPORTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ NINERS Chemnitz @ Neptunas Klaipeda
+SUMMARY:⭐ NINERS Chemnitz @ Neptunas Klaipeda (82-78)
 DTSTART:20261208T170000Z
 DTEND:20261208T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:17eb0b10291ddc17ff0037d1504ec29c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Neptunas Klaipeda\nOspite: NINERS
   Chemnitz\nCircuito/Arena: SVYTURIO ARENA\nGiornata/Round: 9\nFase: Group 
- C\nStato: scheduled
+ C\nRisultato: Neptunas Klaipeda 78 - 82 NINERS Chemnitz\nStato: finished
 LOCATION:SVYTURIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Skyliners Frankfurt @ Siauliai Basketball
+SUMMARY:⭐ Skyliners Frankfurt @ Siauliai Basketball (92-85)
 DTSTART:20261208T163000Z
 DTEND:20261208T190000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:269eebcb2b2cdb4283cdb856027a8a7d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Siauliai Basketball\nOspite: Skyl
  iners Frankfurt\nCircuito/Arena: SIAULIAI ARENA\nGiornata/Round: 9\nFase: 
- Group B\nStato: scheduled
+ Group B\nRisultato: Siauliai Basketball 85 - 92 Skyliners Frankfurt\nStato
+ : finished
 LOCATION:SIAULIAI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Balkan Botevgrad @ Bahcesehir College Istanbul
+SUMMARY:⭐ Balkan Botevgrad @ Bahcesehir College Istanbul (68-108)
 DTSTART:20261208T160000Z
 DTEND:20261208T183000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:f07d481ef0551a5e3b672ccb3f3d9885@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Bahcesehir College Istanbul\nOspi
  te: Balkan Botevgrad\nCircuito/Arena: SINAN ERDEM SPORTS HALL\nGiornata/Ro
- und: 9\nFase: Group D\nStato: scheduled
+ und: 9\nFase: Group D\nRisultato: Bahcesehir College Istanbul 108 - 68 Bal
+ kan Botevgrad\nStato: finished
 LOCATION:SINAN ERDEM SPORTS HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -20950,133 +20955,135 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Feyenoord Rotterdam @ Viking FK
+SUMMARY:⭐ Feyenoord Rotterdam @ Viking FK (2-3)
 DTSTART:20261208T174500Z
 DTEND:20261208T201500Z
-DTSTAMP:20261019T002302Z
+DTSTAMP:20261208T235850Z
 UID:52820c29ded5c8b93150f2c1bc77c974@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Viking FK\nOspite: Feyen
- oord Rotterdam\nCircuito/Arena: Viking Stadion\nCittà: Stavanger\nStato: 
- scheduled
+ oord Rotterdam\nCircuito/Arena: Viking Stadion\nCittà: Stavanger\nRisulta
+ to: Viking FK 3 - 2 Feyenoord Rotterdam\nStato: finished
 LOCATION:Viking Stadion\, Stavanger
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Sabah FK @ Villarreal
+SUMMARY:⭐ Sabah FK @ Villarreal (2-4)
 DTSTART:20261208T174500Z
 DTEND:20261208T201500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:960b7f547296b51a2bbb37c1f542a209@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Villarreal\nOspite: Saba
- h FK\nCircuito/Arena: Estadio de la Cerámica\nCittà: Villarreal\nStato: 
- scheduled
+ h FK\nCircuito/Arena: Estadio de la Cerámica\nCittà: Villarreal\nRisulta
+ to: Villarreal 4 - 2 Sabah FK\nStato: finished
 LOCATION:Estadio de la Cerámica\, Villarreal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Galatasaray @ AEK Athens
+SUMMARY:⭐ Galatasaray @ AEK Athens (3-3)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:0c0a601490d977c1fbfa62a09959192b@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: AEK Athens\nOspite: Gala
- tasaray\nCircuito/Arena: OPAP Arena\nCittà: Athens\nStato: scheduled
+ tasaray\nCircuito/Arena: OPAP Arena\nCittà: Athens\nRisultato: AEK Athens
+  3 - 3 Galatasaray\nStato: finished
 LOCATION:OPAP Arena\, Athens
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Sporting CP @ AS Roma
+SUMMARY:⭐ Sporting CP @ AS Roma (0-0)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:f7cdd7a975c475a1ab6a79288aab4abd@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: AS Roma\nOspite: Sportin
- g CP\nCircuito/Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ g CP\nCircuito/Arena: Olimpico\nCittà: Roma\nRisultato: AS Roma 0 - 0 Spo
+ rting CP\nStato: finished
 LOCATION:Olimpico\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Paris Saint-Germain @ Aston Villa
+SUMMARY:⭐ Paris Saint-Germain @ Aston Villa (1-1)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:11cdba097b7cc073f6b412f1eab5c0e8@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Aston Villa\nOspite: Par
- is Saint-Germain\nCircuito/Arena: Villa Park\nCittà: Birmingham\nStato: s
- cheduled
+ is Saint-Germain\nCircuito/Arena: Villa Park\nCittà: Birmingham\nRisultat
+ o: Aston Villa 1 - 1 Paris Saint-Germain\nStato: finished
 LOCATION:Villa Park\, Birmingham
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Manchester City @ Barcelona
+SUMMARY:⭐ Manchester City @ Barcelona (1-2)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:6a08d7e9cf09654ce23eb5c554d15b68@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Barcelona\nOspite: Manch
- ester City\nCircuito/Arena: Spotify Camp Nou\nCittà: Barcelona\nStato: sc
- heduled
+ ester City\nCircuito/Arena: Spotify Camp Nou\nCittà: Barcelona\nRisultato
+ : Barcelona 2 - 1 Manchester City\nStato: finished
 LOCATION:Spotify Camp Nou\, Barcelona
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Slavia Prague @ Bayern Munich
+SUMMARY:⭐ Slavia Prague @ Bayern Munich (5-3)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:75c8960ae8f96deedb02c2dd1e05d1ce@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Bayern Munich\nOspite: S
- lavia Prague\nCircuito/Arena: Allianz Arena\nCittà: München\nStato: sche
- duled
+ lavia Prague\nCircuito/Arena: Allianz Arena\nCittà: München\nRisultato: 
+ Bayern Munich 3 - 5 Slavia Prague\nStato: finished
 LOCATION:Allianz Arena\, München
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ RB Leipzig @ Manchester United
+SUMMARY:⭐ RB Leipzig @ Manchester United (1-1)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:e0ae599024c24d2631d5781acf181a4c@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Manchester United\nOspit
- e: RB Leipzig\nCircuito/Arena: Old Trafford\nCittà: Manchester\nStato: sc
- heduled
+ e: RB Leipzig\nCircuito/Arena: Old Trafford\nCittà: Manchester\nRisultato
+ : Manchester United 1 - 1 RB Leipzig\nStato: finished
 LOCATION:Old Trafford\, Manchester
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Club Brugge @ Napoli
+SUMMARY:⭐ Club Brugge @ Napoli (1-2)
 DTSTART:20261208T200000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261208T235850Z
 UID:621bd2053fa96cd5d2f751cfec0b3c99@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Napoli\nOspite: Club Bru
- gge\nCircuito/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato:
-  scheduled
+ gge\nCircuito/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nRisult
+ ato: Napoli 2 - 1 Club Brugge\nStato: finished
 LOCATION:Stadio Diego Armando Maradona\, Napoli
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
