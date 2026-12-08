@@ -9,6 +9,269 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
+SUMMARY:🇮🇹 BC Roma @ Nutribullet Treviso Basket (94-109)
+DTSTART:20260926T173000Z
+DTEND:20260926T200000Z
+DTSTAMP:20261208T162738Z
+UID:fc2cbe7478ef43d8c90ff728d1093e5e@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: B
+ C Roma\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata/Round: 1� 
+ Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Nutribullet Tre
+ viso Basket 109 - 94 BC Roma\nStato: finished
+LOCATION:Palaverde\, Villorba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ Umana Reyer Venezia (73-85)
+DTSTART:20260926T180000Z
+DTEND:20260926T203000Z
+DTSTAMP:20261208T162738Z
+UID:5834613e60d003cf683ae7a40b59dbcf@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Acqua S.
+ Bernardo Cantù\nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGio
+ rnata/Round: 1� Giornata\nFase: LBA – Regular Season 2026/27\nRisultat
+ o: Umana Reyer Venezia 85 - 73 Acqua S.Bernardo Cantù\nStato: finished
+LOCATION:Palasport Taliercio\, Venezia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Dolomiti Energia Trentino @ UNA Hotels Reggio Emilia (83-
+ 78)
+DTSTART:20260926T183000Z
+DTEND:20260926T210000Z
+DTSTAMP:20261208T162738Z
+UID:cef05aab694dc08b7f0ab820f95df0e8@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Dol
+ omiti Energia Trentino\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emil
+ ia\nGiornata/Round: 1� Giornata\nFase: LBA – Regular Season 2026/27\nR
+ isultato: UNA Hotels Reggio Emilia 78 - 83 Dolomiti Energia Trentino\nStat
+ o: finished
+LOCATION:PalaBigi\, Reggio nell'Emilia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Pallacanestro Trieste @ Armani Olimpia Milano (79-83)
+DTSTART:20260927T140000Z
+DTEND:20260927T163000Z
+DTSTAMP:20261208T162738Z
+UID:cb1eca0982abba9712acb6884034dcc7@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Pallac
+ anestro Trieste\nCircuito/Arena: Unipol Forum\nCittà: Assago\nGiornata/Ro
+ und: 1� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Arman
+ i Olimpia Milano 83 - 79 Pallacanestro Trieste\nStato: finished
+LOCATION:Unipol Forum\, Assago
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Tezenis Verona @ Bertram Derthona Tortona (93-101)
+DTSTART:20260927T150000Z
+DTEND:20260927T173000Z
+DTSTAMP:20261208T162738Z
+UID:c97cede9bb0130d973d98b3966846383@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: Tez
+ enis Verona\nCircuito/Arena: Nova Arena\nCittà: Tortona\nGiornata/Round: 
+ 1� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Bertram De
+ rthona Tortona 101 - 93 Tezenis Verona\nStato: finished
+LOCATION:Nova Arena\, Tortona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ APU Old Wild West Udine (63-8
+ 7)
+DTSTART:20260927T160000Z
+DTEND:20260927T183000Z
+DTSTAMP:20261208T162738Z
+UID:7ecac115cfcae6f35e9dde6a59517f66@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Long
+ obardi Scafati Basket\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Ud
+ ine\nGiornata/Round: 1� Giornata\nFase: LBA – Regular Season 2026/27\n
+ Risultato: APU Old Wild West Udine 87 - 63 Longobardi Scafati Basket\nStat
+ o: finished
+LOCATION:PalaCarnera Credifriuli\, Udine
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Napoli Basketball @ Maxima Roma (94-75)
+DTSTART:20260927T161500Z
+DTEND:20260927T184500Z
+DTSTAMP:20261208T162738Z
+UID:9a980d091af7e2cc31e9ba6656708728@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Napoli Basketbal
+ l\nCircuito/Arena: PalaEur\nCittà: Roma\nGiornata/Round: 1� Giornata\nF
+ ase: LBA – Regular Season 2026/27\nRisultato: Maxima Roma 75 - 94 Napoli
+  Basketball\nStato: finished
+LOCATION:PalaEur\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Openjobmetis Varese (90-69)
+DTSTART:20260927T170000Z
+DTEND:20260927T193000Z
+DTSTAMP:20261208T162738Z
+UID:7f766b8fc4b59f9dbca66a5ed0f896b4@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Openjobmetis Varese\nOspite: Virtus C
+ osta Bologna\nCircuito/Arena: Itelyum Arena\nCittà: Varese\nGiornata/Roun
+ d: 1� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Openjob
+ metis Varese 69 - 90 Virtus Costa Bologna\nStato: finished
+LOCATION:Itelyum Arena\, Varese
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Nutribullet Treviso Basket @ Dolomiti Energia Trentino (9
+ 3-90)
+DTSTART:20261003T180000Z
+DTEND:20261003T203000Z
+DTSTAMP:20261208T162738Z
+UID:d690b70684aa2c73fe90bde06e172fbb@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: Nu
+ tribullet Treviso Basket\nCircuito/Arena: BTS Arena\nCittà: Trento\nGiorn
+ ata/Round: 2� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato:
+  Dolomiti Energia Trentino 90 - 93 Nutribullet Treviso Basket\nStato: fini
+ shed
+LOCATION:BTS Arena\, Trento
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ Napoli Basketball (93-99)
+DTSTART:20261003T183000Z
+DTEND:20261003T210000Z
+DTSTAMP:20261208T162738Z
+UID:ad85472bb7a6a639be254ec0758e65f9@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: UNA Hotels
+  Reggio Emilia\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Rou
+ nd: 2� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Napoli
+  Basketball 99 - 93 UNA Hotels Reggio Emilia\nStato: finished
+LOCATION:Alcott Arena\, Napoli
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Bertram Derthona Tortona @ BC Roma (70-108)
+DTSTART:20261004T140000Z
+DTEND:20261004T163000Z
+DTSTAMP:20261208T162738Z
+UID:373ea669eba96f2f3d571e9bb4ca91c5@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Bertram Derthona Tor
+ tona\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round
+ : 2� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: BC Roma 
+ 108 - 70 Bertram Derthona Tortona\nStato: finished
+LOCATION:Palazzetto dello Sport\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Openjobmetis Varese @ Longobardi Scafati Basket (85-77)
+DTSTART:20261004T150000Z
+DTEND:20261004T173000Z
+DTSTAMP:20261208T162738Z
+UID:5bb694369c8b5f0e3c5164dc859b45d0@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: Op
+ enjobmetis Varese\nCircuito/Arena: Beta Ricambi Arena PalaMangano\nCittà:
+  Scafati\nGiornata/Round: 2� Giornata\nFase: LBA – Regular Season 2026
+ /27\nRisultato: Longobardi Scafati Basket 77 - 85 Openjobmetis Varese\nSta
+ to: finished
+LOCATION:Beta Ricambi Arena PalaMangano\, Scafati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Umana Reyer Venezia @ Pallacanestro Trieste (87-82)
+DTSTART:20261004T153000Z
+DTEND:20261004T180000Z
+DTSTAMP:20261208T162738Z
+UID:bfe24d19fe13043bd02569cd7f47f619@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Umana 
+ Reyer Venezia\nCircuito/Arena: Generali Arena\nCittà: Trieste\nGiornata/R
+ ound: 2� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Pall
+ acanestro Trieste 82 - 87 Umana Reyer Venezia\nStato: finished
+LOCATION:Generali Arena\, Trieste
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Maxima Roma @ Virtus Costa Bologna (89-98)
+DTSTART:20261004T161500Z
+DTEND:20261004T184500Z
+DTSTAMP:20261208T162738Z
+UID:271e8ca1b1da4f2a66ae19f16249aa07@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Maxima 
+ Roma\nCircuito/Arena: PalaDozza\nCittà: Bologna\nGiornata/Round: 2� Gio
+ rnata\nFase: LBA – Regular Season 2026/27\nRisultato: Virtus Costa Bolog
+ na 98 - 89 Maxima Roma\nStato: finished
+LOCATION:PalaDozza\, Bologna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 APU Old Wild West Udine @ Acqua S.Bernardo Cantù (85-84)
+DTSTART:20261005T180000Z
+DTEND:20261005T203000Z
+DTSTAMP:20261208T162738Z
+UID:00b8f02cbe22299df391d5889758b7be@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: APU 
+ Old Wild West Udine\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/Ro
+ und: 2� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Acqua
+  S.Bernardo Cantù 84 - 85 APU Old Wild West Udine\nStato: finished
+LOCATION:PalaDesio\, Desio
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Armani Olimpia Milano @ Tezenis Verona (72-75)
+DTSTART:20261005T184500Z
+DTEND:20261005T211500Z
+DTSTAMP:20261208T162738Z
+UID:87818102cea5e49036d73e8c4347aefb@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Armani Olimpi
+ a Milano\nCircuito/Arena: Pala MAGIS\nCittà: Verona\nGiornata/Round: 2�
+  Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Tezenis Verona
+  75 - 72 Armani Olimpia Milano\nStato: finished
+LOCATION:Pala MAGIS\, Verona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🇮🇹 Dolomiti Energia Trentino @ APU Old Wild West Udine (74-6
  6)
 DTSTART:20261010T180000Z
