@@ -1307,16 +1307,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Virtus Costa Bologna @ Nutribullet Treviso Basket
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Nutribullet Treviso Basket (100-80
+ )
 DTSTART:20261207T190000Z
 DTEND:20261207T213000Z
-DTSTAMP:20261116T132754Z
+DTSTAMP:20261208T025226Z
 UID:f2dc90e920b87b08fdc82ec46409f9d5@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: V
  irtus Costa Bologna\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata
- /Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sched
- uled
+ /Round: 10� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: N
+ utribullet Treviso Basket 80 - 100 Virtus Costa Bologna\nStato: finished
 LOCATION:Palaverde\, Villorba
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

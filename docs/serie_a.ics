@@ -2075,28 +2075,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Sassuolo @ Venezia
+SUMMARY:⚽ Sassuolo @ Venezia (1-2)
 DTSTART:20261207T173000Z
 DTEND:20261207T200000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261208T025229Z
 UID:bdbcbd80f85ff8a110af3699a67c7cfd@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Venezia\nOspite: Sassuolo\nCircui
- to/Arena: Stadio Pier Luigi Penzo\nCittà: Venezia\nStato: scheduled
+ to/Arena: Stadio Pier Luigi Penzo\nCittà: Venezia\nRisultato: Venezia 2 -
+  1 Sassuolo\nStato: finished
 LOCATION:Stadio Pier Luigi Penzo\, Venezia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Cagliari @ Fiorentina
+SUMMARY:⚽ Cagliari @ Fiorentina (1-3)
 DTSTART:20261207T194500Z
 DTEND:20261207T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261208T025229Z
 UID:2f8ca49e5663822678f4e34d8971a166@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Cagliari\nCir
- cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
+ cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nRisultato: Fiorentin
+ a 3 - 1 Cagliari\nStato: finished
 LOCATION:Stadio Artemio Franchi\, Firenze
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
