@@ -567,28 +567,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Boston Celtics @ Atlanta Hawks
+SUMMARY:🏀 Boston Celtics @ Atlanta Hawks (111-97)
 DTSTART:20261209T000000Z
 DTEND:20261209T023000Z
-DTSTAMP:20261206T141614Z
+DTSTAMP:20261209T065950Z
 UID:3ee78d4056efe19a69e206b36849f29b@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Boston Celtics
- \nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+ \nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atlanta Ha
+ wks 97 - 111 Boston Celtics\nStato: finished
 LOCATION:State Farm Arena\, Atlanta
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies
+SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies (109-91)
 DTSTART:20261209T023000Z
 DTEND:20261209T050000Z
-DTSTAMP:20261206T141614Z
+DTSTAMP:20261209T065950Z
 UID:06c2b395cf3f7fa8a6ea105a246f9393@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: San Antoni
- o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: scheduled
+ o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nRisultato: Memphis G
+ rizzlies 91 - 109 San Antonio Spurs\nStato: finished
 LOCATION:FedExForum\, Memphis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1148,14 +1150,44 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 TBD @ TBD
+SUMMARY:🏀 San Antonio Spurs @ Cleveland Cavaliers
+DTSTART:20261216T010000Z
+DTEND:20261216T033000Z
+DTSTAMP:20261209T065950Z
+UID:85d38704a0b1f4fd9ce975a3612bb2e8@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: San Anto
+ nio Spurs\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: schedul
+ ed
+LOCATION:Rocket Arena\, Cleveland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers
+DTSTART:20261216T040000Z
+DTEND:20261216T063000Z
+DTSTAMP:20261209T065950Z
+UID:25e8a4d5350ced663267603aa1df1db0@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
+ r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
+LOCATION:Moda Center\, Portland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
 DTSTART:20261212T010000Z
 DTEND:20261212T033000Z
-DTSTAMP:20261205T034441Z
+DTSTAMP:20261209T065950Z
 UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
 COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nOspite: TBD\nCircuito/Arena: Hinkle Fieldho
- use\nCittà: Indianapolis\nStato: scheduled
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: San Antonio S
+ purs\nCircuito/Arena: Hinkle Fieldhouse\nCittà: Indianapolis\nStato: sche
+ duled
 LOCATION:Hinkle Fieldhouse\, Indianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
