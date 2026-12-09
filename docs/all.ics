@@ -787,6 +787,21 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+DTSTAMP:20261209T070009Z
+UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: San Antonio S
+ purs\nCircuito/Arena: Hinkle Fieldhouse\nCittà: Indianapolis\nStato: sche
+ duled
+LOCATION:Hinkle Fieldhouse\, Indianapolis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 Milwaukee Bucks @ Memphis Grizzlies
 DTSTART:20261212T220000Z
 DTEND:20261213T003000Z
@@ -1174,21 +1189,6 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
  r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
 LOCATION:Moda Center\, Portland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
-DTSTART:20261212T010000Z
-DTEND:20261212T033000Z
-DTSTAMP:20261209T070009Z
-UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: San Antonio S
- purs\nCircuito/Arena: Hinkle Fieldhouse\nCittà: Indianapolis\nStato: sche
- duled
-LOCATION:Hinkle Fieldhouse\, Indianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -21125,13 +21125,13 @@ BEGIN:VEVENT
 SUMMARY:⭐ Como @ Real Betis
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261209T184531Z
 UID:7500cd37787f9c2eab9ef48b2ffda8be@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Real Betis\nOspite: Como
- \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nStato: scheduled
+ \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nStato: live
 LOCATION:Estadio La Cartuja\, Sevilla
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
@@ -21139,14 +21139,14 @@ BEGIN:VEVENT
 SUMMARY:⭐ Shakhtar Donetsk @ Slovan Bratislava
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261209T184531Z
 UID:20dec5b71cf4c868eae89a630a625fc0@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Slovan Bratislava\nOspit
  e: Shakhtar Donetsk\nCircuito/Arena: Národny Futbalovy Stadión\nCittà: 
- Bratislava\nStato: scheduled
+ Bratislava\nStato: live
 LOCATION:Národny Futbalovy Stadión\, Bratislava
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT

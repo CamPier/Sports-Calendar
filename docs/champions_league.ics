@@ -1497,13 +1497,13 @@ BEGIN:VEVENT
 SUMMARY:⭐ Como @ Real Betis
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261209T184529Z
 UID:7500cd37787f9c2eab9ef48b2ffda8be@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Real Betis\nOspite: Como
- \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nStato: scheduled
+ \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nStato: live
 LOCATION:Estadio La Cartuja\, Sevilla
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
@@ -1511,14 +1511,14 @@ BEGIN:VEVENT
 SUMMARY:⭐ Shakhtar Donetsk @ Slovan Bratislava
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261209T184529Z
 UID:20dec5b71cf4c868eae89a630a625fc0@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Slovan Bratislava\nOspit
  e: Shakhtar Donetsk\nCircuito/Arena: Národny Futbalovy Stadión\nCittà: 
- Bratislava\nStato: scheduled
+ Bratislava\nStato: live
 LOCATION:Národny Futbalovy Stadión\, Bratislava
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT

@@ -787,6 +787,21 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+DTSTAMP:20261209T065950Z
+UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: San Antonio S
+ purs\nCircuito/Arena: Hinkle Fieldhouse\nCittà: Indianapolis\nStato: sche
+ duled
+LOCATION:Hinkle Fieldhouse\, Indianapolis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏀 Milwaukee Bucks @ Memphis Grizzlies
 DTSTART:20261212T220000Z
 DTEND:20261213T003000Z
@@ -1174,21 +1189,6 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
  r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
 LOCATION:Moda Center\, Portland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Boston Celtics
-DTSTART:20261212T010000Z
-DTEND:20261212T033000Z
-DTSTAMP:20261209T065950Z
-UID:3168f1cca97fe110f8e058400fbab533@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: San Antonio S
- purs\nCircuito/Arena: Hinkle Fieldhouse\nCittà: Indianapolis\nStato: sche
- duled
-LOCATION:Hinkle Fieldhouse\, Indianapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
