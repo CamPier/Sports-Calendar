@@ -3440,45 +3440,50 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Hapoel IBI Tel Aviv (81-110)
 DTSTART:20261210T184500Z
 DTEND:20261210T211500Z
-DTSTAMP:20261204T212538Z
+DTSTAMP:20261210T204222Z
 UID:a5629847257df69881a18374c0617021@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: L
  DLC ASVEL Villeurbanne\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/Round: 
- 16\nFase: Group Regular Season\nStato: scheduled
+ 16\nFase: Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 110 - 81 LD
+ LC ASVEL Villeurbanne\nStato: finished
 LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Kosner Baskonia Vitoria-Gasteiz @ Zalgiris Kaunas
+SUMMARY:🇪🇺 Kosner Baskonia Vitoria-Gasteiz @ Zalgiris Kaunas (107-93
+ )
 DTSTART:20261210T180000Z
 DTEND:20261210T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T204222Z
 UID:0dee72bfc358de3d7eda4832e4545d74@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Zalgiris Kaunas\nOspite: Kosne
  r Baskonia Vitoria-Gasteiz\nCircuito/Arena: ZALGIRIO ARENA\nGiornata/Round
- : 16\nFase: Group Regular Season\nStato: scheduled
+ : 16\nFase: Group Regular Season\nRisultato: Zalgiris Kaunas 93 - 107 Kosn
+ er Baskonia Vitoria-Gasteiz\nStato: finished
 LOCATION:ZALGIRIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Fenerbahce Tarfin Istanbul (79-86
+ )
 DTSTART:20261210T174500Z
 DTEND:20261210T201500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T204222Z
 UID:41f66d3e504e0c64594b15351db25c08@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Anadolu Efes Istanbul\nCircuito/Arena: ULKER SPORTS AND EVENT HALL\n
- Giornata/Round: 16\nFase: Group Regular Season\nStato: scheduled
+ Giornata/Round: 16\nFase: Group Regular Season\nRisultato: Fenerbahce Tarf
+ in Istanbul 86 - 79 Anadolu Efes Istanbul\nStato: finished
 LOCATION:ULKER SPORTS AND EVENT HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
