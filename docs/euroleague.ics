@@ -7126,150 +7126,157 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Turk Telekom Ankara @ Maxima Roma
+SUMMARY:⭐ Turk Telekom Ankara @ Maxima Roma (75-97)
 DTSTART:20261209T193000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261013T123318Z
+DTSTAMP:20261210T035959Z
 UID:0d27aa3bfc7151e361c3e1f8eca84459@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Maxima Roma\nOspite: Turk Telekom
-  Ankara\nCircuito/Arena: PALAEUR\nGiornata/Round: 9\nFase: Group B\nStato:
-  scheduled
+  Ankara\nCircuito/Arena: PALAEUR\nGiornata/Round: 9\nFase: Group B\nRisult
+ ato: Maxima Roma 97 - 75 Turk Telekom Ankara\nStato: finished
 LOCATION:PALAEUR
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Aris Thessaloniki @ Recoletas Salud San Pablo Burgos
+SUMMARY:⭐ Aris Thessaloniki @ Recoletas Salud San Pablo Burgos (73-100)
 DTSTART:20261209T193000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:7399d14865d99fc8bf5a3a36706ed7d5@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Recoletas Salud San Pablo Burgos\
  nOspite: Aris Thessaloniki\nCircuito/Arena: COLISEUM BURGOS\nGiornata/Roun
- d: 9\nFase: Group A\nStato: scheduled
+ d: 9\nFase: Group A\nRisultato: Recoletas Salud San Pablo Burgos 100 - 73 
+ Aris Thessaloniki\nStato: finished
 LOCATION:COLISEUM BURGOS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Buducnost VOLI Podgorica @ Napoli Basketball
+SUMMARY:⭐ Buducnost VOLI Podgorica @ Napoli Basketball (85-103)
 DTSTART:20261209T190000Z
 DTEND:20261209T213000Z
-DTSTAMP:20261005T120947Z
+DTSTAMP:20261210T035959Z
 UID:5825ab6c1b327e0affcd2938321154ba@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Napoli Basketball\nOspite: Buducn
  ost VOLI Podgorica\nCircuito/Arena: ALCOTT ARENA\nGiornata/Round: 9\nFase:
-  Group C\nStato: scheduled
+  Group C\nRisultato: Napoli Basketball 103 - 85 Buducnost VOLI Podgorica\n
+ Stato: finished
 LOCATION:ALCOTT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ U-BT Cluj-Napoca @ Umana Reyer Venice
+SUMMARY:⭐ U-BT Cluj-Napoca @ Umana Reyer Venice (74-100)
 DTSTART:20261209T190000Z
 DTEND:20261209T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:c85f28af8f146b6a369e780808009ed5@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Umana Reyer Venice\nOspite: U-BT 
  Cluj-Napoca\nCircuito/Arena: PALASPORT TALIERCIO\nGiornata/Round: 9\nFase:
-  Group B\nStato: scheduled
+  Group B\nRisultato: Umana Reyer Venice 100 - 74 U-BT Cluj-Napoca\nStato: 
+ finished
 LOCATION:PALASPORT TALIERCIO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Cedevita Olimpija Ljubljana @ Hapoel Midtown Jerusalem
+SUMMARY:⭐ Cedevita Olimpija Ljubljana @ Hapoel Midtown Jerusalem (59-85)
 DTSTART:20261209T190000Z
 DTEND:20261209T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:57b619bb22d59bd8ddb057536c73d369@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Hapoel Midtown Jerusalem\nOspite:
   Cedevita Olimpija Ljubljana\nCircuito/Arena: HALA SPORTOVA RANKO ZERAVICA
- \nGiornata/Round: 9\nFase: Group A\nStato: scheduled
+ \nGiornata/Round: 9\nFase: Group A\nRisultato: Hapoel Midtown Jerusalem 85
+  - 59 Cedevita Olimpija Ljubljana\nStato: finished
 LOCATION:HALA SPORTOVA RANKO ZERAVICA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Kids&Us Manresa @ ratiopharm ulm
+SUMMARY:⭐ Kids&Us Manresa @ ratiopharm ulm (73-91)
 DTSTART:20261209T180000Z
 DTEND:20261209T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:f33e2257b31a65358a9491a0fcfc178d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: ratiopharm ulm\nOspite: Kids&Us M
  anresa\nCircuito/Arena: RATIOPHARM ARENA\nGiornata/Round: 9\nFase: Group D
- \nStato: scheduled
+ \nRisultato: ratiopharm ulm 91 - 73 Kids&Us Manresa\nStato: finished
 LOCATION:RATIOPHARM ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Dolomiti Energia Trento @ Slask Wroclaw
+SUMMARY:⭐ Dolomiti Energia Trento @ Slask Wroclaw (89-77)
 DTSTART:20261209T180000Z
 DTEND:20261209T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:585598a9bac790764351d18e7d1f3746@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Slask Wroclaw\nOspite: Dolomiti E
  nergia Trento\nCircuito/Arena: HALA ORBITA\nGiornata/Round: 9\nFase: Group
-  C\nStato: scheduled
+  C\nRisultato: Slask Wroclaw 77 - 89 Dolomiti Energia Trento\nStato: finis
+ hed
 LOCATION:HALA ORBITA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Roma Basketball @ Lietkabelis Panevezys
+SUMMARY:⭐ Roma Basketball @ Lietkabelis Panevezys (86-95)
 DTSTART:20261209T170000Z
 DTEND:20261209T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:51dc1fffc6b8e7800a49b137b0f37dba@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Lietkabelis Panevezys\nOspite: Ro
  ma Basketball\nCircuito/Arena: KALNAPILIO ARENA\nGiornata/Round: 9\nFase: 
- Group D\nStato: scheduled
+ Group D\nRisultato: Lietkabelis Panevezys 95 - 86 Roma Basketball\nStato: 
+ finished
 LOCATION:KALNAPILIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Tofas Bursa
+SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Tofas Bursa (77-72)
 DTSTART:20261209T170000Z
 DTEND:20261209T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:448db8e90405f75763cc53d5bc64dad6@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Tofas Bursa\nOspite: Cosea JL Bou
  rg-en-Bresse\nCircuito/Arena: TOFAS SPOR SALONU\nGiornata/Round: 9\nFase: 
- Group C\nStato: scheduled
+ Group C\nRisultato: Tofas Bursa 72 - 77 Cosea JL Bourg-en-Bresse\nStato: f
+ inished
 LOCATION:TOFAS SPOR SALONU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Rostock Seawolves @ Riga Zelli
+SUMMARY:⭐ Rostock Seawolves @ Riga Zelli (93-81)
 DTSTART:20261209T170000Z
 DTEND:20261209T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261210T035959Z
 UID:88ba7368ea2c3e32e60b7b029b76192c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Riga Zelli\nOspite: Rostock Seawo
- lves\nCircuito/Arena: XIAOMI ARENA\nGiornata/Round: 9\nFase: Group A\nStat
- o: scheduled
+ lves\nCircuito/Arena: XIAOMI ARENA\nGiornata/Round: 9\nFase: Group A\nRisu
+ ltato: Riga Zelli 81 - 93 Rostock Seawolves\nStato: finished
 LOCATION:XIAOMI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

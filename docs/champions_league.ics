@@ -1494,130 +1494,136 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Como @ Real Betis
+SUMMARY:⭐ Como @ Real Betis (0-0)
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261209T184529Z
+DTSTAMP:20261210T040014Z
 UID:7500cd37787f9c2eab9ef48b2ffda8be@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Real Betis\nOspite: Como
- \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nStato: live
+ \nCircuito/Arena: Estadio La Cartuja\nCittà: Sevilla\nRisultato: Real Bet
+ is 0 - 0 Como\nStato: finished
 LOCATION:Estadio La Cartuja\, Sevilla
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Shakhtar Donetsk @ Slovan Bratislava
+SUMMARY:⭐ Shakhtar Donetsk @ Slovan Bratislava (3-0)
 DTSTART:20261209T174500Z
 DTEND:20261209T201500Z
-DTSTAMP:20261209T184529Z
+DTSTAMP:20261210T040014Z
 UID:20dec5b71cf4c868eae89a630a625fc0@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Slovan Bratislava\nOspit
  e: Shakhtar Donetsk\nCircuito/Arena: Národny Futbalovy Stadión\nCittà: 
- Bratislava\nStato: live
+ Bratislava\nRisultato: Slovan Bratislava 0 - 3 Shakhtar Donetsk\nStato: fi
+ nished
 LOCATION:Národny Futbalovy Stadión\, Bratislava
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Real Madrid @ Arsenal
+SUMMARY:⭐ Real Madrid @ Arsenal (4-2)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:fcdc9fee8dc709fd9f5cc52588e1a35d@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Arsenal\nOspite: Real Ma
- drid\nCircuito/Arena: Emirates Stadium\nCittà: London\nStato: scheduled
+ drid\nCircuito/Arena: Emirates Stadium\nCittà: London\nRisultato: Arsenal
+  2 - 4 Real Madrid\nStato: finished
 LOCATION:Emirates Stadium\, London
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Internazionale @ Borussia Dortmund
+SUMMARY:⭐ Internazionale @ Borussia Dortmund (1-2)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:c7a9939f2d927f72a08a7e14dba16a95@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Borussia Dortmund\nOspit
- e: Internazionale\nCircuito/Arena: Signal Iduna Park\nCittà: Aue\nStato: 
- scheduled
+ e: Internazionale\nCircuito/Arena: Signal Iduna Park\nCittà: Aue\nRisulta
+ to: Borussia Dortmund 2 - 1 Internazionale\nStato: finished
 LOCATION:Signal Iduna Park\, Aue
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Fenerbahce @ LASK Linz
+SUMMARY:⭐ Fenerbahce @ LASK Linz (2-2)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:518cd2dac148466d7fcaaaa79740f4a5@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: LASK Linz\nOspite: Fener
- bahce\nCircuito/Arena: Raiffeisen Arena (Linz)\nCittà: Linz\nStato: sched
- uled
+ bahce\nCircuito/Arena: Raiffeisen Arena (Linz)\nCittà: Linz\nRisultato: L
+ ASK Linz 2 - 2 Fenerbahce\nStato: finished
 LOCATION:Raiffeisen Arena (Linz)\, Linz
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Bodo/Glimt @ Lens
+SUMMARY:⭐ Bodo/Glimt @ Lens (0-4)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:34b0c59b727b7b8cf5f111a07dca4932@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Lens\nOspite: Bodo/Glimt
- \nCircuito/Arena: Stade Bollaert-Delelis\nCittà: Lens\nStato: scheduled
+ \nCircuito/Arena: Stade Bollaert-Delelis\nCittà: Lens\nRisultato: Lens 4 
+ - 0 Bodo/Glimt\nStato: finished
 LOCATION:Stade Bollaert-Delelis\, Lens
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ FC Porto @ Liverpool
+SUMMARY:⭐ FC Porto @ Liverpool (2-1)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:ab4c99d6cd2d892bad13c3c21e09d218@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: Liverpool\nOspite: FC Po
- rto\nCircuito/Arena: Anfield\nCittà: Liverpool\nStato: scheduled
+ rto\nCircuito/Arena: Anfield\nCittà: Liverpool\nRisultato: Liverpool 1 - 
+ 2 FC Porto\nStato: finished
 LOCATION:Anfield\, Liverpool
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Atlético Madrid @ PSV Eindhoven
+SUMMARY:⭐ Atlético Madrid @ PSV Eindhoven (1-1)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:d52c021a7ae7c19b186cbd8b1e5f6b1a@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: PSV Eindhoven\nOspite: A
- tlético Madrid\nCircuito/Arena: Philips Stadion\nCittà: Eindhoven\nStato
- : scheduled
+ tlético Madrid\nCircuito/Arena: Philips Stadion\nCittà: Eindhoven\nRisul
+ tato: PSV Eindhoven 1 - 1 Atlético Madrid\nStato: finished
 LOCATION:Philips Stadion\, Eindhoven
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1B1464
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Lille @ VfB Stuttgart
+SUMMARY:⭐ Lille @ VfB Stuttgart (1-0)
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261002T195648Z
+DTSTAMP:20261210T040014Z
 UID:dcb7d1bfa16c57a46031a17356c62f72@basketball-calendar.github.io
 COLOR:#1B1464
 DESCRIPTION:Competizione: Champions League\nCasa: VfB Stuttgart\nOspite: L
- ille\nCircuito/Arena: MHPArena\nCittà: Stuttgart\nStato: scheduled
+ ille\nCircuito/Arena: MHPArena\nCittà: Stuttgart\nRisultato: VfB Stuttgar
+ t 0 - 1 Lille\nStato: finished
 LOCATION:MHPArena\, Stuttgart
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
