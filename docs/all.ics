@@ -1522,13 +1522,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Valencia Basket @ Virtus Bologna
 DTSTART:20270406T183000Z
 DTEND:20270406T210000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:25cdfa1693bababbb172a15722c0a771@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Valenc
- ia Basket\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 36\nFase: Group R
- egular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ia Basket\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 36\nFase: Group Re
+ gular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -1703,13 +1703,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Virtus Bologna
 DTSTART:20270331T183000Z
 DTEND:20270331T210000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:ed9b7823d4799bd874932e526a33497f@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Crvena
-  Zvezda Meridianbet Belgrade\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round
- : 35\nFase: Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  Zvezda Meridianbet Belgrade\nCircuito/Arena: UNIPOL HALL\nGiornata/Round:
+  35\nFase: Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2412,13 +2412,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Fenerbahce Tarfin Istanbul @ Virtus Bologna
 DTSTART:20270309T193000Z
 DTEND:20270309T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:fc770fa3f4ef661d740b9a56d8904a34@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Fenerb
- ahce Tarfin Istanbul\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 30\nFa
- se: Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ahce Tarfin Istanbul\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 30\nFas
+ e: Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2612,13 +2612,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Virtus Bologna
 DTSTART:20270304T193000Z
 DTEND:20270304T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:122dc61b235d52be20ed99f9ce58c67e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Hapoel
-  IBI Tel Aviv\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 29\nFase: Gro
- up Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  IBI Tel Aviv\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 29\nFase: Grou
+ p Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2702,13 +2702,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 FC Bayern Munich @ Virtus Bologna
 DTSTART:20270211T193000Z
 DTEND:20270211T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:fe922e018b85a9f5b2abd7981e38e908@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: FC Bay
- ern Munich\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 28\nFase: Group 
- Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ern Munich\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 28\nFase: Group R
+ egular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3185,13 +3185,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Paris Basketball @ Virtus Bologna
 DTSTART:20270128T193000Z
 DTEND:20270128T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:e1bb1593e61798c2c354fa9da7717494@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Paris 
- Basketball\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 25\nFase: Group 
- Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ Basketball\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 25\nFase: Group R
+ egular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3443,13 +3443,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 FC Barcelona @ Virtus Bologna
 DTSTART:20270115T193000Z
 DTEND:20270115T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:73d13d4513c23a9ea72fe712b7533b67@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: FC Bar
- celona\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 23\nFase: Group Regu
- lar Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ celona\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 23\nFase: Group Regul
+ ar Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3595,13 +3595,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Virtus Bologna
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:bb6c10a90ce979cbe82688ea9dbca9c3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Anadol
- u Efes Istanbul\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 22\nFase: G
- roup Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ u Efes Istanbul\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 22\nFase: Gr
+ oup Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3882,13 +3882,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Armani Olimpia Milan @ Virtus Bologna
 DTSTART:20261230T193000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:584b9c6acaa7fc407f66aae5fdd47e89@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Armani
-  Olimpia Milan\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 20\nFase: Gr
- oup Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  Olimpia Milan\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 20\nFase: Gro
+ up Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -4093,13 +4093,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:c16597d43ecb522457273513da155a6e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Real M
- adrid\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 19\nFase: Group Regul
- ar Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ adrid\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 19\nFase: Group Regula
+ r Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -4396,13 +4396,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:662879f88042f35139f31da1c198a513@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: LDLC A
- SVEL Villeurbanne\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 17\nFase:
-  Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ SVEL Villeurbanne\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 17\nFase: 
+ Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -4469,60 +4469,64 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ Partizan Mozzart Bet Belgrade
+SUMMARY:🇪🇺 FC Barcelona @ Partizan Mozzart Bet Belgrade (76-83)
 DTSTART:20261211T194500Z
 DTEND:20261211T221500Z
-DTSTAMP:20261205T211311Z
+DTSTAMP:20261211T214948Z
 UID:ef0b7aa756a1f0362dbb3201a06834b3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Partizan Mozzart Bet Belgrade\
  nOspite: FC Barcelona\nCircuito/Arena: BELGRADE ARENA\nGiornata/Round: 16\
- nFase: Group Regular Season\nStato: scheduled
+ nFase: Group Regular Season\nRisultato: Partizan Mozzart Bet Belgrade 83 -
+  76 FC Barcelona\nStato: finished
 LOCATION:BELGRADE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Virtus Bologna
+SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Virtus Bologna (87-100)
 DTSTART:20261211T193000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:1b26aad99c1df71c73c7b281a6569ab2@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Maccab
- i Rapyd Tel Aviv\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 16\nFase: 
- Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ i Rapyd Tel Aviv\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 16\nFase: G
+ roup Regular Season\nRisultato: Virtus Bologna 100 - 87 Maccabi Rapyd Tel 
+ Aviv\nStato: finished
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ Panathinaikos AKTOR Athens
+SUMMARY:🇪🇺 Olympiacos Piraeus @ Panathinaikos AKTOR Athens (76-83)
 DTSTART:20261211T191500Z
 DTEND:20261211T214500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:6235ddc5c162835deba1f12918b89912@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Panathinaikos AKTOR Athens\nOs
  pite: Olympiacos Piraeus\nCircuito/Arena: TELEKOM CENTER ATHENS\nGiornata/
- Round: 16\nFase: Group Regular Season\nStato: scheduled
+ Round: 16\nFase: Group Regular Season\nRisultato: Panathinaikos AKTOR Athe
+ ns 83 - 76 Olympiacos Piraeus\nStato: finished
 LOCATION:TELEKOM CENTER ATHENS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ Dubai Basketball
+SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ Dubai Basketball (82-103)
 DTSTART:20261211T160000Z
 DTEND:20261211T183000Z
-DTSTAMP:20261120T135501Z
+DTSTAMP:20261211T214948Z
 UID:0c7ff4fc07ad6ee80fbad0d679bd718c@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Dubai Basketball\nOspite: Besi
  ktas Fuzul Istanbul\nCircuito/Arena: COCA-COLA ARENA\nGiornata/Round: 16\n
- Fase: Group Regular Season\nStato: scheduled
+ Fase: Group Regular Season\nRisultato: Dubai Basketball 103 - 82 Besiktas 
+ Fuzul Istanbul\nStato: finished
 LOCATION:COCA-COLA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12352,94 +12356,119 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ APU Old Wild West Udine
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
-UID:91af9a4e3815e66dcf3df7abf53f4671@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: UNA 
- Hotels Reggio Emilia\nGiornata/Round: 15� Giornata\nFase: LBA – Regula
- r Season 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🇮🇹 Umana Reyer Venezia @ Dolomiti Energia Trentino
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
+DTSTART:20270109T190000Z
+DTEND:20270109T213000Z
+DTSTAMP:20261211T214948Z
 UID:c70a6413bb94747588407211acdf875c@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: Um
- ana Reyer Venezia\nGiornata/Round: 15� Giornata\nFase: LBA – Regular S
- eason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Napoli Basketball @ Nutribullet Treviso Basket
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
-UID:6772a698a24f8e238b53ecaa2d9dc671@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: N
- apoli Basketball\nGiornata/Round: 15� Giornata\nFase: LBA – Regular Se
- ason 2026/27\nStato: scheduled
+ ana Reyer Venezia\nCircuito/Arena: BTS Arena\nCittà: Trento\nGiornata/Rou
+ nd: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:BTS Arena\, Trento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Bertram Derthona Tortona @ Openjobmetis Varese
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
+DTSTART:20270109T190000Z
+DTEND:20270109T213000Z
+DTSTAMP:20261211T214948Z
 UID:e1e8f30f80961dbefb2abb42417fef15@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Openjobmetis Varese\nOspite: Bertram 
- Derthona Tortona\nGiornata/Round: 15� Giornata\nFase: LBA – Regular Se
- ason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Longobardi Scafati Basket @ Pallacanestro Trieste
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
-UID:a5ed6d9b36d70acc85e5ed67f65f11dd@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Longob
- ardi Scafati Basket\nGiornata/Round: 15� Giornata\nFase: LBA – Regular
-  Season 2026/27\nStato: scheduled
+ Derthona Tortona\nCircuito/Arena: Itelyum Arena\nCittà: Varese\nGiornata/
+ Round: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedu
+ led
+LOCATION:Itelyum Arena\, Varese
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Maxima Roma @ Tezenis Verona
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
+DTSTART:20270109T193000Z
+DTEND:20270109T220000Z
+DTSTAMP:20261211T214948Z
 UID:fbd1eec473e311e7ca2698b9261fa350@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Maxima Roma\n
- Giornata/Round: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStat
- o: scheduled
+ Circuito/Arena: Pala MAGIS\nCittà: Verona\nGiornata/Round: 15� Giornata
+ \nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Pala MAGIS\, Verona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ APU Old Wild West Udine
+DTSTART:20270109T193000Z
+DTEND:20270109T220000Z
+DTSTAMP:20261211T214948Z
+UID:91af9a4e3815e66dcf3df7abf53f4671@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: UNA 
+ Hotels Reggio Emilia\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udi
+ ne\nGiornata/Round: 15� Giornata\nFase: LBA – Regular Season 2026/27\n
+ Stato: scheduled
+LOCATION:PalaCarnera Credifriuli\, Udine
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Armani Olimpia Milano @ BC Roma
+DTSTART:20270110T110000Z
+DTEND:20270110T133000Z
+DTSTAMP:20261211T214948Z
+UID:0fe65b621db47f310898874a968809ef@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Armani Olimpia Milan
+ o\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round: 1
+ 5� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Palazzetto dello Sport\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Napoli Basketball @ Nutribullet Treviso Basket
+DTSTART:20270110T160000Z
+DTEND:20270110T183000Z
+DTSTAMP:20261211T214948Z
+UID:6772a698a24f8e238b53ecaa2d9dc671@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: N
+ apoli Basketball\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata/Ro
+ und: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedule
+ d
+LOCATION:Palaverde\, Villorba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ Pallacanestro Trieste
+DTSTART:20270110T170000Z
+DTEND:20270110T193000Z
+DTSTAMP:20261211T214948Z
+UID:a5ed6d9b36d70acc85e5ed67f65f11dd@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Longob
+ ardi Scafati Basket\nCircuito/Arena: Generali Arena\nCittà: Trieste\nGior
+ nata/Round: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStato: s
+ cheduled
+LOCATION:Generali Arena\, Trieste
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ Virtus Costa Bologna
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261211T114305Z
+DTSTART:20270110T180000Z
+DTEND:20270110T203000Z
+DTSTAMP:20261211T214948Z
 UID:fcd829a21308a36226d0d6a6f9816df4@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Acqua S
@@ -12452,351 +12481,374 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Armani Olimpia Milano @ BC Roma
-DTSTART:20270109T230000Z
-DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
-UID:0fe65b621db47f310898874a968809ef@basketball-calendar.github.io
+SUMMARY:🇮🇹 Nutribullet Treviso Basket @ UNA Hotels Reggio Emilia
+DTSTART:20270116T190000Z
+DTEND:20270116T213000Z
+DTSTAMP:20261211T214948Z
+UID:9bf85a3ab549e4399565b2fcacfdb006@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Armani Olimpia Milan
- o\nGiornata/Round: 15� Giornata\nFase: LBA – Regular Season 2026/27\nS
- tato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 BC Roma @ Umana Reyer Venezia
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:7b43941487e71b7000b9ea187c03f224@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: BC Roma\
- nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 2026/27\nSta
- to: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Nut
+ ribullet Treviso Basket\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emi
+ lia\nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 2026/27\
+ nStato: scheduled
+LOCATION:PalaBigi\, Reggio nell'Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Tezenis Verona @ Openjobmetis Varese
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
+DTSTART:20270116T193000Z
+DTEND:20270116T220000Z
+DTSTAMP:20261211T214948Z
 UID:3c4e485115f9b53fba4d2fd0fe9958d9@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Openjobmetis Varese\nOspite: Tezenis 
- Verona\nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 2026/
- 27\nStato: scheduled
+ Verona\nCircuito/Arena: Itelyum Arena\nCittà: Varese\nGiornata/Round: 16
+ � Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Itelyum Arena\, Varese
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Napoli Basketball @ Armani Olimpia Milano
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:1903cad04099fca7da9077a8858ba3ec@basketball-calendar.github.io
+SUMMARY:🇮🇹 BC Roma @ Umana Reyer Venezia
+DTSTART:20270117T161500Z
+DTEND:20270117T184500Z
+DTSTAMP:20261211T214948Z
+UID:7b43941487e71b7000b9ea187c03f224@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Napoli
-  Basketball\nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 
- 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Nutribullet Treviso Basket @ UNA Hotels Reggio Emilia
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:9bf85a3ab549e4399565b2fcacfdb006@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Nut
- ribullet Treviso Basket\nGiornata/Round: 16� Giornata\nFase: LBA – Reg
- ular Season 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Virtus Costa Bologna @ Longobardi Scafati Basket
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:5cef478b9f6c6920882901e231870cb2@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: Vi
- rtus Costa Bologna\nGiornata/Round: 16� Giornata\nFase: LBA – Regular 
- Season 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Maxima Roma
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:ace84086c209a7dfd2743f50a1f76d4f@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Dolomiti Energia
-  Trentino\nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 20
- 26/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 APU Old Wild West Udine @ Bertram Derthona Tortona
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
-UID:33d6fc7b5bb33f932c4f2534a45801cc@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: APU
-  Old Wild West Udine\nGiornata/Round: 16� Giornata\nFase: LBA – Regula
- r Season 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: BC Roma\
+ nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGiornata/Round: 16
+ � Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Palasport Taliercio\, Venezia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Pallacanestro Trieste @ Acqua S.Bernardo Cantù
-DTSTART:20270116T230000Z
-DTEND:20270117T013000Z
-DTSTAMP:20261118T211517Z
+DTSTART:20270117T163000Z
+DTEND:20270117T190000Z
+DTSTAMP:20261211T214948Z
 UID:eaa8df5f5d4a5040f195c8d8590ec657@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Pall
- acanestro Trieste\nGiornata/Round: 16� Giornata\nFase: LBA – Regular S
- eason 2026/27\nStato: scheduled
+ acanestro Trieste\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/Roun
+ d: 16� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:PalaDesio\, Desio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ APU Old Wild West Udine
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:b8133b5dcd12c224254c0a73d19cba77@basketball-calendar.github.io
+SUMMARY:🇮🇹 APU Old Wild West Udine @ Bertram Derthona Tortona
+DTSTART:20270117T170000Z
+DTEND:20270117T193000Z
+DTSTAMP:20261211T214948Z
+UID:33d6fc7b5bb33f932c4f2534a45801cc@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Acqu
- a S.Bernardo Cantù\nGiornata/Round: 17� Giornata\nFase: LBA – Regular
-  Season 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: APU
+  Old Wild West Udine\nCircuito/Arena: Nova Arena\nCittà: Tortona\nGiornat
+ a/Round: 16� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sche
+ duled
+LOCATION:Nova Arena\, Tortona
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ Dolomiti Energia Trentino
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:6bc6dd7d7284ed8a3186f38691e8d507@basketball-calendar.github.io
+SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Maxima Roma
+DTSTART:20270117T173000Z
+DTEND:20270117T200000Z
+DTSTAMP:20261211T214948Z
+UID:ace84086c209a7dfd2743f50a1f76d4f@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: UN
- A Hotels Reggio Emilia\nGiornata/Round: 17� Giornata\nFase: LBA – Regu
- lar Season 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Dolomiti Energia
+  Trentino\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/
+ Round: 16� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedu
+ led
+LOCATION:Palazzetto dello Sport\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Umana Reyer Venezia @ Nutribullet Treviso Basket
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:4ae4c3a86905dc2b0c959d2b9cbf0f3e@basketball-calendar.github.io
+SUMMARY:🇮🇹 Napoli Basketball @ Armani Olimpia Milano
+DTSTART:20270117T183000Z
+DTEND:20270117T210000Z
+DTSTAMP:20261211T214948Z
+UID:1903cad04099fca7da9077a8858ba3ec@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: U
- mana Reyer Venezia\nGiornata/Round: 17� Giornata\nFase: LBA – Regular 
- Season 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Napoli
+  Basketball\nCircuito/Arena: Unipol Forum\nCittà: Assago\nGiornata/Round:
+  16� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Unipol Forum\, Assago
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Longobardi Scafati Basket
+DTSTART:20270118T190000Z
+DTEND:20270118T213000Z
+DTSTAMP:20261211T214948Z
+UID:5cef478b9f6c6920882901e231870cb2@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: Vi
+ rtus Costa Bologna\nCircuito/Arena: Beta Ricambi Arena PalaMangano\nCittà
+ : Scafati\nGiornata/Round: 16� Giornata\nFase: LBA – Regular Season 20
+ 26/27\nStato: scheduled
+LOCATION:Beta Ricambi Arena PalaMangano\, Scafati
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Openjobmetis Varese @ Pallacanestro Trieste
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
+DTSTART:20270123T190000Z
+DTEND:20270123T213000Z
+DTSTAMP:20261211T214948Z
 UID:c06d16e8870742ed36a21b7fdcb483ad@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Openjo
- bmetis Varese\nGiornata/Round: 17� Giornata\nFase: LBA – Regular Seaso
- n 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Longobardi Scafati Basket @ Tezenis Verona
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:5cc137328d725520de862d95595ad5b1@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Longobardi Sc
- afati Basket\nGiornata/Round: 17� Giornata\nFase: LBA – Regular Season
-  2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Bertram Derthona Tortona @ Napoli Basketball
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:61b07f29c8fb34ff87b457c1fd977813@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Bertram De
- rthona Tortona\nGiornata/Round: 17� Giornata\nFase: LBA – Regular Seas
- on 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Armani Olimpia Milano @ Virtus Costa Bologna
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
-UID:4e2c1d3a76cea25f5908e0abdf81bd07@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Armani 
- Olimpia Milano\nGiornata/Round: 17� Giornata\nFase: LBA – Regular Seas
- on 2026/27\nStato: scheduled
+ bmetis Varese\nCircuito/Arena: Generali Arena\nCittà: Trieste\nGiornata/R
+ ound: 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedul
+ ed
+LOCATION:Generali Arena\, Trieste
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Maxima Roma @ BC Roma
-DTSTART:20270123T230000Z
-DTEND:20270124T013000Z
-DTSTAMP:20261116T132759Z
+DTSTART:20270124T150000Z
+DTEND:20270124T173000Z
+DTSTAMP:20261211T214948Z
 UID:25a4c4e1d45892574df4f1b4d77ba905@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Maxima Roma\nGiornat
+DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Maxima Roma\nCircuit
+ o/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round: 17� Giorn
+ ata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Palazzetto dello Sport\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ Tezenis Verona
+DTSTART:20270124T163000Z
+DTEND:20270124T190000Z
+DTSTAMP:20261211T214948Z
+UID:5cc137328d725520de862d95595ad5b1@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Longobardi Sc
+ afati Basket\nCircuito/Arena: Pala MAGIS\nCittà: Verona\nGiornata/Round: 
+ 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Pala MAGIS\, Verona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Bertram Derthona Tortona @ Napoli Basketball
+DTSTART:20270124T163000Z
+DTEND:20270124T190000Z
+DTSTAMP:20261211T214948Z
+UID:61b07f29c8fb34ff87b457c1fd977813@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Bertram De
+ rthona Tortona\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Rou
+ nd: 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Alcott Arena\, Napoli
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ Dolomiti Energia Trentino
+DTSTART:20270124T170000Z
+DTEND:20270124T193000Z
+DTSTAMP:20261211T214948Z
+UID:6bc6dd7d7284ed8a3186f38691e8d507@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: UN
+ A Hotels Reggio Emilia\nCircuito/Arena: BTS Arena\nCittà: Trento\nGiornat
  a/Round: 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sche
  duled
+LOCATION:BTS Arena\, Trento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Openjobmetis Varese @ Umana Reyer Venezia
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:449f9daec03493d4ba4bf36b13afc508@basketball-calendar.github.io
+SUMMARY:🇮🇹 Umana Reyer Venezia @ Nutribullet Treviso Basket
+DTSTART:20270124T170000Z
+DTEND:20270124T193000Z
+DTSTAMP:20261211T214948Z
+UID:4ae4c3a86905dc2b0c959d2b9cbf0f3e@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Openjobm
- etis Varese\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Season 
- 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: U
+ mana Reyer Venezia\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata/
+ Round: 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedu
+ led
+LOCATION:Palaverde\, Villorba
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Nutribullet Treviso Basket
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:cd3132f007e53f69fc39d24e4f04a628@basketball-calendar.github.io
+SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ APU Old Wild West Udine
+DTSTART:20270124T173000Z
+DTEND:20270124T200000Z
+DTSTAMP:20261211T214948Z
+UID:b8133b5dcd12c224254c0a73d19cba77@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: D
- olomiti Energia Trentino\nGiornata/Round: 18� Giornata\nFase: LBA – Re
- gular Season 2026/27\nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Acqu
+ a S.Bernardo Cantù\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udin
+ e\nGiornata/Round: 17� Giornata\nFase: LBA – Regular Season 2026/27\nS
+ tato: scheduled
+LOCATION:PalaCarnera Credifriuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 APU Old Wild West Udine @ Pallacanestro Trieste
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:679803d1bc63ce0f34666230712d0ef2@basketball-calendar.github.io
+SUMMARY:🇮🇹 Armani Olimpia Milano @ Virtus Costa Bologna
+DTSTART:20270125T190000Z
+DTEND:20270125T213000Z
+DTSTAMP:20261211T214948Z
+UID:4e2c1d3a76cea25f5908e0abdf81bd07@basketball-calendar.github.io
 COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: APU Ol
- d Wild West Udine\nGiornata/Round: 18� Giornata\nFase: LBA – Regular S
- eason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Napoli Basketball @ UNA Hotels Reggio Emilia
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:63f255c2dba99f61210de725dd0bf286@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Nap
- oli Basketball\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Seas
- on 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Armani Olimpia Milano @ Longobardi Scafati Basket
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:f710ca837ca86f713cdcd40071ea2575@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: Ar
- mani Olimpia Milano\nGiornata/Round: 18� Giornata\nFase: LBA – Regular
-  Season 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Virtus Costa Bologna @ Maxima Roma
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
-UID:caad3617815e858cfa384d79f9f59094@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Virtus Costa Bol
- ogna\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27
- \nStato: scheduled
+DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Armani 
+ Olimpia Milano\nCircuito/Arena: Unipol Hall\nCittà: Bologna\nGiornata/Rou
+ nd: 17� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Unipol Hall\, Bologna
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 BC Roma @ Bertram Derthona Tortona
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
+DTSTART:20270130T190000Z
+DTEND:20270130T213000Z
+DTSTAMP:20261211T214948Z
 UID:3ce005d92a7e3e549b6cdc4a3956c81f@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: BC 
- Roma\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27
- \nStato: scheduled
+ Roma\nCircuito/Arena: Nova Arena\nCittà: Tortona\nGiornata/Round: 18� G
+ iornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:Nova Arena\, Tortona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Napoli Basketball @ UNA Hotels Reggio Emilia
+DTSTART:20270130T190000Z
+DTEND:20270130T213000Z
+DTSTAMP:20261211T214948Z
+UID:63f255c2dba99f61210de725dd0bf286@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Nap
+ oli Basketball\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGior
+ nata/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27\nStato: s
+ cheduled
+LOCATION:PalaBigi\, Reggio nell'Emilia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Openjobmetis Varese @ Umana Reyer Venezia
+DTSTART:20270130T190000Z
+DTEND:20270130T213000Z
+DTSTAMP:20261211T214948Z
+UID:449f9daec03493d4ba4bf36b13afc508@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Openjobm
+ etis Varese\nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGiornat
+ a/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sche
+ duled
+LOCATION:Palasport Taliercio\, Venezia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Nutribullet Treviso Basket
+DTSTART:20270130T193000Z
+DTEND:20270130T220000Z
+DTSTAMP:20261211T214948Z
+UID:cd3132f007e53f69fc39d24e4f04a628@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: D
+ olomiti Energia Trentino\nCircuito/Arena: Palaverde\nCittà: Villorba\nGio
+ rnata/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27\nStato: 
+ scheduled
+LOCATION:Palaverde\, Villorba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Maxima Roma
+DTSTART:20270131T143000Z
+DTEND:20270131T170000Z
+DTSTAMP:20261211T214948Z
+UID:caad3617815e858cfa384d79f9f59094@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Virtus Costa Bol
+ ogna\nCircuito/Arena: PalaEur\nCittà: Roma\nGiornata/Round: 18� Giornat
+ a\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:PalaEur\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Armani Olimpia Milano @ Longobardi Scafati Basket
+DTSTART:20270131T160000Z
+DTEND:20270131T183000Z
+DTSTAMP:20261211T214948Z
+UID:f710ca837ca86f713cdcd40071ea2575@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: Ar
+ mani Olimpia Milano\nCircuito/Arena: Beta Ricambi Arena PalaMangano\nCitt
+ à: Scafati\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Season 
+ 2026/27\nStato: scheduled
+LOCATION:Beta Ricambi Arena PalaMangano\, Scafati
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 APU Old Wild West Udine @ Pallacanestro Trieste
+DTSTART:20270131T160000Z
+DTEND:20270131T183000Z
+DTSTAMP:20261211T214948Z
+UID:679803d1bc63ce0f34666230712d0ef2@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: APU Ol
+ d Wild West Udine\nCircuito/Arena: Generali Arena\nCittà: Trieste\nGiorna
+ ta/Round: 18� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sch
+ eduled
+LOCATION:Generali Arena\, Trieste
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇮🇹 Tezenis Verona @ Acqua S.Bernardo Cantù
-DTSTART:20270130T230000Z
-DTEND:20270131T013000Z
-DTSTAMP:20261204T111121Z
+DTSTART:20270131T183000Z
+DTEND:20270131T210000Z
+DTSTAMP:20261211T214948Z
 UID:9d4a516cdc5db40d44e66747f8844e7f@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Teze
- nis Verona\nGiornata/Round: 18� Giornata\nFase: LBA – Regular Season 2
- 026/27\nStato: scheduled
+ nis Verona\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/Round: 18
+ � Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:PalaDesio\, Desio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
@@ -16242,14 +16294,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Frosinone @ Udinese
+SUMMARY:⚽ Frosinone @ Udinese (3-2)
 DTSTART:20261211T194500Z
 DTEND:20261211T221500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261211T214948Z
 UID:2b3895bb4a8712f1b36ce3f187bfa816@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Udinese\nOspite: Frosinone\nCircu
- ito/Arena: Stadio Friuli\nCittà: Udine\nStato: scheduled
+ ito/Arena: Stadio Friuli\nCittà: Udine\nRisultato: Udinese 2 - 3 Frosinon
+ e\nStato: finished
 LOCATION:Stadio Friuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

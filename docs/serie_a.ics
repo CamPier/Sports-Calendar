@@ -2105,14 +2105,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Frosinone @ Udinese
+SUMMARY:⚽ Frosinone @ Udinese (3-2)
 DTSTART:20261211T194500Z
 DTEND:20261211T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261211T214945Z
 UID:2b3895bb4a8712f1b36ce3f187bfa816@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Udinese\nOspite: Frosinone\nCircu
- ito/Arena: Stadio Friuli\nCittà: Udine\nStato: scheduled
+ ito/Arena: Stadio Friuli\nCittà: Udine\nRisultato: Udinese 2 - 3 Frosinon
+ e\nStato: finished
 LOCATION:Stadio Friuli\, Udine
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

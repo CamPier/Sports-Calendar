@@ -388,13 +388,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Valencia Basket @ Virtus Bologna
 DTSTART:20270406T183000Z
 DTEND:20270406T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:25cdfa1693bababbb172a15722c0a771@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Valenc
- ia Basket\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 36\nFase: Group R
- egular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ia Basket\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 36\nFase: Group Re
+ gular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -569,13 +569,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Virtus Bologna
 DTSTART:20270331T183000Z
 DTEND:20270331T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:ed9b7823d4799bd874932e526a33497f@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Crvena
-  Zvezda Meridianbet Belgrade\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round
- : 35\nFase: Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  Zvezda Meridianbet Belgrade\nCircuito/Arena: UNIPOL HALL\nGiornata/Round:
+  35\nFase: Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -1278,13 +1278,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Fenerbahce Tarfin Istanbul @ Virtus Bologna
 DTSTART:20270309T193000Z
 DTEND:20270309T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:fc770fa3f4ef661d740b9a56d8904a34@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Fenerb
- ahce Tarfin Istanbul\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 30\nFa
- se: Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ahce Tarfin Istanbul\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 30\nFas
+ e: Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -1478,13 +1478,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Virtus Bologna
 DTSTART:20270304T193000Z
 DTEND:20270304T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:122dc61b235d52be20ed99f9ce58c67e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Hapoel
-  IBI Tel Aviv\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 29\nFase: Gro
- up Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  IBI Tel Aviv\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 29\nFase: Grou
+ p Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -1568,13 +1568,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 FC Bayern Munich @ Virtus Bologna
 DTSTART:20270211T193000Z
 DTEND:20270211T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:fe922e018b85a9f5b2abd7981e38e908@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: FC Bay
- ern Munich\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 28\nFase: Group 
- Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ ern Munich\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 28\nFase: Group R
+ egular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2051,13 +2051,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Paris Basketball @ Virtus Bologna
 DTSTART:20270128T193000Z
 DTEND:20270128T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:e1bb1593e61798c2c354fa9da7717494@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Paris 
- Basketball\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 25\nFase: Group 
- Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ Basketball\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 25\nFase: Group R
+ egular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2309,13 +2309,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 FC Barcelona @ Virtus Bologna
 DTSTART:20270115T193000Z
 DTEND:20270115T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:73d13d4513c23a9ea72fe712b7533b67@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: FC Bar
- celona\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 23\nFase: Group Regu
- lar Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ celona\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 23\nFase: Group Regul
+ ar Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2461,13 +2461,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Virtus Bologna
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:bb6c10a90ce979cbe82688ea9dbca9c3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Anadol
- u Efes Istanbul\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 22\nFase: G
- roup Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ u Efes Istanbul\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 22\nFase: Gr
+ oup Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2748,13 +2748,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Armani Olimpia Milan @ Virtus Bologna
 DTSTART:20261230T193000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:584b9c6acaa7fc407f66aae5fdd47e89@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Armani
-  Olimpia Milan\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 20\nFase: Gr
- oup Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+  Olimpia Milan\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 20\nFase: Gro
+ up Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -2959,13 +2959,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:c16597d43ecb522457273513da155a6e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Real M
- adrid\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 19\nFase: Group Regul
- ar Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ adrid\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 19\nFase: Group Regula
+ r Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3262,13 +3262,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:662879f88042f35139f31da1c198a513@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: LDLC A
- SVEL Villeurbanne\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 17\nFase:
-  Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ SVEL Villeurbanne\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 17\nFase: 
+ Group Regular Season\nStato: scheduled
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
@@ -3335,60 +3335,64 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ Partizan Mozzart Bet Belgrade
+SUMMARY:🇪🇺 FC Barcelona @ Partizan Mozzart Bet Belgrade (76-83)
 DTSTART:20261211T194500Z
 DTEND:20261211T221500Z
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261211T214934Z
 UID:ef0b7aa756a1f0362dbb3201a06834b3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Partizan Mozzart Bet Belgrade\
  nOspite: FC Barcelona\nCircuito/Arena: BELGRADE ARENA\nGiornata/Round: 16\
- nFase: Group Regular Season\nStato: scheduled
+ nFase: Group Regular Season\nRisultato: Partizan Mozzart Bet Belgrade 83 -
+  76 FC Barcelona\nStato: finished
 LOCATION:BELGRADE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Virtus Bologna
+SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Virtus Bologna (87-100)
 DTSTART:20261211T193000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:1b26aad99c1df71c73c7b281a6569ab2@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Maccab
- i Rapyd Tel Aviv\nCircuito/Arena: VIRTUS ARENA\nGiornata/Round: 16\nFase: 
- Group Regular Season\nStato: scheduled
-LOCATION:VIRTUS ARENA
+ i Rapyd Tel Aviv\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 16\nFase: G
+ roup Regular Season\nRisultato: Virtus Bologna 100 - 87 Maccabi Rapyd Tel 
+ Aviv\nStato: finished
+LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ Panathinaikos AKTOR Athens
+SUMMARY:🇪🇺 Olympiacos Piraeus @ Panathinaikos AKTOR Athens (76-83)
 DTSTART:20261211T191500Z
 DTEND:20261211T214500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T214934Z
 UID:6235ddc5c162835deba1f12918b89912@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Panathinaikos AKTOR Athens\nOs
  pite: Olympiacos Piraeus\nCircuito/Arena: TELEKOM CENTER ATHENS\nGiornata/
- Round: 16\nFase: Group Regular Season\nStato: scheduled
+ Round: 16\nFase: Group Regular Season\nRisultato: Panathinaikos AKTOR Athe
+ ns 83 - 76 Olympiacos Piraeus\nStato: finished
 LOCATION:TELEKOM CENTER ATHENS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ Dubai Basketball
+SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ Dubai Basketball (82-103)
 DTSTART:20261211T160000Z
 DTEND:20261211T183000Z
-DTSTAMP:20261120T135445Z
+DTSTAMP:20261211T214934Z
 UID:0c7ff4fc07ad6ee80fbad0d679bd718c@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Dubai Basketball\nOspite: Besi
  ktas Fuzul Istanbul\nCircuito/Arena: COCA-COLA ARENA\nGiornata/Round: 16\n
- Fase: Group Regular Season\nStato: scheduled
+ Fase: Group Regular Season\nRisultato: Dubai Basketball 103 - 82 Besiktas 
+ Fuzul Istanbul\nStato: finished
 LOCATION:COCA-COLA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
