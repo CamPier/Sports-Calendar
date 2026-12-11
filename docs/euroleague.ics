@@ -3395,45 +3395,49 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Real Madrid @ Paris Basketball
+SUMMARY:🇪🇺 Real Madrid @ Paris Basketball (75-80)
 DTSTART:20261210T194500Z
 DTEND:20261210T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T062838Z
 UID:bf83d666a1b30b60689c3aac93d0972f@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Paris Basketball\nOspite: Real
   Madrid\nCircuito/Arena: ADIDAS ARENA\nGiornata/Round: 16\nFase: Group Reg
- ular Season\nStato: scheduled
+ ular Season\nRisultato: Paris Basketball 80 - 75 Real Madrid\nStato: finis
+ hed
 LOCATION:ADIDAS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Valencia Basket
+SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Valencia Basket (117
+ -104)
 DTSTART:20261210T193000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T062838Z
 UID:05af8a575011aca757c5b9a6e8209bec@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Valencia Basket\nOspite: Crven
  a Zvezda Meridianbet Belgrade\nCircuito/Arena: ROIG ARENA\nGiornata/Round:
-  16\nFase: Group Regular Season\nStato: scheduled
+  16\nFase: Group Regular Season\nRisultato: Valencia Basket 104 - 117 Crve
+ na Zvezda Meridianbet Belgrade\nStato: finished
 LOCATION:ROIG ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Bayern Munich @ Armani Olimpia Milan
+SUMMARY:🇪🇺 FC Bayern Munich @ Armani Olimpia Milan (66-81)
 DTSTART:20261210T193000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261211T062838Z
 UID:055872a9675ae0401426e39634bd6310@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Armani Olimpia Milan\nOspite: 
  FC Bayern Munich\nCircuito/Arena: UNIPOL FORUM\nGiornata/Round: 16\nFase: 
- Group Regular Season\nStato: scheduled
+ Group Regular Season\nRisultato: Armani Olimpia Milan 81 - 66 FC Bayern Mu
+ nich\nStato: finished
 LOCATION:UNIPOL FORUM
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
