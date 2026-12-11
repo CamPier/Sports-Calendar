@@ -11966,13 +11966,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 APU Old Wild West Udine @ Virtus Costa Bologna
 DTSTART:20261213T171500Z
 DTEND:20261213T194500Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261211T114305Z
 UID:5c9e4d57652dfeb5fef200af125640d3@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: APU Old
-  Wild West Udine\nCircuito/Arena: PalaDozza\nCittà: Bologna\nGiornata/Rou
- nd: 11� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
-LOCATION:PalaDozza\, Bologna
+  Wild West Udine\nCircuito/Arena: Unipol Hall\nCittà: Bologna\nGiornata/R
+ ound: 11� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedul
+ ed
+LOCATION:Unipol Hall\, Bologna
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
@@ -12105,14 +12106,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Bertram Derthona Tortona @ Virtus Costa Bologna
 DTSTART:20261226T190000Z
 DTEND:20261226T213000Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261211T114305Z
 UID:6bf3801e50c16be96b7ab74b9f880d3d@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Bertram
-  Derthona Tortona\nCircuito/Arena: PalaDozza\nCittà: Bologna\nGiornata/Ro
- und: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedule
- d
-LOCATION:PalaDozza\, Bologna
+  Derthona Tortona\nCircuito/Arena: Unipol Hall\nCittà: Bologna\nGiornata/
+ Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedu
+ led
+LOCATION:Unipol Hall\, Bologna
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
@@ -12438,12 +12439,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ Virtus Costa Bologna
 DTSTART:20270109T230000Z
 DTEND:20270110T013000Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261211T114305Z
 UID:fcd829a21308a36226d0d6a6f9816df4@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Acqua S
- .Bernardo Cantù\nGiornata/Round: 15� Giornata\nFase: LBA – Regular Se
- ason 2026/27\nStato: scheduled
+ .Bernardo Cantù\nCircuito/Arena: Unipol Hall\nCittà: Bologna\nGiornata/R
+ ound: 15� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedul
+ ed
+LOCATION:Unipol Hall\, Bologna
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
