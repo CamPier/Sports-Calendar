@@ -2120,28 +2120,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Venezia @ Cagliari
+SUMMARY:⚽ Venezia @ Cagliari (0-0)
 DTSTART:20261212T140000Z
 DTEND:20261212T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261212T203608Z
 UID:5663d3b97edaeabee7d7c558352ce7a0@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Cagliari\nOspite: Venezia\nCircui
- to/Arena: Unipol Domus\nCittà: Cagliari\nStato: scheduled
+ to/Arena: Unipol Domus\nCittà: Cagliari\nRisultato: Cagliari 0 - 0 Venezi
+ a\nStato: finished
 LOCATION:Unipol Domus\, Cagliari
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Sassuolo @ Lecce
+SUMMARY:⚽ Sassuolo @ Lecce (1-0)
 DTSTART:20261212T170000Z
 DTEND:20261212T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261212T203608Z
 UID:e8feb29b6048042e623f35c8420ac942@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Sassuolo\nCircuito
- /Arena: Via Del Mare\nCittà: Lecce\nStato: scheduled
+ /Arena: Via Del Mare\nCittà: Lecce\nRisultato: Lecce 0 - 1 Sassuolo\nStat
+ o: finished
 LOCATION:Via Del Mare\, Lecce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2151,13 +2153,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Bologna @ Como
 DTSTART:20261212T194500Z
 DTEND:20261212T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261212T203608Z
 UID:8df4e86b785c396d2e9a65647ca3437b@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Bologna\nCircuito/A
- rena: Giuseppe Sinigaglia\nCittà: Como\nStato: scheduled
+ rena: Giuseppe Sinigaglia\nCittà: Como\nStato: live
 LOCATION:Giuseppe Sinigaglia\, Como
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
