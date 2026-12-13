@@ -2165,42 +2165,45 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ AS Roma @ Lazio
+SUMMARY:⚽ AS Roma @ Lazio (1-2)
 DTSTART:20261213T113000Z
 DTEND:20261213T140000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261213T195127Z
 UID:f504a936fb9f3a169d32912ae5e9df33@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lazio\nOspite: AS Roma\nCircuito/
- Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ Arena: Olimpico\nCittà: Roma\nRisultato: Lazio 2 - 1 AS Roma\nStato: fini
+ shed
 LOCATION:Olimpico\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Torino @ Internazionale
+SUMMARY:⚽ Torino @ Internazionale (3-3)
 DTSTART:20261213T140000Z
 DTEND:20261213T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261213T195127Z
 UID:98ccc1e04805097ed21cd1a7b454b0c6@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Internazionale\nOspite: Torino\nC
- ircuito/Arena: San Siro\nCittà: Milano\nStato: scheduled
+ ircuito/Arena: San Siro\nCittà: Milano\nRisultato: Internazionale 3 - 3 T
+ orino\nStato: finished
 LOCATION:San Siro\, Milano
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Fiorentina @ Parma
+SUMMARY:⚽ Fiorentina @ Parma (0-1)
 DTSTART:20261213T170000Z
 DTEND:20261213T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261213T195127Z
 UID:b0d4b91bda6c7c667187b08735a62526@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Parma\nOspite: Fiorentina\nCircui
- to/Arena: Ennio Tardini\nCittà: Parma\nStato: scheduled
+ to/Arena: Ennio Tardini\nCittà: Parma\nRisultato: Parma 1 - 0 Fiorentina\
+ nStato: finished
 LOCATION:Ennio Tardini\, Parma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2210,13 +2213,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ AC Milan @ Napoli
 DTSTART:20261213T194500Z
 DTEND:20261213T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261213T195127Z
 UID:d22015a764337b72bfcb7a12b76a3791@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Napoli\nOspite: AC Milan\nCircuit
- o/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: scheduled
+ o/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: live
 LOCATION:Stadio Diego Armando Maradona\, Napoli
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
