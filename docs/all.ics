@@ -550,16 +550,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Atlanta Hawks @ Portland Trail Blazers
+SUMMARY:🏀 Atlanta Hawks @ Portland Trail Blazers (121-114)
 DTSTART:20261213T030000Z
 DTEND:20261213T053000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261213T094647Z
 UID:2916fef855d0a398e9849658e27a136d@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Atlan
- ta Hawks\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
+ ta Hawks\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Portla
+ nd Trail Blazers 114 - 121 Atlanta Hawks\nStato: finished
 LOCATION:Moda Center\, Portland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -11434,138 +11435,6 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Longobardi Scafati Basket @ BC Roma (90-103)
-DTSTART:20261031T190000Z
-DTEND:20261031T213000Z
-DTSTAMP:20261213T051055Z
-UID:ad32c44d5146d324c09700543d5271bd@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Longobardi Scafati B
- asket\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Roun
- d: 6� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: BC Roma
-  103 - 90 Longobardi Scafati Basket\nStato: finished
-LOCATION:Palazzetto dello Sport\, Roma
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Openjobmetis Varese @ Tezenis Verona (99-88)
-DTSTART:20261031T190000Z
-DTEND:20261031T213000Z
-DTSTAMP:20261213T051055Z
-UID:ab68e75bef14cc12dc5062056b44fb4b@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Openjobmetis 
- Varese\nCircuito/Arena: Pala MAGIS\nCittà: Verona\nGiornata/Round: 6� G
- iornata\nFase: LBA – Regular Season 2026/27\nRisultato: Tezenis Verona 8
- 8 - 99 Openjobmetis Varese\nStato: finished
-LOCATION:Pala MAGIS\, Verona
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ Nutribullet Treviso Basket (68
- -81)
-DTSTART:20261031T193000Z
-DTEND:20261031T220000Z
-DTSTAMP:20261213T051055Z
-UID:a7437398bc6dae0ec62319cd59a1ff60@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: U
- NA Hotels Reggio Emilia\nCircuito/Arena: Palaverde\nCittà: Villorba\nGior
- nata/Round: 6� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato
- : Nutribullet Treviso Basket 81 - 68 UNA Hotels Reggio Emilia\nStato: fini
- shed
-LOCATION:Palaverde\, Villorba
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Umana Reyer Venezia @ Napoli Basketball (81-99)
-DTSTART:20261101T110000Z
-DTEND:20261101T133000Z
-DTSTAMP:20261213T051055Z
-UID:7b557a283026eab3edad1aa33169455a@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Umana Reye
- r Venezia\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Round: 6
- � Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Napoli Bask
- etball 99 - 81 Umana Reyer Venezia\nStato: finished
-LOCATION:Alcott Arena\, Napoli
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Maxima Roma @ Dolomiti Energia Trentino (88-62)
-DTSTART:20261101T150000Z
-DTEND:20261101T173000Z
-DTSTAMP:20261213T051055Z
-UID:91cb3197f637fc1287db2d5a64f5ac43@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: Ma
- xima Roma\nCircuito/Arena: BTS Arena\nCittà: Trento\nGiornata/Round: 6�
-  Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Dolomiti Energ
- ia Trentino 62 - 88 Maxima Roma\nStato: finished
-LOCATION:BTS Arena\, Trento
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Bertram Derthona Tortona @ APU Old Wild West Udine (77-86
- )
-DTSTART:20261101T160000Z
-DTEND:20261101T183000Z
-DTSTAMP:20261213T051055Z
-UID:77a45401398f76c26069962cf97ec78e@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Bert
- ram Derthona Tortona\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udi
- ne\nGiornata/Round: 6� Giornata\nFase: LBA – Regular Season 2026/27\nR
- isultato: APU Old Wild West Udine 86 - 77 Bertram Derthona Tortona\nStato:
-  finished
-LOCATION:PalaCarnera Credifriuli\, Udine
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Pallacanestro Trieste @ Virtus Costa Bologna (100-93)
-DTSTART:20261102T190000Z
-DTEND:20261102T213000Z
-DTSTAMP:20261213T051055Z
-UID:2ee45021d2804f33114f58c73ecde8b5@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Pallaca
- nestro Trieste\nCircuito/Arena: PalaDozza\nCittà: Bologna\nGiornata/Round
- : 6� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Virtus C
- osta Bologna 93 - 100 Pallacanestro Trieste\nStato: finished
-LOCATION:PalaDozza\, Bologna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Armani Olimpia Milano @ Acqua S.Bernardo Cantù (95-82)
-DTSTART:20261102T193000Z
-DTEND:20261102T220000Z
-DTSTAMP:20261213T051055Z
-UID:bef2746329191884a832b9f1619c75c1@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Arma
- ni Olimpia Milano\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/Roun
- d: 6� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Acqua S
- .Bernardo Cantù 82 - 95 Armani Olimpia Milano\nStato: finished
-LOCATION:PalaDesio\, Desio
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🇮🇹 Umana Reyer Venezia @ UNA Hotels Reggio Emilia (83-78)
 DTSTART:20261107T190000Z
 DTEND:20261107T213000Z
@@ -11692,6 +11561,138 @@ DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Tezenis
  Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Virtus Costa Bo
  logna 95 - 81 Tezenis Verona\nStato: finished
 LOCATION:PalaDozza\, Bologna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Openjobmetis Varese @ UNA Hotels Reggio Emilia (99-84)
+DTSTART:20261114T190000Z
+DTEND:20261114T213000Z
+DTSTAMP:20261213T094647Z
+UID:0ae4a547d7c4d2582a444248ea5b0c34@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Ope
+ njobmetis Varese\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGi
+ ornata/Round: 8� Giornata\nFase: LBA – Regular Season 2026/27\nRisulta
+ to: UNA Hotels Reggio Emilia 84 - 99 Openjobmetis Varese\nStato: finished
+LOCATION:PalaBigi\, Reggio nell'Emilia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Tezenis Verona @ BC Roma (89-88)
+DTSTART:20261114T193000Z
+DTEND:20261114T220000Z
+DTSTAMP:20261213T094647Z
+UID:e369a5f3c125391574aa29f831e12a76@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Tezenis Verona\nCirc
+ uito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round: 8� Gio
+ rnata\nFase: LBA – Regular Season 2026/27\nRisultato: BC Roma 88 - 89 Te
+ zenis Verona\nStato: finished
+LOCATION:Palazzetto dello Sport\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ Nutribullet Treviso Basket (8
+ 1-91)
+DTSTART:20261115T150000Z
+DTEND:20261115T173000Z
+DTSTAMP:20261213T094647Z
+UID:5269cb29c57a3d47e67e0d6dd2eb1080@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: L
+ ongobardi Scafati Basket\nCircuito/Arena: Palaverde\nCittà: Villorba\nGio
+ rnata/Round: 8� Giornata\nFase: LBA – Regular Season 2026/27\nRisultat
+ o: Nutribullet Treviso Basket 91 - 81 Longobardi Scafati Basket\nStato: fi
+ nished
+LOCATION:Palaverde\, Villorba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Pallacanestro Trieste @ Napoli Basketball (89-90)
+DTSTART:20261115T160000Z
+DTEND:20261115T183000Z
+DTSTAMP:20261213T094647Z
+UID:54bcb9880cd975075a3dd68bac841964@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Pallacanes
+ tro Trieste\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Round:
+  8� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Napoli Ba
+ sketball 90 - 89 Pallacanestro Trieste\nStato: finished
+LOCATION:Alcott Arena\, Napoli
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Bertram Derthona Tortona @ Acqua S.Bernardo Cantù (106-9
+ 2)
+DTSTART:20261115T163000Z
+DTEND:20261115T190000Z
+DTSTAMP:20261213T094647Z
+UID:e32e7c6f04d181c049cba866c55f7bce@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Bert
+ ram Derthona Tortona\nCircuito/Arena: PalaDesio\nCittà: Desio\nGiornata/R
+ ound: 8� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Acqu
+ a S.Bernardo Cantù 92 - 106 Bertram Derthona Tortona\nStato: finished
+LOCATION:PalaDesio\, Desio
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Maxima Roma @ Umana Reyer Venezia (81-88)
+DTSTART:20261115T170000Z
+DTEND:20261115T193000Z
+DTSTAMP:20261213T094647Z
+UID:3ea217028c5cf15ea39c0e7b904d31d2@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Maxima R
+ oma\nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGiornata/Round:
+  8� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Umana Rey
+ er Venezia 88 - 81 Maxima Roma\nStato: finished
+LOCATION:Palasport Taliercio\, Venezia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Armani Olimpia Milano @ APU Old Wild West Udine (83-70)
+DTSTART:20261115T171500Z
+DTEND:20261115T194500Z
+DTSTAMP:20261213T094647Z
+UID:6b319f11704cd5a347ef8141cfb06055@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Arma
+ ni Olimpia Milano\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udine\
+ nGiornata/Round: 8� Giornata\nFase: LBA – Regular Season 2026/27\nRisu
+ ltato: APU Old Wild West Udine 70 - 83 Armani Olimpia Milano\nStato: finis
+ hed
+LOCATION:PalaCarnera Credifriuli\, Udine
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Dolomiti Energia Trentino (88-75)
+DTSTART:20261115T180000Z
+DTEND:20261115T203000Z
+DTSTAMP:20261213T094647Z
+UID:254bd659310fe5b7b344879aa66b3d89@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: Vi
+ rtus Costa Bologna\nCircuito/Arena: BTS Arena\nCittà: Trento\nGiornata/Ro
+ und: 8� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Dolom
+ iti Energia Trentino 75 - 88 Virtus Costa Bologna\nStato: finished
+LOCATION:BTS Arena\, Trento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
@@ -14073,6 +14074,118 @@ COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Openjobmetis Varese\
  nGiornata/Round: 28� Giornata\nFase: LBA – Regular Season 2026/27\nSta
  to: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Nutribullet Treviso Basket @ APU Old Wild West Udine
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:abf496e78ae84e495c7b1fc2464e9ef2@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Nutr
+ ibullet Treviso Basket\nGiornata/Round: 29� Giornata\nFase: LBA – Regu
+ lar Season 2026/27\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 BC Roma @ Dolomiti Energia Trentino
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:9dc3fc4311413dc81ec037f5eb39691e@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Dolomiti Energia Trentino\nOspite: BC
+  Roma\nGiornata/Round: 29� Giornata\nFase: LBA – Regular Season 2026/2
+ 7\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Napoli Basketball @ Pallacanestro Trieste
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:4cd635d005c7209377ce1df7e00ffdfd@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Napoli
+  Basketball\nGiornata/Round: 29� Giornata\nFase: LBA – Regular Season 
+ 2026/27\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Tezenis Verona @ Armani Olimpia Milano
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:eba9f34ba0a59fcbf7f605b01edc2da4@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Tezeni
+ s Verona\nGiornata/Round: 29� Giornata\nFase: LBA – Regular Season 202
+ 6/27\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Longobardi Scafati Basket @ UNA Hotels Reggio Emilia
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:ffd41e134cc1aca5d4dae8eb61f07a74@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Lon
+ gobardi Scafati Basket\nGiornata/Round: 29� Giornata\nFase: LBA – Regu
+ lar Season 2026/27\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Openjobmetis Varese @ Maxima Roma
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:3151df6b052c39bc10ad50d3f4f039fb@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Openjobmetis Var
+ ese\nGiornata/Round: 29� Giornata\nFase: LBA – Regular Season 2026/27\
+ nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Virtus Costa Bologna @ Bertram Derthona Tortona
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:094cbd42b098762e6491fb3b3c497b35@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: Vir
+ tus Costa Bologna\nGiornata/Round: 29� Giornata\nFase: LBA – Regular S
+ eason 2026/27\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇮🇹 Umana Reyer Venezia @ Acqua S.Bernardo Cantù
+DTSTART:20270501T220000Z
+DTEND:20270502T003000Z
+DTSTAMP:20261213T094647Z
+UID:1f9d28edbf779f3813a18aacf8a6c713@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Uman
+ a Reyer Venezia\nGiornata/Round: 29� Giornata\nFase: LBA – Regular Sea
+ son 2026/27\nStato: scheduled
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
@@ -23191,6 +23304,338 @@ LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#E10600
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 PT GRAND PRIX OF THAILAND
+DTSTART:20260301T130000Z
+DTEND:20260301T150000Z
+DTSTAMP:20261213T094647Z
+UID:c3f837f68f53d45c035e7c35cc0549e7@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: PT GRAND PRIX OF THAILAND\nOspite:
+  Gara\nCircuito/Arena: Chang International Circuit\nGiornata/Round: Round 
+ 1\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Chang International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 ESTRELLA GALICIA 0\,0 GRAND PRIX OF BRAZIL
+DTSTART:20260322T130000Z
+DTEND:20260322T150000Z
+DTSTAMP:20261213T094647Z
+UID:445d533fba5933cd90589c27b9657837@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: ESTRELLA GALICIA 0\,0 GRAND PRIX O
+ F BRAZIL\nOspite: Gara\nCircuito/Arena: Autódromo Internacional de Goiân
+ ia – Ayrton Senna\nGiornata/Round: Round 2\nFase: MotoGP\, Moto2\, Moto3
+ \nStato: finished
+LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 RED BULL GRAND PRIX OF THE UNITED STATES
+DTSTART:20260329T130000Z
+DTEND:20260329T150000Z
+DTSTAMP:20261213T094647Z
+UID:de79c10e2988f2a0d5cb5e687ab70609@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF THE UNITED 
+ STATES\nOspite: Gara\nCircuito/Arena: Circuit Of The Americas\nGiornata/Ro
+ und: Round 3\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:Circuit Of The Americas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 ESTRELLA GALICIA 0\,0 GRAND PRIX OF SPAIN
+DTSTART:20260426T130000Z
+DTEND:20260426T150000Z
+DTSTAMP:20261213T094647Z
+UID:075765d3c3562277402689ab3cafdbba@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: ESTRELLA GALICIA 0\,0 GRAND PRIX O
+ F SPAIN\nOspite: Gara\nCircuito/Arena: Circuito de Jerez - Ángel Nieto\nG
+ iornata/Round: Round 4\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Circuito de Jerez - Ángel Nieto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MICHELIN® GRAND PRIX OF FRANCE
+DTSTART:20260510T130000Z
+DTEND:20260510T150000Z
+DTSTAMP:20261213T094647Z
+UID:982675f49db05561f341ad9c89f74186@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MICHELIN® GRAND PRIX OF FRANCE\nO
+ spite: Gara\nCircuito/Arena: Le Mans\nGiornata/Round: Round 5\nFase: MotoG
+ P\, Moto2\, Moto3\nStato: finished
+LOCATION:Le Mans
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MONSTER ENERGY GRAND PRIX OF CATALUNYA
+DTSTART:20260517T130000Z
+DTEND:20260517T150000Z
+DTSTAMP:20261213T094647Z
+UID:5cd2af952b1a95e51d147ac42786a1b3@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MONSTER ENERGY GRAND PRIX OF CATAL
+ UNYA\nOspite: Gara\nCircuito/Arena: Circuit de Barcelona-Catalunya\nGiorna
+ ta/Round: Round 6\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Circuit de Barcelona-Catalunya
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 BREMBO GRAND PRIX OF ITALY
+DTSTART:20260531T130000Z
+DTEND:20260531T150000Z
+DTSTAMP:20261213T094647Z
+UID:a595a5f32118384cc28b71a2c57fa22a@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: BREMBO GRAND PRIX OF ITALY\nOspite
+ : Gara\nCircuito/Arena: Autodromo Internazionale del Mugello\nGiornata/Rou
+ nd: Round 7\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:Autodromo Internazionale del Mugello
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF HUNGARY
+DTSTART:20260607T130000Z
+DTEND:20260607T150000Z
+DTSTAMP:20261213T094647Z
+UID:d6d6ccbf9bd3f21b0c02efc96a818b0c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF HUNGARY\nOspite: Gar
+ a\nCircuito/Arena: Balaton Park\nGiornata/Round: Round 8\nFase: MotoGP\, M
+ oto2\, Moto3\nStato: finished
+LOCATION:Balaton Park
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MONSTER ENERGY GRAND PRIX OF CZECHIA
+DTSTART:20260621T130000Z
+DTEND:20260621T150000Z
+DTSTAMP:20261213T094647Z
+UID:1c83de031c862c91f2e43899fd9b37ee@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MONSTER ENERGY GRAND PRIX OF CZECH
+ IA\nOspite: Gara\nCircuito/Arena: CREDITAS Autodrom Brno\nGiornata/Round: 
+ Round 9\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:CREDITAS Autodrom Brno
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 TISSOT GRAND PRIX OF THE NETHERLANDS
+DTSTART:20260628T130000Z
+DTEND:20260628T150000Z
+DTSTAMP:20261213T094647Z
+UID:9b65260a93cddcd00f699edfacde3b5c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: TISSOT GRAND PRIX OF THE NETHERLAN
+ DS\nOspite: Gara\nCircuito/Arena: TT Circuit Assen\nGiornata/Round: Round 
+ 10\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:TT Circuit Assen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 LIQUI MOLY GRAND PRIX OF GERMANY
+DTSTART:20260712T130000Z
+DTEND:20260712T150000Z
+DTSTAMP:20261213T094647Z
+UID:6a7eb86353048ceffeae57d21b7c2bb8@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: LIQUI MOLY GRAND PRIX OF GERMANY\n
+ Ospite: Gara\nCircuito/Arena: Sachsenring\nGiornata/Round: Round 11\nFase:
+  MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Sachsenring
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF GREAT BRITAIN
+DTSTART:20260809T130000Z
+DTEND:20260809T150000Z
+DTSTAMP:20261213T094647Z
+UID:b8aac4a15f6fe9012414b51faf39d8fe@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF GREAT 
+ BRITAIN\nOspite: Gara\nCircuito/Arena: Silverstone Circuit\nGiornata/Round
+ : Round 12\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:Silverstone Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MICHELIN® GRAND PRIX OF ARAGON
+DTSTART:20260830T130000Z
+DTEND:20260830T150000Z
+DTSTAMP:20261213T094647Z
+UID:abff51467f0eacdc9b1aca5e0c1b8196@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MICHELIN® GRAND PRIX OF ARAGON\nO
+ spite: Gara\nCircuito/Arena: MotorLand Aragón\nGiornata/Round: Round 13\n
+ Fase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:MotorLand Aragón
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 RED BULL GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA
+DTSTART:20260913T130000Z
+DTEND:20260913T150000Z
+DTSTAMP:20261213T094647Z
+UID:fcb9e9f3a4e860914c9d1d6ea35b164c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF SAN MARINO 
+ AND THE RIMINI RIVIERA\nOspite: Gara\nCircuito/Arena: Misano World Circuit
+  Marco Simoncelli\nGiornata/Round: Round 14\nFase: MotoGP\, Moto2\, Moto3\
+ nStato: finished
+LOCATION:Misano World Circuit Marco Simoncelli
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF AUSTRIA
+DTSTART:20260920T130000Z
+DTEND:20260920T150000Z
+DTSTAMP:20261213T094647Z
+UID:af9a362d5bff4bbbdaa8a8882b6d4e1c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF AUSTRI
+ A\nOspite: Gara\nCircuito/Arena: Red Bull Ring - Spielberg\nGiornata/Round
+ : Round 15\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
+LOCATION:Red Bull Ring - Spielberg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MOTUL GRAND PRIX OF JAPAN
+DTSTART:20261004T130000Z
+DTEND:20261004T150000Z
+DTSTAMP:20261213T094647Z
+UID:fe90727f178d76726b9c449e2695a5ed@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF JAPAN\nOspite:
+  Gara\nCircuito/Arena: Mobility Resort Motegi\nGiornata/Round: Round 16\nF
+ ase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Mobility Resort Motegi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 PERTAMINA GRAND PRIX OF INDONESIA
+DTSTART:20261011T130000Z
+DTEND:20261011T150000Z
+DTSTAMP:20261213T094647Z
+UID:a72ab3e1d220dddc8a79b7d81f9bc684@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: PERTAMINA GRAND PRIX OF INDONESIA\
+ nOspite: Gara\nCircuito/Arena: Pertamina Mandalika International Circuit\n
+ Giornata/Round: Round 17\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Pertamina Mandalika International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 RED BULL GRAND PRIX OF AUSTRALIA
+DTSTART:20261025T130000Z
+DTEND:20261025T150000Z
+DTSTAMP:20261213T094647Z
+UID:1931a5dbfcd406d4ea89b19e7929d517@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF AUSTRALIA\n
+ Ospite: Gara\nCircuito/Arena: Phillip Island\nGiornata/Round: Round 18\nFa
+ se: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Phillip Island
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 PETRONAS GRAND PRIX OF MALAYSIA
+DTSTART:20261101T130000Z
+DTEND:20261101T150000Z
+DTSTAMP:20261213T094647Z
+UID:e89c7c515b9a9884811e9e734d784db4@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: PETRONAS GRAND PRIX OF MALAYSIA\nO
+ spite: Gara\nCircuito/Arena: Petronas Sepang International Circuit\nGiorna
+ ta/Round: Round 19\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Petronas Sepang International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF QATAR
+DTSTART:20261108T130000Z
+DTEND:20261108T150000Z
+DTSTAMP:20261213T094647Z
+UID:29254821dcd3ad528b1547d02c353d38@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF QATAR\
+ nOspite: Gara\nCircuito/Arena: Lusail International Circuit\nGiornata/Roun
+ d: Round 20\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Lusail International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 REPSOL GRAND PRIX OF PORTUGAL
+DTSTART:20261122T130000Z
+DTEND:20261122T150000Z
+DTSTAMP:20261213T094647Z
+UID:de554d9837b9a46d17d8ecde52976269@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: REPSOL GRAND PRIX OF PORTUGAL\nOsp
+ ite: Gara\nCircuito/Arena: Autódromo Internacional do Algarve\nGiornata/R
+ ound: Round 21\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Autódromo Internacional do Algarve
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 MOTUL GRAND PRIX OF VALENCIA
+DTSTART:20261129T130000Z
+DTEND:20261129T150000Z
+DTSTAMP:20261213T094647Z
+UID:eafc5c2ed4ed1f94395c7bd19470ca67@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF VALENCIA\nOspi
+ te: Gara\nCircuito/Arena: Circuit Ricardo Tormo\nGiornata/Round: Round 22\
+ nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+LOCATION:Circuit Ricardo Tormo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎾 ATP @ Next Gen ATP Finals

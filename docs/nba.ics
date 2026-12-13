@@ -550,16 +550,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Atlanta Hawks @ Portland Trail Blazers
+SUMMARY:🏀 Atlanta Hawks @ Portland Trail Blazers (121-114)
 DTSTART:20261213T030000Z
 DTEND:20261213T053000Z
-DTSTAMP:20261213T050734Z
+DTSTAMP:20261213T094422Z
 UID:2916fef855d0a398e9849658e27a136d@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Atlan
- ta Hawks\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
+ ta Hawks\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Portla
+ nd Trail Blazers 114 - 121 Atlanta Hawks\nStato: finished
 LOCATION:Moda Center\, Portland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
