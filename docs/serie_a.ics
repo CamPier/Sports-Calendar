@@ -2150,16 +2150,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Bologna @ Como
+SUMMARY:⚽ Bologna @ Como (1-2)
 DTSTART:20261212T194500Z
 DTEND:20261212T221500Z
-DTSTAMP:20261212T203608Z
+DTSTAMP:20261213T051052Z
 UID:8df4e86b785c396d2e9a65647ca3437b@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Bologna\nCircuito/A
- rena: Giuseppe Sinigaglia\nCittà: Como\nStato: live
+ rena: Giuseppe Sinigaglia\nCittà: Como\nRisultato: Como 2 - 1 Bologna\nSt
+ ato: finished
 LOCATION:Giuseppe Sinigaglia\, Como
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
