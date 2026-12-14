@@ -2210,16 +2210,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ AC Milan @ Napoli
+SUMMARY:⚽ AC Milan @ Napoli (1-1)
 DTSTART:20261213T194500Z
 DTEND:20261213T221500Z
-DTSTAMP:20261213T195127Z
+DTSTAMP:20261214T041736Z
 UID:d22015a764337b72bfcb7a12b76a3791@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Napoli\nOspite: AC Milan\nCircuit
- o/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nStato: live
+ o/Arena: Stadio Diego Armando Maradona\nCittà: Napoli\nRisultato: Napoli 
+ 1 - 1 AC Milan\nStato: finished
 LOCATION:Stadio Diego Armando Maradona\, Napoli
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
