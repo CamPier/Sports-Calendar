@@ -2225,28 +2225,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Genoa @ Atalanta
+SUMMARY:⚽ Genoa @ Atalanta (0-3)
 DTSTART:20261214T173000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261214T221234Z
 UID:8f20873b61d3e9ac290bbc1146289d1d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Atalanta\nOspite: Genoa\nCircuito
- /Arena: New Balance Arena\nCittà: Bergamo\nStato: scheduled
+ /Arena: New Balance Arena\nCittà: Bergamo\nRisultato: Atalanta 3 - 0 Geno
+ a\nStato: finished
 LOCATION:New Balance Arena\, Bergamo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Monza @ Juventus
+SUMMARY:⚽ Monza @ Juventus (2-1)
 DTSTART:20261214T194500Z
 DTEND:20261214T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261214T221234Z
 UID:9c24996d7f509baa331322d4d6ada75f@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Monza\nCircuito
- /Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
+ /Arena: Allianz Stadium\nCittà: Torino\nRisultato: Juventus 1 - 2 Monza\n
+ Stato: finished
 LOCATION:Allianz Stadium\, Torino
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
