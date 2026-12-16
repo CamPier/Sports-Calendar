@@ -624,15 +624,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Cleveland Cavaliers
+SUMMARY:🏀 San Antonio Spurs @ Cleveland Cavaliers (117-113)
 DTSTART:20261216T010000Z
 DTEND:20261216T033000Z
-DTSTAMP:20261209T070009Z
+DTSTAMP:20261216T062449Z
 UID:85d38704a0b1f4fd9ce975a3612bb2e8@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: San Anto
- nio Spurs\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: schedul
- ed
+ nio Spurs\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nRisultato: Cle
+ veland Cavaliers 113 - 117 San Antonio Spurs\nStato: finished
 LOCATION:Rocket Arena\, Cleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -642,13 +642,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers
 DTSTART:20261216T040000Z
 DTEND:20261216T063000Z
-DTSTAMP:20261209T070009Z
+DTSTAMP:20261216T062449Z
 UID:25e8a4d5350ced663267603aa1df1db0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
- r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
+ r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
 LOCATION:Moda Center\, Portland
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
