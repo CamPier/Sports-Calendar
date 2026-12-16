@@ -3229,106 +3229,114 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Bayern Munich @ Real Madrid
+SUMMARY:🇪🇺 FC Bayern Munich @ Real Madrid (100-99)
 DTSTART:20261215T194500Z
 DTEND:20261215T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:4719caecff58e9a08d610714ab4a9518@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Real Madrid\nOspite: FC Bayern
   Munich\nCircuito/Arena: MOVISTAR ARENA\nGiornata/Round: 17\nFase: Group R
- egular Season\nStato: scheduled
+ egular Season\nRisultato: Real Madrid 99 - 100 FC Bayern Munich\nStato: fi
+ nished
 LOCATION:MOVISTAR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ Paris Basketball
+SUMMARY:🇪🇺 Olympiacos Piraeus @ Paris Basketball (71-64)
 DTSTART:20261215T194500Z
 DTEND:20261215T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:e13ced26c6db42534bf46f623fd3c2b4@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Paris Basketball\nOspite: Olym
  piacos Piraeus\nCircuito/Arena: ADIDAS ARENA\nGiornata/Round: 17\nFase: Gr
- oup Regular Season\nStato: scheduled
+ oup Regular Season\nRisultato: Paris Basketball 64 - 71 Olympiacos Piraeus
+ \nStato: finished
 LOCATION:ADIDAS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna
+SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna (83-96)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261211T214934Z
+DTSTAMP:20261216T005833Z
 UID:662879f88042f35139f31da1c198a513@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: LDLC A
  SVEL Villeurbanne\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 17\nFase: 
- Group Regular Season\nStato: scheduled
+ Group Regular Season\nRisultato: Virtus Bologna 96 - 83 LDLC ASVEL Villeur
+ banne\nStato: finished
 LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Dubai Basketball @ Valencia Basket
+SUMMARY:🇪🇺 Dubai Basketball @ Valencia Basket (77-94)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:9f504818dbcb0a37423afa8caf61199b@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Valencia Basket\nOspite: Dubai
   Basketball\nCircuito/Arena: ROIG ARENA\nGiornata/Round: 17\nFase: Group R
- egular Season\nStato: scheduled
+ egular Season\nRisultato: Valencia Basket 94 - 77 Dubai Basketball\nStato:
+  finished
 LOCATION:ROIG ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Fenerbahce Tarfin Istanbul (65-75)
 DTSTART:20261215T191500Z
 DTEND:20261215T214500Z
-DTSTAMP:20261116T132743Z
+DTSTAMP:20261216T005833Z
 UID:62944de154989f2971bb99a164e7eba3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Hapoel IBI Tel Aviv\nCircuito/Arena: BMW PARK\nGiornata/Round: 17\nF
- ase: Group Regular Season\nStato: scheduled
+ ase: Group Regular Season\nRisultato: Fenerbahce Tarfin Istanbul 75 - 65 H
+ apoel IBI Tel Aviv\nStato: finished
 LOCATION:BMW PARK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Anadolu Efes Istanbul
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Anadolu Efes Istanbul (76
+ -89)
 DTSTART:20261215T171500Z
 DTEND:20261215T194500Z
-DTSTAMP:20261116T132743Z
+DTSTAMP:20261216T005833Z
 UID:ce090bc7b0066e8032c7ed13baabe8c8@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Anadolu Efes Istanbul\nOspite:
   Partizan Mozzart Bet Belgrade\nCircuito/Arena: TURKCELL BASKETBALL DEVELO
- PMENT CENTER\nGiornata/Round: 17\nFase: Group Regular Season\nStato: sched
- uled
+ PMENT CENTER\nGiornata/Round: 17\nFase: Group Regular Season\nRisultato: A
+ nadolu Efes Istanbul 89 - 76 Partizan Mozzart Bet Belgrade\nStato: finishe
+ d
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Zalgiris Kaunas @ Maccabi Rapyd Tel Aviv
+SUMMARY:🇪🇺 Zalgiris Kaunas @ Maccabi Rapyd Tel Aviv (93-77)
 DTSTART:20261215T170000Z
 DTEND:20261215T193000Z
-DTSTAMP:20261123T154811Z
+DTSTAMP:20261216T005833Z
 UID:7396db587578c5fbc2c6442e13c6e536@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
  : Zalgiris Kaunas\nCircuito/Arena: SPYROS KYPRIANOU ATHLETIC CENTER\nGiorn
- ata/Round: 17\nFase: Group Regular Season\nStato: scheduled
+ ata/Round: 17\nFase: Group Regular Season\nRisultato: Maccabi Rapyd Tel Av
+ iv 77 - 93 Zalgiris Kaunas\nStato: finished
 LOCATION:SPYROS KYPRIANOU ATHLETIC CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -7049,90 +7057,94 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Bahcesehir College Istanbul @ Kids&Us Manresa
+SUMMARY:⭐ Bahcesehir College Istanbul @ Kids&Us Manresa (77-65)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:2540bc77e9df8c4644151ef841a1b974@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Kids&Us Manresa\nOspite: Bahceseh
  ir College Istanbul\nCircuito/Arena: PAVELLO NOU CONGOST\nGiornata/Round: 
- 10\nFase: Group D\nStato: scheduled
+ 10\nFase: Group D\nRisultato: Kids&Us Manresa 65 - 77 Bahcesehir College I
+ stanbul\nStato: finished
 LOCATION:PAVELLO NOU CONGOST
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Slask Wroclaw @ Napoli Basketball
+SUMMARY:⭐ Slask Wroclaw @ Napoli Basketball (75-77)
 DTSTART:20261215T190000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:dba40470d80ac25a4d5004f27ba544e7@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Napoli Basketball\nOspite: Slask 
  Wroclaw\nCircuito/Arena: ALCOTT ARENA\nGiornata/Round: 10\nFase: Group C\n
- Stato: scheduled
+ Risultato: Napoli Basketball 77 - 75 Slask Wroclaw\nStato: finished
 LOCATION:ALCOTT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Le Mans Sarthe Basket @ Rostock Seawolves
+SUMMARY:⭐ Le Mans Sarthe Basket @ Rostock Seawolves (97-99)
 DTSTART:20261215T190000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:8e904c1b14f717e09f4f0b060d09a139@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Rostock Seawolves\nOspite: Le Man
  s Sarthe Basket\nCircuito/Arena: STADTHALLE ROSTOCK\nGiornata/Round: 10\nF
- ase: Group A\nStato: scheduled
+ ase: Group A\nRisultato: Rostock Seawolves 99 - 97 Le Mans Sarthe Basket\n
+ Stato: finished
 LOCATION:STADTHALLE ROSTOCK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ London Lions @ Skyliners Frankfurt
+SUMMARY:⭐ London Lions @ Skyliners Frankfurt (89-88)
 DTSTART:20261215T183000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:68ce7edf2ac049295c80e58dacd6f74b@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Skyliners Frankfurt\nOspite: Lond
  on Lions\nCircuito/Arena: SUWAG ENERGIE ARENA\nGiornata/Round: 10\nFase: G
- roup B\nStato: scheduled
+ roup B\nRisultato: Skyliners Frankfurt 88 - 89 London Lions\nStato: finish
+ ed
 LOCATION:SUWAG ENERGIE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Aris Thessaloniki @ Baglietto Derthona Tortona
+SUMMARY:⭐ Aris Thessaloniki @ Baglietto Derthona Tortona (104-86)
 DTSTART:20261215T183000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:146c969334791e2f637bc32e635dda9d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Baglietto Derthona Tortona\nOspit
  e: Aris Thessaloniki\nCircuito/Arena: NOVA ARENA\nGiornata/Round: 10\nFase
- : Group A\nStato: scheduled
+ : Group A\nRisultato: Baglietto Derthona Tortona 86 - 104 Aris Thessalonik
+ i\nStato: finished
 LOCATION:NOVA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Roma Basketball @ Balkan Botevgrad
+SUMMARY:⭐ Roma Basketball @ Balkan Botevgrad (79-57)
 DTSTART:20261215T170000Z
 DTEND:20261215T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T005833Z
 UID:0f11115e588073d25b1211dce9bc94f6@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Balkan Botevgrad\nOspite: Roma Ba
  sketball\nCircuito/Arena: ARENA BOTEVGRAD\nGiornata/Round: 10\nFase: Group
-  D\nStato: scheduled
+  D\nRisultato: Balkan Botevgrad 57 - 79 Roma Basketball\nStato: finished
 LOCATION:ARENA BOTEVGRAD
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

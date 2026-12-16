@@ -9,67 +9,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:🏀 Miami Heat @ Indiana Pacers (110-138)
-DTSTART:20261208T000000Z
-DTEND:20261208T023000Z
-DTSTAMP:20261208T025233Z
-UID:fc409afe1cc35b6fd53073315f1b0dd4@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Miami Heat\nC
- ircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nRisultato: Ind
- iana Pacers 138 - 110 Miami Heat\nStato: finished
-LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Charlotte Hornets @ Toronto Raptors (111-117)
-DTSTART:20261208T003000Z
-DTEND:20261208T030000Z
-DTSTAMP:20261208T075030Z
-UID:26f251583b3f9d48405b1c72e7b1b1c6@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: Charlotte Ho
- rnets\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nRisultato: Toron
- to Raptors 117 - 111 Charlotte Hornets\nStato: finished
-LOCATION:Scotiabank Arena\, Toronto
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Brooklyn Nets @ Chicago Bulls (118-91)
-DTSTART:20261208T010000Z
-DTEND:20261208T033000Z
-DTSTAMP:20261208T075030Z
-UID:1eb8e1a4bbbaa315aeedc0566e91ec3d@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Brooklyn Nets\
- nCircuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bulls 
- 91 - 118 Brooklyn Nets\nStato: finished
-LOCATION:United Center\, Chicago
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ New Orleans Pelicans (120-119)
-DTSTART:20261208T010000Z
-DTEND:20261208T033000Z
-DTSTAMP:20261208T075030Z
-UID:e56d8a5af534acc06a297939c40d9fb3@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Golden 
- State Warriors\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\
- nRisultato: New Orleans Pelicans 119 - 120 Golden State Warriors\nStato: f
- inished
-LOCATION:Smoothie King Center\, New Orleans
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Boston Celtics @ Atlanta Hawks (111-97)
 DTSTART:20261209T000000Z
 DTEND:20261209T023000Z
@@ -1462,6 +1401,51 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Denver Nuggets\n
  Circuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
 LOCATION:Intuit Dome\, Inglewood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Toronto Raptors @ Washington Wizards
+DTSTART:20261223T000000Z
+DTEND:20261223T023000Z
+DTSTAMP:20261216T005845Z
+UID:85a201e763c02b9bafc85d3ca5b6f6c4@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Washington Wizards\nOspite: Toronto R
+ aptors\nCircuito/Arena: Capital One Arena\nCittà: Washington\nStato: sche
+ duled
+LOCATION:Capital One Arena\, Washington
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Detroit Pistons @ Oklahoma City Thunder
+DTSTART:20261223T010000Z
+DTEND:20261223T033000Z
+DTSTAMP:20261216T005845Z
+UID:94653b276903da1512f7d8ba5cc0e6e7@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Detroi
+ t Pistons\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: sc
+ heduled
+LOCATION:Paycom Center\, Oklahoma City
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Dallas Mavericks @ Golden State Warriors
+DTSTART:20261223T033000Z
+DTEND:20261223T060000Z
+DTSTAMP:20261216T005845Z
+UID:61a0587339f94abc895f5831266d4d39@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Dallas
+  Mavericks\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sc
+ heduled
+LOCATION:Chase Center\, San Francisco
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -4687,106 +4671,114 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Bayern Munich @ Real Madrid
+SUMMARY:🇪🇺 FC Bayern Munich @ Real Madrid (100-99)
 DTSTART:20261215T194500Z
 DTEND:20261215T221500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:4719caecff58e9a08d610714ab4a9518@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Real Madrid\nOspite: FC Bayern
   Munich\nCircuito/Arena: MOVISTAR ARENA\nGiornata/Round: 17\nFase: Group R
- egular Season\nStato: scheduled
+ egular Season\nRisultato: Real Madrid 99 - 100 FC Bayern Munich\nStato: fi
+ nished
 LOCATION:MOVISTAR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ Paris Basketball
+SUMMARY:🇪🇺 Olympiacos Piraeus @ Paris Basketball (71-64)
 DTSTART:20261215T194500Z
 DTEND:20261215T221500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:e13ced26c6db42534bf46f623fd3c2b4@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Paris Basketball\nOspite: Olym
  piacos Piraeus\nCircuito/Arena: ADIDAS ARENA\nGiornata/Round: 17\nFase: Gr
- oup Regular Season\nStato: scheduled
+ oup Regular Season\nRisultato: Paris Basketball 64 - 71 Olympiacos Piraeus
+ \nStato: finished
 LOCATION:ADIDAS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna
+SUMMARY:🇪🇺 LDLC ASVEL Villeurbanne @ Virtus Bologna (83-96)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261211T214948Z
+DTSTAMP:20261216T005845Z
 UID:662879f88042f35139f31da1c198a513@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: LDLC A
  SVEL Villeurbanne\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 17\nFase: 
- Group Regular Season\nStato: scheduled
+ Group Regular Season\nRisultato: Virtus Bologna 96 - 83 LDLC ASVEL Villeur
+ banne\nStato: finished
 LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Dubai Basketball @ Valencia Basket
+SUMMARY:🇪🇺 Dubai Basketball @ Valencia Basket (77-94)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:9f504818dbcb0a37423afa8caf61199b@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Valencia Basket\nOspite: Dubai
   Basketball\nCircuito/Arena: ROIG ARENA\nGiornata/Round: 17\nFase: Group R
- egular Season\nStato: scheduled
+ egular Season\nRisultato: Valencia Basket 94 - 77 Dubai Basketball\nStato:
+  finished
 LOCATION:ROIG ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Hapoel IBI Tel Aviv @ Fenerbahce Tarfin Istanbul (65-75)
 DTSTART:20261215T191500Z
 DTEND:20261215T214500Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261216T005845Z
 UID:62944de154989f2971bb99a164e7eba3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Hapoel IBI Tel Aviv\nCircuito/Arena: BMW PARK\nGiornata/Round: 17\nF
- ase: Group Regular Season\nStato: scheduled
+ ase: Group Regular Season\nRisultato: Fenerbahce Tarfin Istanbul 75 - 65 H
+ apoel IBI Tel Aviv\nStato: finished
 LOCATION:BMW PARK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Anadolu Efes Istanbul
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Anadolu Efes Istanbul (76
+ -89)
 DTSTART:20261215T171500Z
 DTEND:20261215T194500Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261216T005845Z
 UID:ce090bc7b0066e8032c7ed13baabe8c8@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Anadolu Efes Istanbul\nOspite:
   Partizan Mozzart Bet Belgrade\nCircuito/Arena: TURKCELL BASKETBALL DEVELO
- PMENT CENTER\nGiornata/Round: 17\nFase: Group Regular Season\nStato: sched
- uled
+ PMENT CENTER\nGiornata/Round: 17\nFase: Group Regular Season\nRisultato: A
+ nadolu Efes Istanbul 89 - 76 Partizan Mozzart Bet Belgrade\nStato: finishe
+ d
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Zalgiris Kaunas @ Maccabi Rapyd Tel Aviv
+SUMMARY:🇪🇺 Zalgiris Kaunas @ Maccabi Rapyd Tel Aviv (93-77)
 DTSTART:20261215T170000Z
 DTEND:20261215T193000Z
-DTSTAMP:20261123T154828Z
+DTSTAMP:20261216T005845Z
 UID:7396db587578c5fbc2c6442e13c6e536@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
  : Zalgiris Kaunas\nCircuito/Arena: SPYROS KYPRIANOU ATHLETIC CENTER\nGiorn
- ata/Round: 17\nFase: Group Regular Season\nStato: scheduled
+ ata/Round: 17\nFase: Group Regular Season\nRisultato: Maccabi Rapyd Tel Av
+ iv 77 - 93 Zalgiris Kaunas\nStato: finished
 LOCATION:SPYROS KYPRIANOU ATHLETIC CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8507,90 +8499,94 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Bahcesehir College Istanbul @ Kids&Us Manresa
+SUMMARY:⭐ Bahcesehir College Istanbul @ Kids&Us Manresa (77-65)
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:2540bc77e9df8c4644151ef841a1b974@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Kids&Us Manresa\nOspite: Bahceseh
  ir College Istanbul\nCircuito/Arena: PAVELLO NOU CONGOST\nGiornata/Round: 
- 10\nFase: Group D\nStato: scheduled
+ 10\nFase: Group D\nRisultato: Kids&Us Manresa 65 - 77 Bahcesehir College I
+ stanbul\nStato: finished
 LOCATION:PAVELLO NOU CONGOST
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Slask Wroclaw @ Napoli Basketball
+SUMMARY:⭐ Slask Wroclaw @ Napoli Basketball (75-77)
 DTSTART:20261215T190000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:dba40470d80ac25a4d5004f27ba544e7@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Napoli Basketball\nOspite: Slask 
  Wroclaw\nCircuito/Arena: ALCOTT ARENA\nGiornata/Round: 10\nFase: Group C\n
- Stato: scheduled
+ Risultato: Napoli Basketball 77 - 75 Slask Wroclaw\nStato: finished
 LOCATION:ALCOTT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Le Mans Sarthe Basket @ Rostock Seawolves
+SUMMARY:⭐ Le Mans Sarthe Basket @ Rostock Seawolves (97-99)
 DTSTART:20261215T190000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:8e904c1b14f717e09f4f0b060d09a139@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Rostock Seawolves\nOspite: Le Man
  s Sarthe Basket\nCircuito/Arena: STADTHALLE ROSTOCK\nGiornata/Round: 10\nF
- ase: Group A\nStato: scheduled
+ ase: Group A\nRisultato: Rostock Seawolves 99 - 97 Le Mans Sarthe Basket\n
+ Stato: finished
 LOCATION:STADTHALLE ROSTOCK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ London Lions @ Skyliners Frankfurt
+SUMMARY:⭐ London Lions @ Skyliners Frankfurt (89-88)
 DTSTART:20261215T183000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:68ce7edf2ac049295c80e58dacd6f74b@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Skyliners Frankfurt\nOspite: Lond
  on Lions\nCircuito/Arena: SUWAG ENERGIE ARENA\nGiornata/Round: 10\nFase: G
- roup B\nStato: scheduled
+ roup B\nRisultato: Skyliners Frankfurt 88 - 89 London Lions\nStato: finish
+ ed
 LOCATION:SUWAG ENERGIE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Aris Thessaloniki @ Baglietto Derthona Tortona
+SUMMARY:⭐ Aris Thessaloniki @ Baglietto Derthona Tortona (104-86)
 DTSTART:20261215T183000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:146c969334791e2f637bc32e635dda9d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Baglietto Derthona Tortona\nOspit
  e: Aris Thessaloniki\nCircuito/Arena: NOVA ARENA\nGiornata/Round: 10\nFase
- : Group A\nStato: scheduled
+ : Group A\nRisultato: Baglietto Derthona Tortona 86 - 104 Aris Thessalonik
+ i\nStato: finished
 LOCATION:NOVA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Roma Basketball @ Balkan Botevgrad
+SUMMARY:⭐ Roma Basketball @ Balkan Botevgrad (79-57)
 DTSTART:20261215T170000Z
 DTEND:20261215T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261216T005845Z
 UID:0f11115e588073d25b1211dce9bc94f6@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Balkan Botevgrad\nOspite: Roma Ba
  sketball\nCircuito/Arena: ARENA BOTEVGRAD\nGiornata/Round: 10\nFase: Group
-  D\nStato: scheduled
+  D\nRisultato: Balkan Botevgrad 57 - 79 Roma Basketball\nStato: finished
 LOCATION:ARENA BOTEVGRAD
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -17336,24 +17332,24 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Torino @ AC Milan
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
-UID:d6b598d1f7936b1b79e6093ef5ecba27@basketball-calendar.github.io
+SUMMARY:⚽ Internazionale @ Parma
+DTSTART:20270115T173000Z
+DTEND:20270115T200000Z
+DTSTAMP:20261216T005845Z
+UID:cd503708e98fd3c9a51614f9b9f905f6@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Torino\nCircuit
- o/Arena: San Siro\nCittà: Milano\nStato: scheduled
-LOCATION:San Siro\, Milano
+DESCRIPTION:Competizione: Serie A\nCasa: Parma\nOspite: Internazionale\nCi
+ rcuito/Arena: Ennio Tardini\nCittà: Parma\nStato: scheduled
+LOCATION:Ennio Tardini\, Parma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ AS Roma @ Atalanta
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270115T194500Z
+DTEND:20270115T221500Z
+DTSTAMP:20261216T005845Z
 UID:2c5bbefdf96c497859ffa6804a5b0aa2@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Atalanta\nOspite: AS Roma\nCircui
@@ -17365,9 +17361,9 @@ X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Como @ Cagliari
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270116T140000Z
+DTEND:20270116T163000Z
+DTSTAMP:20261216T005845Z
 UID:31d8fb4cca9a598960344fd7e573cc99@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Cagliari\nOspite: Como\nCircuito/
@@ -17378,24 +17374,10 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Genoa @ Juventus
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
-UID:63ecc53ea0bff5bd499dfd885b117a6c@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Genoa\nCircuito
- /Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
-LOCATION:Allianz Stadium\, Torino
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Bologna @ Lazio
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270116T170000Z
+DTEND:20270116T193000Z
+DTSTAMP:20261216T005845Z
 UID:977d6be6150b577edd6cb9027b947559@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lazio\nOspite: Bologna\nCircuito/
@@ -17406,24 +17388,10 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Udinese @ Lecce
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
-UID:4061571b2b9d4372ad2764e8206ccfb4@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Udinese\nCircuito/
- Arena: Via Del Mare\nCittà: Lecce\nStato: scheduled
-LOCATION:Via Del Mare\, Lecce
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Fiorentina @ Napoli
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270116T194500Z
+DTEND:20270116T221500Z
+DTSTAMP:20261216T005845Z
 UID:45180a95716af3a1b3cb5b74f804adb5@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Napoli\nOspite: Fiorentina\nCircu
@@ -17434,24 +17402,24 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Internazionale @ Parma
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
-UID:cd503708e98fd3c9a51614f9b9f905f6@basketball-calendar.github.io
+SUMMARY:⚽ Udinese @ Lecce
+DTSTART:20270117T113000Z
+DTEND:20270117T140000Z
+DTSTAMP:20261216T005845Z
+UID:4061571b2b9d4372ad2764e8206ccfb4@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Parma\nOspite: Internazionale\nCi
- rcuito/Arena: Ennio Tardini\nCittà: Parma\nStato: scheduled
-LOCATION:Ennio Tardini\, Parma
+DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Udinese\nCircuito/
+ Arena: Via Del Mare\nCittà: Lecce\nStato: scheduled
+LOCATION:Via Del Mare\, Lecce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:⚽ Monza @ Sassuolo
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270117T140000Z
+DTEND:20270117T163000Z
+DTSTAMP:20261216T005845Z
 UID:9ced124faf3f90c85e395c4e2109868b@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Monza\nCircuito
@@ -17462,10 +17430,38 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⚽ Torino @ AC Milan
+DTSTART:20270117T170000Z
+DTEND:20270117T193000Z
+DTSTAMP:20261216T005845Z
+UID:d6b598d1f7936b1b79e6093ef5ecba27@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Torino\nCircuit
+ o/Arena: San Siro\nCittà: Milano\nStato: scheduled
+LOCATION:San Siro\, Milano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Genoa @ Juventus
+DTSTART:20270117T194500Z
+DTEND:20270117T221500Z
+DTSTAMP:20261216T005845Z
+UID:63ecc53ea0bff5bd499dfd885b117a6c@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Genoa\nCircuito
+ /Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
+LOCATION:Allianz Stadium\, Torino
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Frosinone @ Venezia
-DTSTART:20270117T200000Z
-DTEND:20270117T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270118T194500Z
+DTEND:20270118T221500Z
+DTSTAMP:20261216T005845Z
 UID:9bf872529531c79473d906e0c71e6e38@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Venezia\nOspite: Frosinone\nCircu
@@ -17476,24 +17472,10 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Udinese @ AS Roma
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:a9d15a4fc704645e2f5f5ab211bc93fb@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: AS Roma\nOspite: Udinese\nCircuit
- o/Arena: Olimpico\nCittà: Roma\nStato: scheduled
-LOCATION:Olimpico\, Roma
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Atalanta @ Bologna
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270122T194500Z
+DTEND:20270122T221500Z
+DTSTAMP:20261216T005845Z
 UID:4230fe36e181a6bf88cf1a49650a01fa@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Bologna\nOspite: Atalanta\nCircui
@@ -17504,52 +17486,10 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Napoli @ Como
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:a3d7aac8967d897304604779332304a9@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Napoli\nCircuito/Ar
- ena: Giuseppe Sinigaglia\nCittà: Como\nStato: scheduled
-LOCATION:Giuseppe Sinigaglia\, Como
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⚽ Sassuolo @ Fiorentina
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
- cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
-LOCATION:Stadio Artemio Franchi\, Firenze
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⚽ AC Milan @ Frosinone
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:abf7ab4ada218dd7bf435eef4e20abd9@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: AC Milan\nCirc
- uito/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: scheduled
-LOCATION:Stadio Benito Stirpe\, Frosinone
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Parma @ Genoa
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270123T140000Z
+DTEND:20270123T163000Z
+DTSTAMP:20261216T005845Z
 UID:9d6dfc2e0c03293af5865120c9d9b90d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Parma\nCircuito/Ar
@@ -17560,38 +17500,10 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Venezia @ Internazionale
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:ad1428d8843ca95d495946ff22fbb16b@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Internazionale\nOspite: Venezia\n
- Circuito/Arena: San Siro\nCittà: Milano\nStato: scheduled
-LOCATION:San Siro\, Milano
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:⚽ Cagliari @ Juventus
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
-UID:db4efb180bddb7f99c84bbe56bd06e1d@basketball-calendar.github.io
-COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Cagliari\nCircu
- ito/Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
-LOCATION:Allianz Stadium\, Torino
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#1A56DB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Torino @ Lecce
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270123T140000Z
+DTEND:20270123T163000Z
+DTSTAMP:20261216T005845Z
 UID:57ceda0cea21bfeed0976eb2772c8ffc@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Torino\nCircuito/A
@@ -17602,10 +17514,94 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:⚽ Venezia @ Internazionale
+DTSTART:20270123T170000Z
+DTEND:20270123T193000Z
+DTSTAMP:20261216T005845Z
+UID:ad1428d8843ca95d495946ff22fbb16b@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Internazionale\nOspite: Venezia\n
+ Circuito/Arena: San Siro\nCittà: Milano\nStato: scheduled
+LOCATION:San Siro\, Milano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Udinese @ AS Roma
+DTSTART:20270123T194500Z
+DTEND:20270123T221500Z
+DTSTAMP:20261216T005845Z
+UID:a9d15a4fc704645e2f5f5ab211bc93fb@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: AS Roma\nOspite: Udinese\nCircuit
+ o/Arena: Olimpico\nCittà: Roma\nStato: scheduled
+LOCATION:Olimpico\, Roma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Sassuolo @ Fiorentina
+DTSTART:20270124T113000Z
+DTEND:20270124T140000Z
+DTSTAMP:20261216T005845Z
+UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
+ cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
+LOCATION:Stadio Artemio Franchi\, Firenze
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Napoli @ Como
+DTSTART:20270124T140000Z
+DTEND:20270124T163000Z
+DTSTAMP:20261216T005845Z
+UID:a3d7aac8967d897304604779332304a9@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Como\nOspite: Napoli\nCircuito/Ar
+ ena: Giuseppe Sinigaglia\nCittà: Como\nStato: scheduled
+LOCATION:Giuseppe Sinigaglia\, Como
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ AC Milan @ Frosinone
+DTSTART:20270124T170000Z
+DTEND:20270124T193000Z
+DTSTAMP:20261216T005845Z
+UID:abf7ab4ada218dd7bf435eef4e20abd9@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: AC Milan\nCirc
+ uito/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: scheduled
+LOCATION:Stadio Benito Stirpe\, Frosinone
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Cagliari @ Juventus
+DTSTART:20270124T194500Z
+DTEND:20270124T221500Z
+DTSTAMP:20261216T005845Z
+UID:db4efb180bddb7f99c84bbe56bd06e1d@basketball-calendar.github.io
+COLOR:#1A56DB
+DESCRIPTION:Competizione: Serie A\nCasa: Juventus\nOspite: Cagliari\nCircu
+ ito/Arena: Allianz Stadium\nCittà: Torino\nStato: scheduled
+LOCATION:Allianz Stadium\, Torino
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#1A56DB
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:⚽ Lazio @ Monza
-DTSTART:20270124T200000Z
-DTEND:20270124T223000Z
-DTSTAMP:20261002T195652Z
+DTSTART:20270125T194500Z
+DTEND:20270125T221500Z
+DTSTAMP:20261216T005845Z
 UID:1c5658e67706f444c28db45b65535b09@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Monza\nOspite: Lazio\nCircuito/Ar
