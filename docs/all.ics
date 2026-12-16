@@ -639,16 +639,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers
+SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers (120-111)
 DTSTART:20261216T040000Z
 DTEND:20261216T063000Z
-DTSTAMP:20261216T062449Z
+DTSTAMP:20261216T095613Z
 UID:25e8a4d5350ced663267603aa1df1db0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
- r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
+ r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Portl
+ and Trail Blazers 111 - 120 Denver Nuggets\nStato: finished
 LOCATION:Moda Center\, Portland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -4340,13 +4341,13 @@ BEGIN:VEVENT
 SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Maccabi Rapyd Tel Aviv
 DTSTART:20261223T190500Z
 DTEND:20261223T213500Z
-DTSTAMP:20261105T130006Z
+DTSTAMP:20261216T095613Z
 UID:402e829cb9ae7d27244fa6a7c52dff85@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
- : Anadolu Efes Istanbul\nCircuito/Arena: SPYROS KYPRIANOU ATHLETIC CENTER\
- nGiornata/Round: 19\nFase: Group Regular Season\nStato: scheduled
-LOCATION:SPYROS KYPRIANOU ATHLETIC CENTER
+ : Anadolu Efes Istanbul\nCircuito/Arena: ALEKSANDAR NIKOLIC HALL\nGiornata
+ /Round: 19\nFase: Group Regular Season\nStato: scheduled
+LOCATION:ALEKSANDAR NIKOLIC HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5

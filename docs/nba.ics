@@ -639,16 +639,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers
+SUMMARY:🏀 Denver Nuggets @ Portland Trail Blazers (120-111)
 DTSTART:20261216T040000Z
 DTEND:20261216T063000Z
-DTSTAMP:20261216T062431Z
+DTSTAMP:20261216T095557Z
 UID:25e8a4d5350ced663267603aa1df1db0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Denve
- r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: live
+ r Nuggets\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Portl
+ and Trail Blazers 111 - 120 Denver Nuggets\nStato: finished
 LOCATION:Moda Center\, Portland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
