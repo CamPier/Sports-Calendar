@@ -3183,15 +3183,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ Kosner Baskonia Vitoria-Gasteiz
+SUMMARY:🇪🇺 FC Barcelona @ Kosner Baskonia Vitoria-Gasteiz (72-78)
 DTSTART:20261216T193000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:bffcd7e607957699eb8b58ee8914badb@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Kosner Baskonia Vitoria-Gastei
  z\nOspite: FC Barcelona\nCircuito/Arena: BUESA ARENA\nGiornata/Round: 17\n
- Fase: Group Regular Season\nStato: scheduled
+ Fase: Group Regular Season\nRisultato: Kosner Baskonia Vitoria-Gasteiz 78 
+ - 72 FC Barcelona\nStato: finished
 LOCATION:BUESA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3199,30 +3200,33 @@ X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Panathinaikos AKTOR 
- Athens
+ Athens (103-91)
 DTSTART:20261216T191500Z
 DTEND:20261216T214500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:e49ccd9839b1b0adf2f23cfa194efa52@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Panathinaikos AKTOR Athens\nOs
  pite: Crvena Zvezda Meridianbet Belgrade\nCircuito/Arena: TELEKOM CENTER A
- THENS\nGiornata/Round: 17\nFase: Group Regular Season\nStato: scheduled
+ THENS\nGiornata/Round: 17\nFase: Group Regular Season\nRisultato: Panathin
+ aikos AKTOR Athens 91 - 103 Crvena Zvezda Meridianbet Belgrade\nStato: fin
+ ished
 LOCATION:TELEKOM CENTER ATHENS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Armani Olimpia Milan @ Besiktas Fuzul Istanbul
+SUMMARY:🇪🇺 Armani Olimpia Milan @ Besiktas Fuzul Istanbul (84-77)
 DTSTART:20261216T170000Z
 DTEND:20261216T193000Z
-DTSTAMP:20261120T135445Z
+DTSTAMP:20261216T213616Z
 UID:c51b903905cf9d52f15e839f9fd230a9@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Besiktas Fuzul Istanbul\nOspit
  e: Armani Olimpia Milan\nCircuito/Arena: TURKCELL BASKETBALL DEVELOPMENT C
- ENTER\nGiornata/Round: 17\nFase: Group Regular Season\nStato: scheduled
+ ENTER\nGiornata/Round: 17\nFase: Group Regular Season\nRisultato: Besiktas
+  Fuzul Istanbul 77 - 84 Armani Olimpia Milan\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6907,150 +6911,160 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ La Laguna Tenerife @ Maxima Roma
+SUMMARY:⭐ La Laguna Tenerife @ Maxima Roma (85-80)
 DTSTART:20261216T193000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261013T123318Z
+DTSTAMP:20261216T213616Z
 UID:7c305f3ca35873d0bef16cdffaef3cd2@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Maxima Roma\nOspite: La Laguna Te
  nerife\nCircuito/Arena: PALAZZETTO DELLO SPORT\nGiornata/Round: 10\nFase: 
- Group B\nStato: scheduled
+ Group B\nRisultato: Maxima Roma 80 - 85 La Laguna Tenerife\nStato: finishe
+ d
 LOCATION:PALAZZETTO DELLO SPORT
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Recoletas Salud San Pablo Burgos @ Hapoel Midtown Jerusalem
+SUMMARY:⭐ Recoletas Salud San Pablo Burgos @ Hapoel Midtown Jerusalem (7
+ 9-96)
 DTSTART:20261216T190000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:91ed517d5457617bac29ec95c164008d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Hapoel Midtown Jerusalem\nOspite:
   Recoletas Salud San Pablo Burgos\nCircuito/Arena: HALA SPORTOVA RANKO ZER
- AVICA\nGiornata/Round: 10\nFase: Group A\nStato: scheduled
+ AVICA\nGiornata/Round: 10\nFase: Group A\nRisultato: Hapoel Midtown Jerusa
+ lem 96 - 79 Recoletas Salud San Pablo Burgos\nStato: finished
 LOCATION:HALA SPORTOVA RANKO ZERAVICA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ ratiopharm ulm @ BOSNA BH Telecom Sarajevo
+SUMMARY:⭐ ratiopharm ulm @ BOSNA BH Telecom Sarajevo (91-84)
 DTSTART:20261216T183000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:b99dabe7520e17fba5bd158f8aba92a0@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: BOSNA BH Telecom Sarajevo\nOspite
  : ratiopharm ulm\nCircuito/Arena: ZETRA ARENA\nGiornata/Round: 10\nFase: G
- roup D\nStato: scheduled
+ roup D\nRisultato: BOSNA BH Telecom Sarajevo 84 - 91 ratiopharm ulm\nStato
+ : finished
 LOCATION:ZETRA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Neptunas Klaipeda @ Cosea JL Bourg-en-Bresse
+SUMMARY:⭐ Neptunas Klaipeda @ Cosea JL Bourg-en-Bresse (84-91)
 DTSTART:20261216T183000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:5269c5511ebb729e084834b578d41940@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Cosea JL Bourg-en-Bresse\nOspite:
   Neptunas Klaipeda\nCircuito/Arena: EKINOX\nGiornata/Round: 10\nFase: Grou
- p C\nStato: scheduled
+ p C\nRisultato: Cosea JL Bourg-en-Bresse 91 - 84 Neptunas Klaipeda\nStato:
+  finished
 LOCATION:EKINOX
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Lietkabelis Panevezys @ PAOK Thessaloniki
+SUMMARY:⭐ Lietkabelis Panevezys @ PAOK Thessaloniki (78-88)
 DTSTART:20261216T180000Z
 DTEND:20261216T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:1646232469cba2565dabe89d91fb933c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: PAOK Thessaloniki\nOspite: Lietka
  belis Panevezys\nCircuito/Arena: PAOK SPORTS ARENA\nGiornata/Round: 10\nFa
- se: Group D\nStato: scheduled
+ se: Group D\nRisultato: PAOK Thessaloniki 88 - 78 Lietkabelis Panevezys\nS
+ tato: finished
 LOCATION:PAOK SPORTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Dolomiti Energia Trento @ NINERS Chemnitz
+SUMMARY:⭐ Dolomiti Energia Trento @ NINERS Chemnitz (129-123)
 DTSTART:20261216T180000Z
 DTEND:20261216T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:08664e90eb90c29492bce4de066d8141@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: NINERS Chemnitz\nOspite: Dolomiti
   Energia Trento\nCircuito/Arena: MESSE CHEMNITZ\nGiornata/Round: 10\nFase:
-  Group C\nStato: scheduled
+  Group C\nRisultato: NINERS Chemnitz 123 - 129 Dolomiti Energia Trento\nSt
+ ato: finished
 LOCATION:MESSE CHEMNITZ
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Tofas Bursa @ Buducnost VOLI Podgorica
+SUMMARY:⭐ Tofas Bursa @ Buducnost VOLI Podgorica (90-103)
 DTSTART:20261216T180000Z
 DTEND:20261216T203000Z
-DTSTAMP:20261102T221444Z
+DTSTAMP:20261216T213616Z
 UID:e3196a8c491bb931cec926aee13cee1f@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Buducnost VOLI Podgorica\nOspite:
   Tofas Bursa\nCircuito/Arena: M:TEL DVORANA MORACA\nGiornata/Round: 10\nFa
- se: Group C\nStato: scheduled
+ se: Group C\nRisultato: Buducnost VOLI Podgorica 103 - 90 Tofas Bursa\nSta
+ to: finished
 LOCATION:M:TEL DVORANA MORACA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Riga Zelli @ Cedevita Olimpija Ljubljana
+SUMMARY:⭐ Riga Zelli @ Cedevita Olimpija Ljubljana (48-76)
 DTSTART:20261216T173000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:af4b7921e1fc1bb5c7dde2ff4ef1e958@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Cedevita Olimpija Ljubljana\nOspi
  te: Riga Zelli\nCircuito/Arena: ARENA STOZICE\nGiornata/Round: 10\nFase: G
- roup A\nStato: scheduled
+ roup A\nRisultato: Cedevita Olimpija Ljubljana 76 - 48 Riga Zelli\nStato: 
+ finished
 LOCATION:ARENA STOZICE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Siauliai Basketball @ U-BT Cluj-Napoca
+SUMMARY:⭐ Siauliai Basketball @ U-BT Cluj-Napoca (98-110)
 DTSTART:20261216T170000Z
 DTEND:20261216T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:fe171a5b6c87d566785c411e6e1857cc@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: U-BT Cluj-Napoca\nOspite: Siaulia
  i Basketball\nCircuito/Arena: BT ARENA\nGiornata/Round: 10\nFase: Group B\
- nStato: scheduled
+ nRisultato: U-BT Cluj-Napoca 110 - 98 Siauliai Basketball\nStato: finished
 LOCATION:BT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Umana Reyer Venice @ Turk Telekom Ankara
+SUMMARY:⭐ Umana Reyer Venice @ Turk Telekom Ankara (100-97)
 DTSTART:20261216T163000Z
 DTEND:20261216T190000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261216T213616Z
 UID:3c209434279de6f0f7c7c3dd439bfc62@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Turk Telekom Ankara\nOspite: Uman
  a Reyer Venice\nCircuito/Arena: ANKARA SPOR SALONU\nGiornata/Round: 10\nFa
- se: Group B\nStato: scheduled
+ se: Group B\nRisultato: Turk Telekom Ankara 97 - 100 Umana Reyer Venice\nS
+ tato: finished
 LOCATION:ANKARA SPOR SALONU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
