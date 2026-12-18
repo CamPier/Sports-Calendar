@@ -819,44 +819,45 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Portland Trail Blazers @ Indiana Pacers
+SUMMARY:🏀 Portland Trail Blazers @ Indiana Pacers (108-100)
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261218T013925Z
+DTSTAMP:20261218T110351Z
 UID:5ffabeecc335dc07e67db0f116eb9ae8@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Portland Trai
- l Blazers\nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nSt
- ato: live
+ l Blazers\nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nRi
+ sultato: Indiana Pacers 100 - 108 Portland Trail Blazers\nStato: finished
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Dallas Mavericks @ Philadelphia 76ers
+SUMMARY:🏀 Dallas Mavericks @ Philadelphia 76ers (108-111)
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261218T013925Z
+DTSTAMP:20261218T110351Z
 UID:4fa63ad573bd8e9355aafcf2246cc134@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Philadelphia 76ers\nOspite: Dallas Ma
- vericks\nCircuito/Arena: Xfinity Mobile Arena\nCittà: Philadelphia\nStato
- : live
+ vericks\nCircuito/Arena: Xfinity Mobile Arena\nCittà: Philadelphia\nRisul
+ tato: Philadelphia 76ers 111 - 108 Dallas Mavericks\nStato: finished
 LOCATION:Xfinity Mobile Arena\, Philadelphia
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Atlanta Hawks @ Denver Nuggets
+SUMMARY:🏀 Atlanta Hawks @ Denver Nuggets (122-115)
 DTSTART:20261218T020000Z
 DTEND:20261218T043000Z
-DTSTAMP:20261211T062852Z
+DTSTAMP:20261218T110351Z
 UID:07ee3eb29f56b75d220dd6df05c071f7@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Atlanta Hawks
- \nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: scheduled
+ \nCircuito/Arena: Ball Arena\nCittà: Denver\nRisultato: Denver Nuggets 11
+ 5 - 122 Atlanta Hawks\nStato: finished
 LOCATION:Ball Arena\, Denver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
