@@ -2258,13 +2258,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Lazio @ Frosinone
 DTSTART:20261218T173000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261218T180039Z
 UID:87f97150d570ca9435012ae4a12aa036@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: Lazio\nCircuit
- o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: scheduled
+ o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: live
 LOCATION:Stadio Benito Stirpe\, Frosinone
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
