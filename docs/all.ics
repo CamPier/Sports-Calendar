@@ -822,14 +822,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Portland Trail Blazers @ Indiana Pacers
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261211T062852Z
+DTSTAMP:20261218T013925Z
 UID:5ffabeecc335dc07e67db0f116eb9ae8@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Portland Trai
  l Blazers\nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nSt
- ato: scheduled
+ ato: live
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -837,14 +837,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Dallas Mavericks @ Philadelphia 76ers
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261211T062852Z
+DTSTAMP:20261218T013925Z
 UID:4fa63ad573bd8e9355aafcf2246cc134@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Philadelphia 76ers\nOspite: Dallas Ma
  vericks\nCircuito/Arena: Xfinity Mobile Arena\nCittà: Philadelphia\nStato
- : scheduled
+ : live
 LOCATION:Xfinity Mobile Arena\, Philadelphia
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1642,6 +1642,50 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Golden State War
  riors\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
 LOCATION:Intuit Dome\, Inglewood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ New York Knicks
+DTSTART:20261225T170000Z
+DTEND:20261225T193000Z
+DTSTAMP:20261218T013925Z
+UID:32edca6a2174629ad77567148ee10836@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: New York Knicks\nOspite: San Antonio 
+ Spurs\nCircuito/Arena: Madison Square Garden\nCittà: New York\nStato: sch
+ eduled
+LOCATION:Madison Square Garden\, New York
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Miami Heat @ Boston Celtics
+DTSTART:20261225T193000Z
+DTEND:20261225T220000Z
+DTSTAMP:20261218T013925Z
+UID:90fe06a7184a0f1ea8f61b0776db1697@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Miami Heat\nC
+ ircuito/Arena: TD Garden\nCittà: Boston\nStato: scheduled
+LOCATION:TD Garden\, Boston
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Philadelphia 76ers @ Los Angeles Lakers
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+DTSTAMP:20261218T013925Z
+UID:1727e585928eeb3310786aed143ee9ad@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Philadelp
+ hia 76ers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: s
+ cheduled
+LOCATION:crypto.com Arena\, Los Angeles
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -4761,60 +4805,65 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Valencia Basket @ Real Madrid
+SUMMARY:🇪🇺 Valencia Basket @ Real Madrid (101-107)
 DTSTART:20261217T194500Z
 DTEND:20261217T221500Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261218T013925Z
 UID:74f7ccca54c69ce3f159a88c5599708c@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Real Madrid\nOspite: Valencia 
  Basket\nCircuito/Arena: MOVISTAR ARENA\nGiornata/Round: 18\nFase: Group Re
- gular Season\nStato: scheduled
+ gular Season\nRisultato: Real Madrid 107 - 101 Valencia Basket\nStato: fin
+ ished
 LOCATION:MOVISTAR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Fenerbahce Tarfin Istanbul (85-9
+ 8)
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261116T132759Z
+DTSTAMP:20261218T013925Z
 UID:b6418ffca472b9d54f545378202ffac6@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Maccabi Rapyd Tel Aviv\nCircuito/Arena: BMW PARK\nGiornata/Round: 18
- \nFase: Group Regular Season\nStato: scheduled
+ \nFase: Group Regular Season\nRisultato: Fenerbahce Tarfin Istanbul 98 - 8
+ 5 Maccabi Rapyd Tel Aviv\nStato: finished
 LOCATION:BMW PARK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Dubai Basketball @ LDLC ASVEL Villeurbanne
+SUMMARY:🇪🇺 Dubai Basketball @ LDLC ASVEL Villeurbanne (101-85)
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261218T013925Z
 UID:aa05cef1b81cd5006d0f79d544dde237@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: LDLC ASVEL Villeurbanne\nOspit
  e: Dubai Basketball\nCircuito/Arena: ASTROBALLE\nGiornata/Round: 18\nFase:
-  Group Regular Season\nStato: scheduled
+  Group Regular Season\nRisultato: LDLC ASVEL Villeurbanne 85 - 101 Dubai B
+ asketball\nStato: finished
 LOCATION:ASTROBALLE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Zalgiris Kaunas @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 Zalgiris Kaunas @ Hapoel IBI Tel Aviv (110-109)
 DTSTART:20261217T180000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261218T013925Z
 UID:90a00d017808c2be2d343e342ddc78c7@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: Z
  algiris Kaunas\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/Round: 18\nFase
- : Group Regular Season\nStato: scheduled
+ : Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 109 - 110 Zalgiris 
+ Kaunas\nStato: finished
 LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

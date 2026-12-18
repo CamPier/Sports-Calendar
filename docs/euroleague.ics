@@ -3123,60 +3123,65 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Valencia Basket @ Real Madrid
+SUMMARY:🇪🇺 Valencia Basket @ Real Madrid (101-107)
 DTSTART:20261217T194500Z
 DTEND:20261217T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261218T013911Z
 UID:74f7ccca54c69ce3f159a88c5599708c@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Real Madrid\nOspite: Valencia 
  Basket\nCircuito/Arena: MOVISTAR ARENA\nGiornata/Round: 18\nFase: Group Re
- gular Season\nStato: scheduled
+ gular Season\nRisultato: Real Madrid 107 - 101 Valencia Basket\nStato: fin
+ ished
 LOCATION:MOVISTAR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Maccabi Rapyd Tel Aviv @ Fenerbahce Tarfin Istanbul (85-9
+ 8)
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261116T132743Z
+DTSTAMP:20261218T013911Z
 UID:b6418ffca472b9d54f545378202ffac6@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Maccabi Rapyd Tel Aviv\nCircuito/Arena: BMW PARK\nGiornata/Round: 18
- \nFase: Group Regular Season\nStato: scheduled
+ \nFase: Group Regular Season\nRisultato: Fenerbahce Tarfin Istanbul 98 - 8
+ 5 Maccabi Rapyd Tel Aviv\nStato: finished
 LOCATION:BMW PARK
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Dubai Basketball @ LDLC ASVEL Villeurbanne
+SUMMARY:🇪🇺 Dubai Basketball @ LDLC ASVEL Villeurbanne (101-85)
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261218T013911Z
 UID:aa05cef1b81cd5006d0f79d544dde237@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: LDLC ASVEL Villeurbanne\nOspit
  e: Dubai Basketball\nCircuito/Arena: ASTROBALLE\nGiornata/Round: 18\nFase:
-  Group Regular Season\nStato: scheduled
+  Group Regular Season\nRisultato: LDLC ASVEL Villeurbanne 85 - 101 Dubai B
+ asketball\nStato: finished
 LOCATION:ASTROBALLE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Zalgiris Kaunas @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 Zalgiris Kaunas @ Hapoel IBI Tel Aviv (110-109)
 DTSTART:20261217T180000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261218T013911Z
 UID:90a00d017808c2be2d343e342ddc78c7@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: Z
  algiris Kaunas\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/Round: 18\nFase
- : Group Regular Season\nStato: scheduled
+ : Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 109 - 110 Zalgiris 
+ Kaunas\nStato: finished
 LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

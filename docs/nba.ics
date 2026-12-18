@@ -822,14 +822,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Portland Trail Blazers @ Indiana Pacers
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261211T062837Z
+DTSTAMP:20261218T013910Z
 UID:5ffabeecc335dc07e67db0f116eb9ae8@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Portland Trai
  l Blazers\nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nSt
- ato: scheduled
+ ato: live
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -837,14 +837,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Dallas Mavericks @ Philadelphia 76ers
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
-DTSTAMP:20261211T062837Z
+DTSTAMP:20261218T013910Z
 UID:4fa63ad573bd8e9355aafcf2246cc134@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Philadelphia 76ers\nOspite: Dallas Ma
  vericks\nCircuito/Arena: Xfinity Mobile Arena\nCittà: Philadelphia\nStato
- : scheduled
+ : live
 LOCATION:Xfinity Mobile Arena\, Philadelphia
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1642,6 +1642,50 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Golden State War
  riors\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
 LOCATION:Intuit Dome\, Inglewood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ New York Knicks
+DTSTART:20261225T170000Z
+DTEND:20261225T193000Z
+DTSTAMP:20261218T013910Z
+UID:32edca6a2174629ad77567148ee10836@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: New York Knicks\nOspite: San Antonio 
+ Spurs\nCircuito/Arena: Madison Square Garden\nCittà: New York\nStato: sch
+ eduled
+LOCATION:Madison Square Garden\, New York
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Miami Heat @ Boston Celtics
+DTSTART:20261225T193000Z
+DTEND:20261225T220000Z
+DTSTAMP:20261218T013910Z
+UID:90fe06a7184a0f1ea8f61b0776db1697@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Miami Heat\nC
+ ircuito/Arena: TD Garden\nCittà: Boston\nStato: scheduled
+LOCATION:TD Garden\, Boston
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Philadelphia 76ers @ Los Angeles Lakers
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+DTSTAMP:20261218T013910Z
+UID:1727e585928eeb3310786aed143ee9ad@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Philadelp
+ hia 76ers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: s
+ cheduled
+LOCATION:crypto.com Arena\, Los Angeles
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
