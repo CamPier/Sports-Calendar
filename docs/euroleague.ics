@@ -3032,30 +3032,33 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Virtus Bologna @ FC Barcelona
+SUMMARY:🇪🇺 Virtus Bologna @ FC Barcelona (106-97)
 DTSTART:20261218T194500Z
 DTEND:20261218T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261219T013053Z
 UID:21077c7a145265e1d3ddb80336b449ad@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Barcelona\nOspite: Virtus B
  ologna\nCircuito/Arena: PALAU BLAUGRANA\nGiornata/Round: 18\nFase: Group R
- egular Season\nStato: scheduled
+ egular Season\nRisultato: FC Barcelona 97 - 106 Virtus Bologna\nStato: fin
+ ished
 LOCATION:PALAU BLAUGRANA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Paris Basketball @ Kosner Baskonia Vitoria-Gasteiz
+SUMMARY:🇪🇺 Paris Basketball @ Kosner Baskonia Vitoria-Gasteiz (83-10
+ 0)
 DTSTART:20261218T193000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261219T013053Z
 UID:87465e463c2e662378fb580b6529eb05@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Kosner Baskonia Vitoria-Gastei
  z\nOspite: Paris Basketball\nCircuito/Arena: BUESA ARENA\nGiornata/Round: 
- 18\nFase: Group Regular Season\nStato: scheduled
+ 18\nFase: Group Regular Season\nRisultato: Kosner Baskonia Vitoria-Gasteiz
+  100 - 83 Paris Basketball\nStato: finished
 LOCATION:BUESA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3063,60 +3066,65 @@ X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ Crvena Zvezda Meridianbet Belgr
- ade
+ ade (73-113)
 DTSTART:20261218T193000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261120T135445Z
+DTSTAMP:20261219T013053Z
 UID:b718bff863d7e002dcaad6e001cdb341@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Crvena Zvezda Meridianbet Belg
  rade\nOspite: Besiktas Fuzul Istanbul\nCircuito/Arena: BELGRADE ARENA\nGio
- rnata/Round: 18\nFase: Group Regular Season\nStato: scheduled
+ rnata/Round: 18\nFase: Group Regular Season\nRisultato: Crvena Zvezda Meri
+ dianbet Belgrade 113 - 73 Besiktas Fuzul Istanbul\nStato: finished
 LOCATION:BELGRADE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ FC Bayern Munich
+SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ FC Bayern Munich (85-70)
 DTSTART:20261218T190000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261219T013053Z
 UID:9e1f4220de8dbae44be679e5396b3647@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Bayern Munich\nOspite: Pana
  thinaikos AKTOR Athens\nCircuito/Arena: SAP GARDEN\nGiornata/Round: 18\nFa
- se: Group Regular Season\nStato: scheduled
+ se: Group Regular Season\nRisultato: FC Bayern Munich 70 - 85 Panathinaiko
+ s AKTOR Athens\nStato: finished
 LOCATION:SAP GARDEN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Olympiacos Piraeus
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Olympiacos Piraeus (71-80
+ )
 DTSTART:20261218T183000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261219T013053Z
 UID:0a7d2c08ecde51a9e3a59e55f3d952d7@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Olympiacos Piraeus\nOspite: Pa
  rtizan Mozzart Bet Belgrade\nCircuito/Arena: SUNEL ARENA\nGiornata/Round: 
- 18\nFase: Group Regular Season\nStato: scheduled
+ 18\nFase: Group Regular Season\nRisultato: Olympiacos Piraeus 80 - 71 Part
+ izan Mozzart Bet Belgrade\nStato: finished
 LOCATION:SUNEL ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Armani Olimpia Milan @ Anadolu Efes Istanbul
+SUMMARY:🇪🇺 Armani Olimpia Milan @ Anadolu Efes Istanbul (77-72)
 DTSTART:20261218T173000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261219T013053Z
 UID:00d465cfaa97781beef51a8fe893182f@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Anadolu Efes Istanbul\nOspite:
   Armani Olimpia Milan\nCircuito/Arena: TURKCELL BASKETBALL DEVELOPMENT CEN
- TER\nGiornata/Round: 18\nFase: Group Regular Season\nStato: scheduled
+ TER\nGiornata/Round: 18\nFase: Group Regular Season\nRisultato: Anadolu Ef
+ es Istanbul 72 - 77 Armani Olimpia Milan\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -2255,28 +2255,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Lazio @ Frosinone
+SUMMARY:⚽ Lazio @ Frosinone (6-2)
 DTSTART:20261218T173000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261218T180039Z
+DTSTAMP:20261219T013104Z
 UID:87f97150d570ca9435012ae4a12aa036@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Frosinone\nOspite: Lazio\nCircuit
- o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nStato: live
+ o/Arena: Stadio Benito Stirpe\nCittà: Frosinone\nRisultato: Frosinone 2 -
+  6 Lazio\nStato: finished
 LOCATION:Stadio Benito Stirpe\, Frosinone
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Internazionale @ Lecce
+SUMMARY:⚽ Internazionale @ Lecce (5-1)
 DTSTART:20261218T194500Z
 DTEND:20261218T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261219T013104Z
 UID:1bd4ce62c24e7666159f8897accc1835@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Lecce\nOspite: Internazionale\nCi
- rcuito/Arena: Via Del Mare\nCittà: Lecce\nStato: scheduled
+ rcuito/Arena: Via Del Mare\nCittà: Lecce\nRisultato: Lecce 1 - 5 Internaz
+ ionale\nStato: finished
 LOCATION:Via Del Mare\, Lecce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
