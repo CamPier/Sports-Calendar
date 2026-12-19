@@ -12480,14 +12480,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Openjobmetis Varese @ Napoli Basketball
 DTSTART:20261219T160000Z
 DTEND:20261219T183000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261219T173009Z
 UID:44b1dd55bdbe9ba2d2433e5d063d3342@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Openjobmet
  is Varese\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Round: 1
- 2� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ 2� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
 LOCATION:Alcott Arena\, Napoli
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
@@ -16968,14 +16968,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Parma @ Sassuolo
+SUMMARY:⚽ Parma @ Sassuolo (1-4)
 DTSTART:20261219T140000Z
 DTEND:20261219T163000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261219T173009Z
 UID:5ffebada895d15b9c9fa4fc16e7f3f1d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Parma\nCircuito
- /Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: scheduled
+ /Arena: Mapei Stadium\nCittà: Reggio Emilia\nRisultato: Sassuolo 4 - 1 Pa
+ rma\nStato: finished
 LOCATION:Mapei Stadium\, Reggio Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -16985,13 +16986,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Como @ AC Milan
 DTSTART:20261219T170000Z
 DTEND:20261219T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261219T173009Z
 UID:2dd73025ea0824b1334ac22de82ca73d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Como\nCircuito/
- Arena: San Siro\nCittà: Milano\nStato: scheduled
+ Arena: San Siro\nCittà: Milano\nStato: live
 LOCATION:San Siro\, Milano
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT

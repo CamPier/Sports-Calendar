@@ -1460,14 +1460,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Openjobmetis Varese @ Napoli Basketball
 DTSTART:20261219T160000Z
 DTEND:20261219T183000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261219T173004Z
 UID:44b1dd55bdbe9ba2d2433e5d063d3342@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Napoli Basketball\nOspite: Openjobmet
  is Varese\nCircuito/Arena: Alcott Arena\nCittà: Napoli\nGiornata/Round: 1
- 2� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ 2� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
 LOCATION:Alcott Arena\, Napoli
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT

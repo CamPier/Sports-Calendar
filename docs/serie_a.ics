@@ -2285,14 +2285,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Parma @ Sassuolo
+SUMMARY:⚽ Parma @ Sassuolo (1-4)
 DTSTART:20261219T140000Z
 DTEND:20261219T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261219T173005Z
 UID:5ffebada895d15b9c9fa4fc16e7f3f1d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Sassuolo\nOspite: Parma\nCircuito
- /Arena: Mapei Stadium\nCittà: Reggio Emilia\nStato: scheduled
+ /Arena: Mapei Stadium\nCittà: Reggio Emilia\nRisultato: Sassuolo 4 - 1 Pa
+ rma\nStato: finished
 LOCATION:Mapei Stadium\, Reggio Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2302,13 +2303,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Como @ AC Milan
 DTSTART:20261219T170000Z
 DTEND:20261219T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261219T173005Z
 UID:2dd73025ea0824b1334ac22de82ca73d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Como\nCircuito/
- Arena: San Siro\nCittà: Milano\nStato: scheduled
+ Arena: San Siro\nCittà: Milano\nStato: live
 LOCATION:San Siro\, Milano
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
