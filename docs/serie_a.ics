@@ -2300,28 +2300,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Como @ AC Milan
+SUMMARY:⚽ Como @ AC Milan (1-1)
 DTSTART:20261219T170000Z
 DTEND:20261219T193000Z
-DTSTAMP:20261219T173005Z
+DTSTAMP:20261220T011834Z
 UID:2dd73025ea0824b1334ac22de82ca73d@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AC Milan\nOspite: Como\nCircuito/
- Arena: San Siro\nCittà: Milano\nStato: live
+ Arena: San Siro\nCittà: Milano\nRisultato: AC Milan 1 - 1 Como\nStato: fi
+ nished
 LOCATION:San Siro\, Milano
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Juventus @ AS Roma
+SUMMARY:⚽ Juventus @ AS Roma (3-0)
 DTSTART:20261219T194500Z
 DTEND:20261219T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261220T011834Z
 UID:e83936c682bfe5b7390e5c2127ed1a35@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: AS Roma\nOspite: Juventus\nCircui
- to/Arena: Olimpico\nCittà: Roma\nStato: scheduled
+ to/Arena: Olimpico\nCittà: Roma\nRisultato: AS Roma 0 - 3 Juventus\nStato
+ : finished
 LOCATION:Olimpico\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
