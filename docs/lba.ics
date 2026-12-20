@@ -1524,31 +1524,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Pallacanestro Trieste @ Maxima Roma
+SUMMARY:🇮🇹 Pallacanestro Trieste @ Maxima Roma (103-107)
 DTSTART:20261220T110000Z
 DTEND:20261220T133000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261220T173935Z
 UID:60d9216c4187b8b2e866d840251c7579@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Maxima Roma\nOspite: Pallacanestro Tr
  ieste\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Roun
- d: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ d: 12� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Maxima
+  Roma 107 - 103 Pallacanestro Trieste\nStato: finished
 LOCATION:Palazzetto dello Sport\, Roma
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Armani Olimpia Milano @ Umana Reyer Venezia
+SUMMARY:🇮🇹 Armani Olimpia Milano @ Umana Reyer Venezia (85-90)
 DTSTART:20261220T150000Z
 DTEND:20261220T173000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261220T173935Z
 UID:eafc7028405568f820091d9f0a46163b@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: Armani O
  limpia Milano\nCircuito/Arena: Palasport Taliercio\nCittà: Venezia\nGiorn
- ata/Round: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sc
- heduled
+ ata/Round: 12� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato
+ : Umana Reyer Venezia 90 - 85 Armani Olimpia Milano\nStato: finished
 LOCATION:Palasport Taliercio\, Venezia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1558,14 +1559,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Tezenis Verona @ Nutribullet Treviso Basket
 DTSTART:20261220T170000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261220T173935Z
 UID:04b9df8bc685319043a279ae990d700a@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: T
  ezenis Verona\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata/Round
- : 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ : 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
 LOCATION:Palaverde\, Villorba
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT

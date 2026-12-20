@@ -2330,42 +2330,45 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Bologna @ Fiorentina
+SUMMARY:⚽ Bologna @ Fiorentina (3-1)
 DTSTART:20261220T113000Z
 DTEND:20261220T140000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261220T173937Z
 UID:c978a79eef3fa147aad70561b0347fe2@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Bologna\nCirc
- uito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
+ uito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nRisultato: Fiorentina
+  1 - 3 Bologna\nStato: finished
 LOCATION:Stadio Artemio Franchi\, Firenze
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Cagliari @ Torino
+SUMMARY:⚽ Cagliari @ Torino (0-1)
 DTSTART:20261220T140000Z
 DTEND:20261220T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261220T173937Z
 UID:1a4885324d7535463c1b856c6ac53180@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Torino\nOspite: Cagliari\nCircuit
- o/Arena: Stadio Olimpico Grande Torino\nCittà: Torino\nStato: scheduled
+ o/Arena: Stadio Olimpico Grande Torino\nCittà: Torino\nRisultato: Torino 
+ 1 - 0 Cagliari\nStato: finished
 LOCATION:Stadio Olimpico Grande Torino\, Torino
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Monza @ Venezia
+SUMMARY:⚽ Monza @ Venezia (2-1)
 DTSTART:20261220T140000Z
 DTEND:20261220T163000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261220T173937Z
 UID:a5bcd6495a1837f8b11cae94e9cc6be9@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Venezia\nOspite: Monza\nCircuito/
- Arena: Stadio Pier Luigi Penzo\nCittà: Venezia\nStato: scheduled
+ Arena: Stadio Pier Luigi Penzo\nCittà: Venezia\nRisultato: Venezia 1 - 2 
+ Monza\nStato: finished
 LOCATION:Stadio Pier Luigi Penzo\, Venezia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2375,13 +2378,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Udinese @ Genoa
 DTSTART:20261220T170000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261220T173937Z
 UID:4e7d5753c3b32234a81a792d59d1f9c1@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Udinese\nCircuito/
- Arena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
+ Arena: Stadio Luigi Ferraris\nCittà: Genova\nStato: live
 LOCATION:Stadio Luigi Ferraris\, Genova
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
