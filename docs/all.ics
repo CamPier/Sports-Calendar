@@ -819,57 +819,60 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Portland Trail Blazers @ Charlotte Hornets
+SUMMARY:🏀 Portland Trail Blazers @ Charlotte Hornets (119-108)
 DTSTART:20261219T230000Z
 DTEND:20261220T013000Z
-DTSTAMP:20261220T011839Z
+DTSTAMP:20261220T104056Z
 UID:592203c96b5b2cf76a94835d8603dee6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: Portland T
- rail Blazers\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: l
- ive
+ rail Blazers\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nRisultat
+ o: Charlotte Hornets 108 - 119 Portland Trail Blazers\nStato: finished
 LOCATION:Spectrum Center\, Charlotte
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Orlando Magic @ Atlanta Hawks
+SUMMARY:🏀 Orlando Magic @ Atlanta Hawks (91-99)
 DTSTART:20261220T000000Z
 DTEND:20261220T023000Z
-DTSTAMP:20261220T011839Z
+DTSTAMP:20261220T104056Z
 UID:5880d6e452236177b5851f2ee7a109a6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Orlando Magic\
- nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: live
+ nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atlanta Haw
+ ks 99 - 91 Orlando Magic\nStato: finished
 LOCATION:State Farm Arena\, Atlanta
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Chicago Bulls @ Dallas Mavericks
+SUMMARY:🏀 Chicago Bulls @ Dallas Mavericks (107-128)
 DTSTART:20261220T010000Z
 DTEND:20261220T033000Z
-DTSTAMP:20261220T011839Z
+DTSTAMP:20261220T104056Z
 UID:4f5bec5cc3be92e46d9c881492802329@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Chicago Bul
- ls\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: live
+ ls\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultato: D
+ allas Mavericks 128 - 107 Chicago Bulls\nStato: finished
 LOCATION:American Airlines Center\, Dallas
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Los Angeles Lakers @ Denver Nuggets
+SUMMARY:🏀 Los Angeles Lakers @ Denver Nuggets (114-106)
 DTSTART:20261220T020000Z
 DTEND:20261220T043000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261220T104056Z
 UID:1d415ab732cfafb41bf69c59ccef0c77@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Los Angeles L
- akers\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: scheduled
+ akers\nCircuito/Arena: Ball Arena\nCittà: Denver\nRisultato: Denver Nugge
+ ts 106 - 114 Los Angeles Lakers\nStato: finished
 LOCATION:Ball Arena\, Denver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
