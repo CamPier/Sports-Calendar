@@ -759,16 +759,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Utah Jazz @ Cleveland Cavaliers
+SUMMARY:🏀 Utah Jazz @ Cleveland Cavaliers (115-119)
 DTSTART:20261220T230000Z
 DTEND:20261221T013000Z
-DTSTAMP:20261221T012924Z
+DTSTAMP:20261221T124801Z
 UID:8bc404d4a4861ad3d005436bbb9f68b1@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: Utah Jaz
- z\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: live
+ z\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nRisultato: Cleveland C
+ avaliers 119 - 115 Utah Jazz\nStato: finished
 LOCATION:Rocket Arena\, Cleveland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -788,71 +789,75 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Oklahoma City Thunder @ Atlanta Hawks
+SUMMARY:🏀 Oklahoma City Thunder @ Atlanta Hawks (120-110)
 DTSTART:20261221T000000Z
 DTEND:20261221T023000Z
-DTSTAMP:20261221T012924Z
+DTSTAMP:20261221T124801Z
 UID:5134fdb18218589bda6705b1668126d6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Oklahoma City 
- Thunder\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: live
+ Thunder\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atl
+ anta Hawks 110 - 120 Oklahoma City Thunder\nStato: finished
 LOCATION:State Farm Arena\, Atlanta
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ New Orleans Pelicans
+SUMMARY:🏀 San Antonio Spurs @ New Orleans Pelicans (109-96)
 DTSTART:20261221T000000Z
 DTEND:20261221T023000Z
-DTSTAMP:20261221T012924Z
+DTSTAMP:20261221T124801Z
 UID:460ba7138b0e3cc5716a402b426d5336@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: San Ant
- onio Spurs\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nSta
- to: live
+ onio Spurs\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nRis
+ ultato: New Orleans Pelicans 96 - 109 San Antonio Spurs\nStato: finished
 LOCATION:Smoothie King Center\, New Orleans
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Detroit Pistons @ Boston Celtics
+SUMMARY:🏀 Detroit Pistons @ Boston Celtics (115-118)
 DTSTART:20261221T010000Z
 DTEND:20261221T033000Z
-DTSTAMP:20261221T012924Z
+DTSTAMP:20261221T124801Z
 UID:ec7885713b6ca713482e3288af2a7a06@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Detroit Pisto
- ns\nCircuito/Arena: TD Garden\nCittà: Boston\nStato: live
+ ns\nCircuito/Arena: TD Garden\nCittà: Boston\nRisultato: Boston Celtics 1
+ 18 - 115 Detroit Pistons\nStato: finished
 LOCATION:TD Garden\, Boston
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ Milwaukee Bucks
+SUMMARY:🏀 Golden State Warriors @ Milwaukee Bucks (116-101)
 DTSTART:20261221T010000Z
 DTEND:20261221T033000Z
-DTSTAMP:20261221T012924Z
+DTSTAMP:20261221T124801Z
 UID:3057c080c78355637d9320d0c1d00eda@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: Golden State
-  Warriors\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nStato: live
+  Warriors\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nRisultato: Mil
+ waukee Bucks 101 - 116 Golden State Warriors\nStato: finished
 LOCATION:Fiserv Forum\, Milwaukee
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Indiana Pacers @ LA Clippers
+SUMMARY:🏀 Indiana Pacers @ LA Clippers (132-124)
 DTSTART:20261221T030000Z
 DTEND:20261221T053000Z
-DTSTAMP:20261214T041709Z
+DTSTAMP:20261221T124801Z
 UID:f3e76642e75df89a5deba4f3342b9281@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Indiana Pacers\n
- Circuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
+ Circuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clippers 124
+  - 132 Indiana Pacers\nStato: finished
 LOCATION:Intuit Dome\, Inglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
