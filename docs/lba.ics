@@ -1556,31 +1556,33 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Tezenis Verona @ Nutribullet Treviso Basket
+SUMMARY:🇮🇹 Tezenis Verona @ Nutribullet Treviso Basket (94-101)
 DTSTART:20261220T170000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261220T173935Z
+DTSTAMP:20261221T012935Z
 UID:04b9df8bc685319043a279ae990d700a@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: T
  ezenis Verona\nCircuito/Arena: Palaverde\nCittà: Villorba\nGiornata/Round
- : 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
+ : 12� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Nutribu
+ llet Treviso Basket 101 - 94 Tezenis Verona\nStato: finished
 LOCATION:Palaverde\, Villorba
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Virtus Costa Bologna @ UNA Hotels Reggio Emilia
+SUMMARY:🇮🇹 Virtus Costa Bologna @ UNA Hotels Reggio Emilia (107-78)
 DTSTART:20261220T183000Z
 DTEND:20261220T210000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261221T012935Z
 UID:684a2e9a5f0c12d3e5606d31ab37ed75@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Vir
  tus Costa Bologna\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nG
- iornata/Round: 12� Giornata\nFase: LBA – Regular Season 2026/27\nStato
- : scheduled
+ iornata/Round: 12� Giornata\nFase: LBA – Regular Season 2026/27\nRisul
+ tato: UNA Hotels Reggio Emilia 78 - 107 Virtus Costa Bologna\nStato: finis
+ hed
 LOCATION:PalaBigi\, Reggio nell'Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

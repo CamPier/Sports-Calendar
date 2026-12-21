@@ -2375,28 +2375,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Udinese @ Genoa
+SUMMARY:⚽ Udinese @ Genoa (2-0)
 DTSTART:20261220T170000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261220T173937Z
+DTSTAMP:20261221T012937Z
 UID:4e7d5753c3b32234a81a792d59d1f9c1@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Udinese\nCircuito/
- Arena: Stadio Luigi Ferraris\nCittà: Genova\nStato: live
+ Arena: Stadio Luigi Ferraris\nCittà: Genova\nRisultato: Genoa 0 - 2 Udine
+ se\nStato: finished
 LOCATION:Stadio Luigi Ferraris\, Genova
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Napoli @ Atalanta
+SUMMARY:⚽ Napoli @ Atalanta (2-2)
 DTSTART:20261220T194500Z
 DTEND:20261220T221500Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20261221T012937Z
 UID:c21f558812aa94d4bb9bdf58c0dd7982@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Atalanta\nOspite: Napoli\nCircuit
- o/Arena: New Balance Arena\nCittà: Bergamo\nStato: scheduled
+ o/Arena: New Balance Arena\nCittà: Bergamo\nRisultato: Atalanta 2 - 2 Nap
+ oli\nStato: finished
 LOCATION:New Balance Arena\, Bergamo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
