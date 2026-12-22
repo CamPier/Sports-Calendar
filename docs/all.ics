@@ -4675,16 +4675,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Fenerbahce Tarfin Istanbul @ Besiktas Fuzul Istanbul
+SUMMARY:🇪🇺 Fenerbahce Tarfin Istanbul @ Besiktas Fuzul Istanbul (90-
+ 71)
 DTSTART:20261222T170000Z
 DTEND:20261222T193000Z
-DTSTAMP:20261120T135501Z
+DTSTAMP:20261222T195138Z
 UID:110df14faab39c87fea74a069decabe3@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Besiktas Fuzul Istanbul\nOspit
  e: Fenerbahce Tarfin Istanbul\nCircuito/Arena: TURKCELL BASKETBALL DEVELOP
- MENT CENTER\nGiornata/Round: 19\nFase: Group Regular Season\nStato: schedu
- led
+ MENT CENTER\nGiornata/Round: 19\nFase: Group Regular Season\nRisultato: Be
+ siktas Fuzul Istanbul 71 - 90 Fenerbahce Tarfin Istanbul\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8538,45 +8539,49 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Balkan Botevgrad @ Lietkabelis Panevezys
+SUMMARY:⭐ Balkan Botevgrad @ Lietkabelis Panevezys (90-92)
 DTSTART:20261222T170000Z
 DTEND:20261222T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261222T195138Z
 UID:a5f302d32732f54c8b52f02fa860174a@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Lietkabelis Panevezys\nOspite: Ba
  lkan Botevgrad\nCircuito/Arena: KALNAPILIO ARENA\nGiornata/Round: 11\nFase
- : Group D\nStato: scheduled
+ : Group D\nRisultato: Lietkabelis Panevezys 92 - 90 Balkan Botevgrad\nStat
+ o: finished
 LOCATION:KALNAPILIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Buducnost VOLI Podgorica @ Neptunas Klaipeda
+SUMMARY:⭐ Buducnost VOLI Podgorica @ Neptunas Klaipeda (96-75)
 DTSTART:20261222T170000Z
 DTEND:20261222T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261222T195138Z
 UID:1e89b3bde74aece4fd3d1913a585b33d@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Neptunas Klaipeda\nOspite: Buducn
  ost VOLI Podgorica\nCircuito/Arena: SVYTURIO ARENA\nGiornata/Round: 11\nFa
- se: Group C\nStato: scheduled
+ se: Group C\nRisultato: Neptunas Klaipeda 75 - 96 Buducnost VOLI Podgorica
+ \nStato: finished
 LOCATION:SVYTURIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ Bahcesehir College Istanbul
+SUMMARY:⭐ BOSNA BH Telecom Sarajevo @ Bahcesehir College Istanbul (95-93
+ )
 DTSTART:20261222T160000Z
 DTEND:20261222T183000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261222T195138Z
 UID:e81dc91aa4eb315e465d8ccfe2b4d012@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Bahcesehir College Istanbul\nOspi
  te: BOSNA BH Telecom Sarajevo\nCircuito/Arena: SINAN ERDEM SPORTS HALL\nGi
- ornata/Round: 11\nFase: Group D\nStato: scheduled
+ ornata/Round: 11\nFase: Group D\nRisultato: Bahcesehir College Istanbul 93
+  - 95 BOSNA BH Telecom Sarajevo\nStato: finished
 LOCATION:SINAN ERDEM SPORTS HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -17748,15 +17753,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Parma @ Genoa
+SUMMARY:⚽ Sassuolo @ Fiorentina
 DTSTART:20270123T140000Z
 DTEND:20270123T163000Z
-DTSTAMP:20261216T005845Z
-UID:9d6dfc2e0c03293af5865120c9d9b90d@basketball-calendar.github.io
+DTSTAMP:20261222T195138Z
+UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Parma\nCircuito/Ar
- ena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
-LOCATION:Stadio Luigi Ferraris\, Genova
+DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
+ cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
+LOCATION:Stadio Artemio Franchi\, Firenze
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
@@ -17804,15 +17809,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Sassuolo @ Fiorentina
+SUMMARY:⚽ Parma @ Genoa
 DTSTART:20270124T113000Z
 DTEND:20270124T140000Z
-DTSTAMP:20261216T005845Z
-UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
+DTSTAMP:20261222T195138Z
+UID:9d6dfc2e0c03293af5865120c9d9b90d@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
- cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
-LOCATION:Stadio Artemio Franchi\, Firenze
+DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Parma\nCircuito/Ar
+ ena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
+LOCATION:Stadio Luigi Ferraris\, Genova
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB

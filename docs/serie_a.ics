@@ -2979,15 +2979,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Parma @ Genoa
+SUMMARY:⚽ Sassuolo @ Fiorentina
 DTSTART:20270123T140000Z
 DTEND:20270123T163000Z
-DTSTAMP:20261216T005842Z
-UID:9d6dfc2e0c03293af5865120c9d9b90d@basketball-calendar.github.io
+DTSTAMP:20261222T195135Z
+UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Parma\nCircuito/Ar
- ena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
-LOCATION:Stadio Luigi Ferraris\, Genova
+DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
+ cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
+LOCATION:Stadio Artemio Franchi\, Firenze
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
@@ -3035,15 +3035,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ Sassuolo @ Fiorentina
+SUMMARY:⚽ Parma @ Genoa
 DTSTART:20270124T113000Z
 DTEND:20270124T140000Z
-DTSTAMP:20261216T005842Z
-UID:c78bdb8914e2da70b9f8f358d77a27f3@basketball-calendar.github.io
+DTSTAMP:20261222T195135Z
+UID:9d6dfc2e0c03293af5865120c9d9b90d@basketball-calendar.github.io
 COLOR:#1A56DB
-DESCRIPTION:Competizione: Serie A\nCasa: Fiorentina\nOspite: Sassuolo\nCir
- cuito/Arena: Stadio Artemio Franchi\nCittà: Firenze\nStato: scheduled
-LOCATION:Stadio Artemio Franchi\, Firenze
+DESCRIPTION:Competizione: Serie A\nCasa: Genoa\nOspite: Parma\nCircuito/Ar
+ ena: Stadio Luigi Ferraris\nCittà: Genova\nStato: scheduled
+LOCATION:Stadio Luigi Ferraris\, Genova
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
