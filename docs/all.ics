@@ -909,16 +909,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Phoenix Suns @ Minnesota Timberwolves
+SUMMARY:🏀 Phoenix Suns @ Minnesota Timberwolves (119-113)
 DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261222T032730Z
+DTSTAMP:20261222T123000Z
 UID:1057088cbdc859e57be41c66e5b12e1f@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Minnesota Timberwolves\nOspite: Phoen
- ix Suns\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStato: live
+ ix Suns\nCircuito/Arena: Target Center\nCittà: Minneapolis\nRisultato: Mi
+ nnesota Timberwolves 113 - 119 Phoenix Suns\nStato: finished
 LOCATION:Target Center\, Minneapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -953,28 +954,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Indiana Pacers @ Los Angeles Lakers
+SUMMARY:🏀 Indiana Pacers @ Los Angeles Lakers (108-109)
 DTSTART:20261222T030000Z
 DTEND:20261222T053000Z
-DTSTAMP:20261222T032730Z
+DTSTAMP:20261222T123000Z
 UID:c61368f6550dafdbbbf99525d5089736@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Indiana P
- acers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: live
+ acers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nRisultato: L
+ os Angeles Lakers 109 - 108 Indiana Pacers\nStato: finished
 LOCATION:crypto.com Arena\, Los Angeles
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ LA Clippers
+SUMMARY:🏀 Denver Nuggets @ LA Clippers (126-88)
 DTSTART:20261222T033000Z
 DTEND:20261222T060000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T123000Z
 UID:8200cae3e8a6db248a7abef7cf1a1d7a@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Denver Nuggets\n
- Circuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
+ Circuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clippers 88 
+ - 126 Denver Nuggets\nStato: finished
 LOCATION:Intuit Dome\, Inglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
