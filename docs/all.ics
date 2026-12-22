@@ -9,36 +9,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:🏀 LA Clippers @ San Antonio Spurs (106-111)
-DTSTART:20261214T000000Z
-DTEND:20261214T023000Z
-DTSTAMP:20261214T041740Z
-UID:1f86a1c02836e882d940e1556d84f1d3@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: San Antonio Spurs\nOspite: LA Clipper
- s\nCircuito/Arena: Frost Bank Center\nCittà: San Antonio\nRisultato: San 
- Antonio Spurs 111 - 106 LA Clippers\nStato: finished
-LOCATION:Frost Bank Center\, San Antonio
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 New Orleans Pelicans @ Sacramento Kings (122-110)
-DTSTART:20261214T020000Z
-DTEND:20261214T043000Z
-DTSTAMP:20261214T100807Z
-UID:debe4ec0b839ec9fc86d3799f52e51fe@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: New Orleans
-  Pelicans\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultato:
-  Sacramento Kings 110 - 122 New Orleans Pelicans\nStato: finished
-LOCATION:Golden 1 Center\, Sacramento
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 Toronto Raptors @ Charlotte Hornets (99-110)
 DTSTART:20261215T000000Z
 DTEND:20261215T023000Z
@@ -864,72 +834,75 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Charlotte Hornets
+SUMMARY:🏀 Philadelphia 76ers @ Charlotte Hornets (96-107)
 DTSTART:20261222T000000Z
 DTEND:20261222T023000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:3bdfe9c3127b77e30526b727172b1ad0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: Philadelph
- ia 76ers\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: sched
- uled
+ ia 76ers\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nRisultato: C
+ harlotte Hornets 107 - 96 Philadelphia 76ers\nStato: finished
 LOCATION:Spectrum Center\, Charlotte
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 New York Knicks @ Cleveland Cavaliers
+SUMMARY:🏀 New York Knicks @ Cleveland Cavaliers (100-107)
 DTSTART:20261222T000000Z
 DTEND:20261222T023000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:df554811f9d3b452b67978376abf5b3d@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: New York
-  Knicks\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: scheduled
+  Knicks\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nRisultato: Cleve
+ land Cavaliers 107 - 100 New York Knicks\nStato: finished
 LOCATION:Rocket Arena\, Cleveland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Sacramento Kings @ Orlando Magic
+SUMMARY:🏀 Sacramento Kings @ Orlando Magic (103-136)
 DTSTART:20261222T000000Z
 DTEND:20261222T023000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:6471bfa28e73d321c6b1daf07e1866cf@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Orlando Magic\nOspite: Sacramento Kin
- gs\nCircuito/Arena: Kia Center\nCittà: Orlando\nStato: scheduled
+ gs\nCircuito/Arena: Kia Center\nCittà: Orlando\nRisultato: Orlando Magic 
+ 136 - 103 Sacramento Kings\nStato: finished
 LOCATION:Kia Center\, Orlando
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Portland Trail Blazers @ Brooklyn Nets
+SUMMARY:🏀 Portland Trail Blazers @ Brooklyn Nets (95-112)
 DTSTART:20261222T003000Z
 DTEND:20261222T030000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:6750fb18f135dc170c5da2099c4fa87c@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Brooklyn Nets\nOspite: Portland Trail
-  Blazers\nCircuito/Arena: Barclays Center\nCittà: Brooklyn\nStato: schedu
- led
+  Blazers\nCircuito/Arena: Barclays Center\nCittà: Brooklyn\nRisultato: Br
+ ooklyn Nets 112 - 95 Portland Trail Blazers\nStato: finished
 LOCATION:Barclays Center\, Brooklyn
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Chicago Bulls @ Miami Heat
+SUMMARY:🏀 Chicago Bulls @ Miami Heat (122-128)
 DTSTART:20261222T003000Z
 DTEND:20261222T030000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:2d89a16c832284f1d050e9b2590b561a@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Miami Heat\nOspite: Chicago Bulls\nCi
- rcuito/Arena: Kaseya Center\nCittà: Miami\nStato: scheduled
+ rcuito/Arena: Kaseya Center\nCittà: Miami\nRisultato: Miami Heat 128 - 12
+ 2 Chicago Bulls\nStato: finished
 LOCATION:Kaseya Center\, Miami
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -939,42 +912,41 @@ BEGIN:VEVENT
 SUMMARY:🏀 Phoenix Suns @ Minnesota Timberwolves
 DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:1057088cbdc859e57be41c66e5b12e1f@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Minnesota Timberwolves\nOspite: Phoen
- ix Suns\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStato: schedu
- led
+ ix Suns\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStato: live
 LOCATION:Target Center\, Minneapolis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Memphis Grizzlies @ New Orleans Pelicans
+SUMMARY:🏀 Memphis Grizzlies @ New Orleans Pelicans (102-90)
 DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:e3a907157582687e8209f51f66e08470@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Memphis
-  Grizzlies\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nSta
- to: scheduled
+  Grizzlies\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nRis
+ ultato: New Orleans Pelicans 90 - 102 Memphis Grizzlies\nStato: finished
 LOCATION:Smoothie King Center\, New Orleans
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Milwaukee Bucks @ San Antonio Spurs
+SUMMARY:🏀 Milwaukee Bucks @ San Antonio Spurs (103-118)
 DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:2a50cf1b063ccbb150604c4f9701834b@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: San Antonio Spurs\nOspite: Milwaukee 
- Bucks\nCircuito/Arena: Frost Bank Center\nCittà: San Antonio\nStato: sche
- duled
+ Bucks\nCircuito/Arena: Frost Bank Center\nCittà: San Antonio\nRisultato: 
+ San Antonio Spurs 118 - 103 Milwaukee Bucks\nStato: finished
 LOCATION:Frost Bank Center\, San Antonio
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -984,14 +956,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Indiana Pacers @ Los Angeles Lakers
 DTSTART:20261222T030000Z
 DTEND:20261222T053000Z
-DTSTAMP:20261215T104113Z
+DTSTAMP:20261222T032730Z
 UID:c61368f6550dafdbbbf99525d5089736@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Indiana P
- acers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: sched
- uled
+ acers\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: live
 LOCATION:crypto.com Arena\, Los Angeles
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1631,6 +1602,64 @@ DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Memphis G
  rizzlies\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: sc
  heduled
 LOCATION:crypto.com Arena\, Los Angeles
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 New Orleans Pelicans @ Toronto Raptors
+DTSTART:20261229T003000Z
+DTEND:20261229T030000Z
+DTSTAMP:20261222T032730Z
+UID:aabf08b150a2c6628b2908bca3939d57@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: New Orleans 
+ Pelicans\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nStato: schedu
+ led
+LOCATION:Scotiabank Arena\, Toronto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Cleveland Cavaliers @ Boston Celtics
+DTSTART:20261229T010000Z
+DTEND:20261229T033000Z
+DTSTAMP:20261222T032730Z
+UID:b746cdc1d8d4ec693bf03bda7f28bbaf@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Cleveland Cav
+ aliers\nCircuito/Arena: TD Garden\nCittà: Boston\nStato: scheduled
+LOCATION:TD Garden\, Boston
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Golden State Warriors @ Phoenix Suns
+DTSTART:20261229T020000Z
+DTEND:20261229T043000Z
+DTSTAMP:20261222T032730Z
+UID:9a804b474ce1facc43c6541fbe3e7ade@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: Golden State Wa
+ rriors\nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: s
+ cheduled
+LOCATION:Mortgage Matchup Center\, Phoenix
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Minnesota Timberwolves @ Denver Nuggets
+DTSTART:20261229T033000Z
+DTEND:20261229T060000Z
+DTSTAMP:20261222T032730Z
+UID:c6620c00b3e1486cc2d9ff1c0304271e@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Minnesota Tim
+ berwolves\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: scheduled
+LOCATION:Ball Arena\, Denver
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
