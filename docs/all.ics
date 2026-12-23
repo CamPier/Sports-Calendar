@@ -4566,15 +4566,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Dubai Basketball
+SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Dubai Basketball (70-73)
 DTSTART:20261223T160000Z
 DTEND:20261223T183000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T193029Z
 UID:7d04bf686a36fd4e4c8c81579fa905fb@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Dubai Basketball\nOspite: Pana
  thinaikos AKTOR Athens\nCircuito/Arena: COCA-COLA ARENA\nGiornata/Round: 1
- 9\nFase: Group Regular Season\nStato: scheduled
+ 9\nFase: Group Regular Season\nRisultato: Dubai Basketball 73 - 70 Panathi
+ naikos AKTOR Athens\nStato: finished
 LOCATION:COCA-COLA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8389,45 +8390,47 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Napoli Basketball @ Tofas Bursa
+SUMMARY:⭐ Napoli Basketball @ Tofas Bursa (87-92)
 DTSTART:20261223T170000Z
 DTEND:20261223T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T193029Z
 UID:3b055d87b4594b0adb7d77aad3d8819b@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Tofas Bursa\nOspite: Napoli Baske
  tball\nCircuito/Arena: TOFAS SPOR SALONU\nGiornata/Round: 11\nFase: Group 
- C\nStato: scheduled
+ C\nRisultato: Tofas Bursa 92 - 87 Napoli Basketball\nStato: finished
 LOCATION:TOFAS SPOR SALONU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Hapoel Midtown Jerusalem @ Riga Zelli
+SUMMARY:⭐ Hapoel Midtown Jerusalem @ Riga Zelli (75-58)
 DTSTART:20261223T170000Z
 DTEND:20261223T193000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T193029Z
 UID:875e4ca8afd7c61d4be7140eafc9be37@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Riga Zelli\nOspite: Hapoel Midtow
  n Jerusalem\nCircuito/Arena: XIAOMI ARENA\nGiornata/Round: 11\nFase: Group
-  A\nStato: scheduled
+  A\nRisultato: Riga Zelli 58 - 75 Hapoel Midtown Jerusalem\nStato: finishe
+ d
 LOCATION:XIAOMI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Turk Telekom Ankara @ Siauliai Basketball
+SUMMARY:⭐ Turk Telekom Ankara @ Siauliai Basketball (84-87)
 DTSTART:20261223T163000Z
 DTEND:20261223T190000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T193029Z
 UID:185310f14da420aa29b2f4930590900f@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Siauliai Basketball\nOspite: Turk
   Telekom Ankara\nCircuito/Arena: SIAULIAI ARENA\nGiornata/Round: 11\nFase:
-  Group B\nStato: scheduled
+  Group B\nRisultato: Siauliai Basketball 87 - 84 Turk Telekom Ankara\nStat
+ o: finished
 LOCATION:SIAULIAI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
