@@ -834,30 +834,30 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Detroit Pistons @ Oklahoma City Thunder
+SUMMARY:🏀 Detroit Pistons @ Oklahoma City Thunder (127-117)
 DTSTART:20261223T010000Z
 DTEND:20261223T033000Z
-DTSTAMP:20261223T024556Z
+DTSTAMP:20261223T120455Z
 UID:94653b276903da1512f7d8ba5cc0e6e7@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Detroi
- t Pistons\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: li
- ve
+ t Pistons\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nRisultato
+ : Oklahoma City Thunder 117 - 127 Detroit Pistons\nStato: finished
 LOCATION:Paycom Center\, Oklahoma City
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Dallas Mavericks @ Golden State Warriors
+SUMMARY:🏀 Dallas Mavericks @ Golden State Warriors (128-118)
 DTSTART:20261223T033000Z
 DTEND:20261223T060000Z
-DTSTAMP:20261216T005831Z
+DTSTAMP:20261223T120455Z
 UID:61a0587339f94abc895f5831266d4d39@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Dallas
-  Mavericks\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sc
- heduled
+  Mavericks\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRisultato
+ : Golden State Warriors 118 - 128 Dallas Mavericks\nStato: finished
 LOCATION:Chase Center\, San Francisco
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
