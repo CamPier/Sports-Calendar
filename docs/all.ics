@@ -9,171 +9,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:🏀 Toronto Raptors @ Charlotte Hornets (99-110)
-DTSTART:20261215T000000Z
-DTEND:20261215T023000Z
-DTSTAMP:20261215T104113Z
-UID:7f2d4c73d5072fbf09f1d96b8d2355ae@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: Toronto Ra
- ptors\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nRisultato: Char
- lotte Hornets 110 - 99 Toronto Raptors\nStato: finished
-LOCATION:Spectrum Center\, Charlotte
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Brooklyn Nets @ Detroit Pistons (108-106)
-DTSTART:20261215T000000Z
-DTEND:20261215T023000Z
-DTSTAMP:20261215T104113Z
-UID:79606f468cf569f35f1f41940d0451b1@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Detroit Pistons\nOspite: Brooklyn Net
- s\nCircuito/Arena: Little Caesars Arena\nCittà: Detroit\nRisultato: Detro
- it Pistons 106 - 108 Brooklyn Nets\nStato: finished
-LOCATION:Little Caesars Arena\, Detroit
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Orlando Magic (101-133)
-DTSTART:20261215T000000Z
-DTEND:20261215T023000Z
-DTSTAMP:20261215T104113Z
-UID:875e08d32d7cbc38b8b73e0afca87bcc@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Orlando Magic\nOspite: Philadelphia 7
- 6ers\nCircuito/Arena: Kia Center\nCittà: Orlando\nRisultato: Orlando Magi
- c 133 - 101 Philadelphia 76ers\nStato: finished
-LOCATION:Kia Center\, Orlando
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Washington Wizards @ Boston Celtics (103-134)
-DTSTART:20261215T003000Z
-DTEND:20261215T030000Z
-DTSTAMP:20261215T104113Z
-UID:fb8d1df07adebc318d3b70a660aa5d84@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Washington Wi
- zards\nCircuito/Arena: TD Garden\nCittà: Boston\nRisultato: Boston Celtic
- s 134 - 103 Washington Wizards\nStato: finished
-LOCATION:TD Garden\, Boston
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Miami Heat @ Chicago Bulls (125-120)
-DTSTART:20261215T010000Z
-DTEND:20261215T033000Z
-DTSTAMP:20261215T104113Z
-UID:84540d708814455eedd21baaf821e452@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Miami Heat\nCi
- rcuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bulls 120
-  - 125 Miami Heat\nStato: finished
-LOCATION:United Center\, Chicago
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Milwaukee Bucks @ Dallas Mavericks (104-119)
-DTSTART:20261215T010000Z
-DTEND:20261215T033000Z
-DTSTAMP:20261215T104113Z
-UID:49ca2c7f900bbf7a8e9bced90329e9b2@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Milwaukee B
- ucks\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultato:
-  Dallas Mavericks 119 - 104 Milwaukee Bucks\nStato: finished
-LOCATION:American Airlines Center\, Dallas
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ Memphis Grizzlies (129-135)
-DTSTART:20261215T010000Z
-DTEND:20261215T033000Z
-DTSTAMP:20261215T104113Z
-UID:5a6278039a7663f07ca167d5c2598ce6@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: Golden Sta
- te Warriors\nCircuito/Arena: FedExForum\nCittà: Memphis\nRisultato: Memph
- is Grizzlies 135 - 129 Golden State Warriors\nStato: finished
-LOCATION:FedExForum\, Memphis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 New York Knicks @ Houston Rockets (113-107)
-DTSTART:20261215T013000Z
-DTEND:20261215T040000Z
-DTSTAMP:20261215T104113Z
-UID:a9e2b463f4c4c4a825fe9d3ed3dbda0e@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Houston Rockets\nOspite: New York Kni
- cks\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nRisultato: 
- Houston Rockets 107 - 113 New York Knicks\nStato: finished
-LOCATION:Toyota Center (Houston)\, Houston
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Atlanta Hawks @ Phoenix Suns (106-124)
-DTSTART:20261215T020000Z
-DTEND:20261215T043000Z
-DTSTAMP:20261215T104113Z
-UID:3268a49d499625ba1de51fddfc4e6182@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: Atlanta Hawks\n
- Circuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nRisultato: Phoen
- ix Suns 124 - 106 Atlanta Hawks\nStato: finished
-LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ Utah Jazz (119-115)
-DTSTART:20261215T020000Z
-DTEND:20261215T043000Z
-DTSTAMP:20261215T104113Z
-UID:2f365044632e13d6d6e0bd9c1b04833b@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Utah Jazz\nOspite: Minnesota Timberwo
- lves\nCircuito/Arena: Delta Center\nCittà: Salt Lake City\nRisultato: Uta
- h Jazz 115 - 119 Minnesota Timberwolves\nStato: finished
-LOCATION:Delta Center\, Salt Lake City
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 New Orleans Pelicans @ Los Angeles Lakers (103-111)
-DTSTART:20261215T030000Z
-DTEND:20261215T053000Z
-DTSTAMP:20261215T104113Z
-UID:a681187fbb3b5397f47fda5e299a9e54@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: New Orlea
- ns Pelicans\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nRisult
- ato: Los Angeles Lakers 111 - 103 New Orleans Pelicans\nStato: finished
-LOCATION:crypto.com Arena\, Los Angeles
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ Cleveland Cavaliers (117-113)
 DTSTART:20261216T010000Z
 DTEND:20261216T033000Z
@@ -984,15 +819,15 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Toronto Raptors @ Washington Wizards
+SUMMARY:🏀 Toronto Raptors @ Washington Wizards (102-109)
 DTSTART:20261223T000000Z
 DTEND:20261223T023000Z
-DTSTAMP:20261216T005845Z
+DTSTAMP:20261223T024612Z
 UID:85a201e763c02b9bafc85d3ca5b6f6c4@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Washington Wizards\nOspite: Toronto R
- aptors\nCircuito/Arena: Capital One Arena\nCittà: Washington\nStato: sche
- duled
+ aptors\nCircuito/Arena: Capital One Arena\nCittà: Washington\nRisultato: 
+ Washington Wizards 109 - 102 Toronto Raptors\nStato: finished
 LOCATION:Capital One Arena\, Washington
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1002,14 +837,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Detroit Pistons @ Oklahoma City Thunder
 DTSTART:20261223T010000Z
 DTEND:20261223T033000Z
-DTSTAMP:20261216T005845Z
+DTSTAMP:20261223T024612Z
 UID:94653b276903da1512f7d8ba5cc0e6e7@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Detroi
- t Pistons\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: sc
- heduled
+ t Pistons\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: li
+ ve
 LOCATION:Paycom Center\, Oklahoma City
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1663,6 +1498,137 @@ COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Minnesota Tim
  berwolves\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: scheduled
 LOCATION:Ball Arena\, Denver
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Chicago Bulls @ Atlanta Hawks
+DTSTART:20261230T000000Z
+DTEND:20261230T023000Z
+DTSTAMP:20261223T024612Z
+UID:4adda66efd1e0570012d503d8ff1aa05@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Chicago Bulls\
+ nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+LOCATION:State Farm Arena\, Atlanta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Orlando Magic @ Charlotte Hornets
+DTSTART:20261230T000000Z
+DTEND:20261230T023000Z
+DTSTAMP:20261223T024612Z
+UID:17d9d7dd2719af51ad2ed2af554cc97d@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: Orlando Ma
+ gic\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: scheduled
+LOCATION:Spectrum Center\, Charlotte
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 LA Clippers @ Indiana Pacers
+DTSTART:20261230T000000Z
+DTEND:20261230T023000Z
+DTSTAMP:20261223T024612Z
+UID:df7a93417c6ae1812d0b2457dc8822ab@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: LA Clippers\n
+ Circuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: schedu
+ led
+LOCATION:Gainbridge Fieldhouse\, Indianapolis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Miami Heat @ Dallas Mavericks
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+DTSTAMP:20261223T024612Z
+UID:628f1cdc51a4647b77e8a9e23560b2f6@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Miami Heat\
+ nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: schedule
+ d
+LOCATION:American Airlines Center\, Dallas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+DTSTAMP:20261223T024612Z
+UID:691487f1effafd348524a7b868e13975@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: San Antoni
+ o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: scheduled
+LOCATION:FedExForum\, Memphis
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Milwaukee Bucks @ Oklahoma City Thunder
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+DTSTAMP:20261223T024612Z
+UID:c6fdbf7553807006edefddda73e21d0f@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Milwau
+ kee Bucks\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: sc
+ heduled
+LOCATION:Paycom Center\, Oklahoma City
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Brooklyn Nets @ Portland Trail Blazers
+DTSTART:20261230T030000Z
+DTEND:20261230T053000Z
+DTSTAMP:20261223T024612Z
+UID:711f9ae87ad34e766c280c61a840b792@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Brook
+ lyn Nets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
+LOCATION:Moda Center\, Portland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Philadelphia 76ers @ Sacramento Kings
+DTSTART:20261230T030000Z
+DTEND:20261230T053000Z
+DTSTAMP:20261223T024612Z
+UID:1129f0babebb2cd8582dd72457c76fdc@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Philadelphi
+ a 76ers\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: sched
+ uled
+LOCATION:Golden 1 Center\, Sacramento
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Houston Rockets @ Los Angeles Lakers
+DTSTART:20261230T033000Z
+DTEND:20261230T060000Z
+DTSTAMP:20261223T024612Z
+UID:532a6a00983a1d79130c1b552224dff3@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Houston R
+ ockets\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: sche
+ duled
+LOCATION:crypto.com Arena\, Los Angeles
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -4615,60 +4581,64 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna
+SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna (105-113)
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261211T214948Z
+DTSTAMP:20261223T024612Z
 UID:c16597d43ecb522457273513da155a6e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Real M
  adrid\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 19\nFase: Group Regula
- r Season\nStato: scheduled
+ r Season\nRisultato: Virtus Bologna 113 - 105 Real Madrid\nStato: finished
 LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ FC Bayern Munich
+SUMMARY:🇪🇺 Olympiacos Piraeus @ FC Bayern Munich (94-71)
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:f7780d4b8bb9ec65705697820be42379@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Bayern Munich\nOspite: Olym
  piacos Piraeus\nCircuito/Arena: SAP GARDEN\nGiornata/Round: 19\nFase: Grou
- p Regular Season\nStato: scheduled
+ p Regular Season\nRisultato: FC Bayern Munich 71 - 94 Olympiacos Piraeus\n
+ Stato: finished
 LOCATION:SAP GARDEN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ LDLC ASVEL Villeurbanne
+SUMMARY:🇪🇺 FC Barcelona @ LDLC ASVEL Villeurbanne (93-85)
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:90cfd250fe229887391d0ae8cdb0b84b@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: LDLC ASVEL Villeurbanne\nOspit
  e: FC Barcelona\nCircuito/Arena: LDLC ARENA\nGiornata/Round: 19\nFase: Gro
- up Regular Season\nStato: scheduled
+ up Regular Season\nRisultato: LDLC ASVEL Villeurbanne 85 - 93 FC Barcelona
+ \nStato: finished
 LOCATION:LDLC ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Hapoel IBI Tel Aviv (90-1
+ 01)
 DTSTART:20261222T184500Z
 DTEND:20261222T211500Z
-DTSTAMP:20261029T185410Z
+DTSTAMP:20261223T024612Z
 UID:cadebdbb2c1e6d39edcbc7bd7e668a49@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: P
  artizan Mozzart Bet Belgrade\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/R
- ound: 19\nFase: Group Regular Season\nStato: scheduled
+ ound: 19\nFase: Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 101 -
+  90 Partizan Mozzart Bet Belgrade\nStato: finished
 LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8464,75 +8434,80 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Kids&Us Manresa @ Roma Basketball
+SUMMARY:⭐ Kids&Us Manresa @ Roma Basketball (68-85)
 DTSTART:20261222T200000Z
 DTEND:20261222T223000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:fc94f59394fddc4b41196be03d5d41b8@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Roma Basketball\nOspite: Kids&Us 
  Manresa\nCircuito/Arena: PALAZZETTO DELLO SPORT\nGiornata/Round: 11\nFase:
-  Group D\nStato: scheduled
+  Group D\nRisultato: Roma Basketball 85 - 68 Kids&Us Manresa\nStato: finis
+ hed
 LOCATION:PALAZZETTO DELLO SPORT
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Baglietto Derthona Tortona @ Recoletas Salud San Pablo Burgos
+SUMMARY:⭐ Baglietto Derthona Tortona @ Recoletas Salud San Pablo Burgos 
+ (79-81)
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:e24b87534c798d087be6ea9849429c3c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Recoletas Salud San Pablo Burgos\
  nOspite: Baglietto Derthona Tortona\nCircuito/Arena: COLISEUM BURGOS\nGior
- nata/Round: 11\nFase: Group A\nStato: scheduled
+ nata/Round: 11\nFase: Group A\nRisultato: Recoletas Salud San Pablo Burgos
+  81 - 79 Baglietto Derthona Tortona\nStato: finished
 LOCATION:COLISEUM BURGOS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Dolomiti Energia Trento
+SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Dolomiti Energia Trento (87-100)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:a74640ce81921e2d94c24c2037322732@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Dolomiti Energia Trento\nOspite: 
  Cosea JL Bourg-en-Bresse\nCircuito/Arena: BTS ARENA\nGiornata/Round: 11\nF
- ase: Group C\nStato: scheduled
+ ase: Group C\nRisultato: Dolomiti Energia Trento 100 - 87 Cosea JL Bourg-e
+ n-Bresse\nStato: finished
 LOCATION:BTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ NINERS Chemnitz @ Slask Wroclaw
+SUMMARY:⭐ NINERS Chemnitz @ Slask Wroclaw (90-81)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:4ab84000a4b81066e876f92191cd5199@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Slask Wroclaw\nOspite: NINERS Che
- mnitz\nCircuito/Arena: HALA ORBITA\nGiornata/Round: 11\nFase: Group C\nSta
- to: scheduled
+ mnitz\nCircuito/Arena: HALA ORBITA\nGiornata/Round: 11\nFase: Group C\nRis
+ ultato: Slask Wroclaw 81 - 90 NINERS Chemnitz\nStato: finished
 LOCATION:HALA ORBITA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Rostock Seawolves @ Aris Thessaloniki
+SUMMARY:⭐ Rostock Seawolves @ Aris Thessaloniki (93-95)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195652Z
+DTSTAMP:20261223T024612Z
 UID:e95e38a8f594ed9d8f2e114391f546ac@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Aris Thessaloniki\nOspite: Rostoc
  k Seawolves\nCircuito/Arena: ALEXANDREIO ATHLITIKO MELATHRO\nGiornata/Roun
- d: 11\nFase: Group A\nStato: scheduled
+ d: 11\nFase: Group A\nRisultato: Aris Thessaloniki 95 - 93 Rostock Seawolv
+ es\nStato: finished
 LOCATION:ALEXANDREIO ATHLITIKO MELATHRO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

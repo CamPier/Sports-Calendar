@@ -2956,60 +2956,64 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna
+SUMMARY:🇪🇺 Real Madrid @ Virtus Bologna (105-113)
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261211T214934Z
+DTSTAMP:20261223T024558Z
 UID:c16597d43ecb522457273513da155a6e@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Real M
  adrid\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 19\nFase: Group Regula
- r Season\nStato: scheduled
+ r Season\nRisultato: Virtus Bologna 113 - 105 Real Madrid\nStato: finished
 LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ FC Bayern Munich
+SUMMARY:🇪🇺 Olympiacos Piraeus @ FC Bayern Munich (94-71)
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:f7780d4b8bb9ec65705697820be42379@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Bayern Munich\nOspite: Olym
  piacos Piraeus\nCircuito/Arena: SAP GARDEN\nGiornata/Round: 19\nFase: Grou
- p Regular Season\nStato: scheduled
+ p Regular Season\nRisultato: FC Bayern Munich 71 - 94 Olympiacos Piraeus\n
+ Stato: finished
 LOCATION:SAP GARDEN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ LDLC ASVEL Villeurbanne
+SUMMARY:🇪🇺 FC Barcelona @ LDLC ASVEL Villeurbanne (93-85)
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:90cfd250fe229887391d0ae8cdb0b84b@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: LDLC ASVEL Villeurbanne\nOspit
  e: FC Barcelona\nCircuito/Arena: LDLC ARENA\nGiornata/Round: 19\nFase: Gro
- up Regular Season\nStato: scheduled
+ up Regular Season\nRisultato: LDLC ASVEL Villeurbanne 85 - 93 FC Barcelona
+ \nStato: finished
 LOCATION:LDLC ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Hapoel IBI Tel Aviv
+SUMMARY:🇪🇺 Partizan Mozzart Bet Belgrade @ Hapoel IBI Tel Aviv (90-1
+ 01)
 DTSTART:20261222T184500Z
 DTEND:20261222T211500Z
-DTSTAMP:20261029T185355Z
+DTSTAMP:20261223T024558Z
 UID:cadebdbb2c1e6d39edcbc7bd7e668a49@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Hapoel IBI Tel Aviv\nOspite: P
  artizan Mozzart Bet Belgrade\nCircuito/Arena: ARENA 8888 SOFIA\nGiornata/R
- ound: 19\nFase: Group Regular Season\nStato: scheduled
+ ound: 19\nFase: Group Regular Season\nRisultato: Hapoel IBI Tel Aviv 101 -
+  90 Partizan Mozzart Bet Belgrade\nStato: finished
 LOCATION:ARENA 8888 SOFIA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6805,75 +6809,80 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Kids&Us Manresa @ Roma Basketball
+SUMMARY:⭐ Kids&Us Manresa @ Roma Basketball (68-85)
 DTSTART:20261222T200000Z
 DTEND:20261222T223000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:fc94f59394fddc4b41196be03d5d41b8@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Roma Basketball\nOspite: Kids&Us 
  Manresa\nCircuito/Arena: PALAZZETTO DELLO SPORT\nGiornata/Round: 11\nFase:
-  Group D\nStato: scheduled
+  Group D\nRisultato: Roma Basketball 85 - 68 Kids&Us Manresa\nStato: finis
+ hed
 LOCATION:PALAZZETTO DELLO SPORT
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Baglietto Derthona Tortona @ Recoletas Salud San Pablo Burgos
+SUMMARY:⭐ Baglietto Derthona Tortona @ Recoletas Salud San Pablo Burgos 
+ (79-81)
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:e24b87534c798d087be6ea9849429c3c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Recoletas Salud San Pablo Burgos\
  nOspite: Baglietto Derthona Tortona\nCircuito/Arena: COLISEUM BURGOS\nGior
- nata/Round: 11\nFase: Group A\nStato: scheduled
+ nata/Round: 11\nFase: Group A\nRisultato: Recoletas Salud San Pablo Burgos
+  81 - 79 Baglietto Derthona Tortona\nStato: finished
 LOCATION:COLISEUM BURGOS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Dolomiti Energia Trento
+SUMMARY:⭐ Cosea JL Bourg-en-Bresse @ Dolomiti Energia Trento (87-100)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:a74640ce81921e2d94c24c2037322732@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Dolomiti Energia Trento\nOspite: 
  Cosea JL Bourg-en-Bresse\nCircuito/Arena: BTS ARENA\nGiornata/Round: 11\nF
- ase: Group C\nStato: scheduled
+ ase: Group C\nRisultato: Dolomiti Energia Trento 100 - 87 Cosea JL Bourg-e
+ n-Bresse\nStato: finished
 LOCATION:BTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ NINERS Chemnitz @ Slask Wroclaw
+SUMMARY:⭐ NINERS Chemnitz @ Slask Wroclaw (90-81)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:4ab84000a4b81066e876f92191cd5199@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Slask Wroclaw\nOspite: NINERS Che
- mnitz\nCircuito/Arena: HALA ORBITA\nGiornata/Round: 11\nFase: Group C\nSta
- to: scheduled
+ mnitz\nCircuito/Arena: HALA ORBITA\nGiornata/Round: 11\nFase: Group C\nRis
+ ultato: Slask Wroclaw 81 - 90 NINERS Chemnitz\nStato: finished
 LOCATION:HALA ORBITA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Rostock Seawolves @ Aris Thessaloniki
+SUMMARY:⭐ Rostock Seawolves @ Aris Thessaloniki (93-95)
 DTSTART:20261222T180000Z
 DTEND:20261222T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261223T024558Z
 UID:e95e38a8f594ed9d8f2e114391f546ac@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Aris Thessaloniki\nOspite: Rostoc
  k Seawolves\nCircuito/Arena: ALEXANDREIO ATHLITIKO MELATHRO\nGiornata/Roun
- d: 11\nFase: Group A\nStato: scheduled
+ d: 11\nFase: Group A\nRisultato: Aris Thessaloniki 95 - 93 Rostock Seawolv
+ es\nStato: finished
 LOCATION:ALEXANDREIO ATHLITIKO MELATHRO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
