@@ -2880,30 +2880,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Paris Basketball @ Armani Olimpia Milan
+SUMMARY:🇪🇺 Paris Basketball @ Armani Olimpia Milan (94-103)
 DTSTART:20261223T193000Z
 DTEND:20261223T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:c3f7df580fd0c46f0dcf439ddafcb376@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Armani Olimpia Milan\nOspite: 
  Paris Basketball\nCircuito/Arena: UNIPOL FORUM\nGiornata/Round: 19\nFase: 
- Group Regular Season\nStato: scheduled
+ Group Regular Season\nRisultato: Armani Olimpia Milan 103 - 94 Paris Baske
+ tball\nStato: finished
 LOCATION:UNIPOL FORUM
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Maccabi Rapyd Tel Aviv
+SUMMARY:🇪🇺 Anadolu Efes Istanbul @ Maccabi Rapyd Tel Aviv (94-103)
 DTSTART:20261223T190500Z
 DTEND:20261223T213500Z
-DTSTAMP:20261216T095558Z
+DTSTAMP:20261224T025230Z
 UID:402e829cb9ae7d27244fa6a7c52dff85@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Maccabi Rapyd Tel Aviv\nOspite
  : Anadolu Efes Istanbul\nCircuito/Arena: ALEKSANDAR NIKOLIC HALL\nGiornata
- /Round: 19\nFase: Group Regular Season\nStato: scheduled
+ /Round: 19\nFase: Group Regular Season\nRisultato: Maccabi Rapyd Tel Aviv 
+ 103 - 94 Anadolu Efes Istanbul\nStato: finished
 LOCATION:ALEKSANDAR NIKOLIC HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2911,30 +2913,33 @@ X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇪🇺 Kosner Baskonia Vitoria-Gasteiz @ Crvena Zvezda Meridianb
- et Belgrade
+ et Belgrade (73-82)
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:5a9c0e0a68b8314805c762e1dfa067aa@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Crvena Zvezda Meridianbet Belg
  rade\nOspite: Kosner Baskonia Vitoria-Gasteiz\nCircuito/Arena: BELGRADE AR
- ENA\nGiornata/Round: 19\nFase: Group Regular Season\nStato: scheduled
+ ENA\nGiornata/Round: 19\nFase: Group Regular Season\nRisultato: Crvena Zve
+ zda Meridianbet Belgrade 82 - 73 Kosner Baskonia Vitoria-Gasteiz\nStato: f
+ inished
 LOCATION:BELGRADE ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Valencia Basket @ Zalgiris Kaunas
+SUMMARY:🇪🇺 Valencia Basket @ Zalgiris Kaunas (96-89)
 DTSTART:20261223T180000Z
 DTEND:20261223T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:2c5aa306356153275fa6b68cc35d414f@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Zalgiris Kaunas\nOspite: Valen
  cia Basket\nCircuito/Arena: ZALGIRIO ARENA\nGiornata/Round: 19\nFase: Grou
- p Regular Season\nStato: scheduled
+ p Regular Season\nRisultato: Zalgiris Kaunas 89 - 96 Valencia Basket\nStat
+ o: finished
 LOCATION:ZALGIRIO ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6690,75 +6695,77 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Skyliners Frankfurt @ La Laguna Tenerife
+SUMMARY:⭐ Skyliners Frankfurt @ La Laguna Tenerife (76-89)
 DTSTART:20261223T200000Z
 DTEND:20261223T223000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:45457e7e1cacadf5c5b7fdb0838b5d7c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: La Laguna Tenerife\nOspite: Skyli
  ners Frankfurt\nCircuito/Arena: PABELLON SANTIAGO MARTIN\nGiornata/Round: 
- 11\nFase: Group B\nStato: scheduled
+ 11\nFase: Group B\nRisultato: La Laguna Tenerife 89 - 76 Skyliners Frankfu
+ rt\nStato: finished
 LOCATION:PABELLON SANTIAGO MARTIN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ U-BT Cluj-Napoca @ London Lions
+SUMMARY:⭐ U-BT Cluj-Napoca @ London Lions (79-81)
 DTSTART:20261223T193000Z
 DTEND:20261223T220000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:d9a75690e2348b5b16300576cb900786@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: London Lions\nOspite: U-BT Cluj-N
  apoca\nCircuito/Arena: COPPER BOX ARENA\nGiornata/Round: 11\nFase: Group B
- \nStato: scheduled
+ \nRisultato: London Lions 81 - 79 U-BT Cluj-Napoca\nStato: finished
 LOCATION:COPPER BOX ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Maxima Roma @ Umana Reyer Venice
+SUMMARY:⭐ Maxima Roma @ Umana Reyer Venice (79-86)
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:8cdfebb2b275216e93f71b3132533fd9@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Umana Reyer Venice\nOspite: Maxim
  a Roma\nCircuito/Arena: PALASPORT TALIERCIO\nGiornata/Round: 11\nFase: Gro
- up B\nStato: scheduled
+ up B\nRisultato: Umana Reyer Venice 86 - 79 Maxima Roma\nStato: finished
 LOCATION:PALASPORT TALIERCIO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Cedevita Olimpija Ljubljana @ Le Mans Sarthe Basket
+SUMMARY:⭐ Cedevita Olimpija Ljubljana @ Le Mans Sarthe Basket (60-83)
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:1ec69f43b0e052692723e70224c8b636@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Le Mans Sarthe Basket\nOspite: Ce
  devita Olimpija Ljubljana\nCircuito/Arena: ANTARES ARENA\nGiornata/Round: 
- 11\nFase: Group A\nStato: scheduled
+ 11\nFase: Group A\nRisultato: Le Mans Sarthe Basket 83 - 60 Cedevita Olimp
+ ija Ljubljana\nStato: finished
 LOCATION:ANTARES ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ PAOK Thessaloniki @ ratiopharm ulm
+SUMMARY:⭐ PAOK Thessaloniki @ ratiopharm ulm (81-77)
 DTSTART:20261223T180000Z
 DTEND:20261223T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261224T025230Z
 UID:19c1ab72b2c5abbfc5093a1049b1bd05@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: ratiopharm ulm\nOspite: PAOK Thes
  saloniki\nCircuito/Arena: RATIOPHARM ARENA\nGiornata/Round: 11\nFase: Grou
- p D\nStato: scheduled
+ p D\nRisultato: ratiopharm ulm 77 - 81 PAOK Thessaloniki\nStato: finished
 LOCATION:RATIOPHARM ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
