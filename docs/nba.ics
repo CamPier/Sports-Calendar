@@ -868,14 +868,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ New York Knicks
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
-DTSTAMP:20261218T013910Z
+DTSTAMP:20261225T191445Z
 UID:32edca6a2174629ad77567148ee10836@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New York Knicks\nOspite: San Antonio 
- Spurs\nCircuito/Arena: Madison Square Garden\nCittà: New York\nStato: sch
- eduled
+ Spurs\nCircuito/Arena: Madison Square Garden\nCittà: New York\nStato: liv
+ e
 LOCATION:Madison Square Garden\, New York
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
