@@ -865,30 +865,31 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Oklahoma City Thunder @ Minnesota Timberwolves
+SUMMARY:🏀 Oklahoma City Thunder @ Minnesota Timberwolves (114-107)
 DTSTART:20261226T010000Z
 DTEND:20261226T033000Z
-DTSTAMP:20261226T023149Z
+DTSTAMP:20261226T113146Z
 UID:e1a5fceeae4d3051cd10a2963e86c934@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Minnesota Timberwolves\nOspite: Oklah
- oma City Thunder\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStat
- o: live
+ oma City Thunder\nCircuito/Arena: Target Center\nCittà: Minneapolis\nRisu
+ ltato: Minnesota Timberwolves 107 - 114 Oklahoma City Thunder\nStato: fini
+ shed
 LOCATION:Target Center\, Minneapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Golden State Warriors
+SUMMARY:🏀 Denver Nuggets @ Golden State Warriors (116-108)
 DTSTART:20261226T033000Z
 DTEND:20261226T060000Z
-DTSTAMP:20261219T013107Z
+DTSTAMP:20261226T113146Z
 UID:e5a7c8d4ea85e714fc774ad89ca6caa6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Denver
-  Nuggets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sche
- duled
+  Nuggets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRisultato: 
+ Golden State Warriors 108 - 116 Denver Nuggets\nStato: finished
 LOCATION:Chase Center\, San Francisco
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12907,6 +12908,21 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🇮🇹 BC Roma @ UNA Hotels Reggio Emilia
+DTSTART:20270102T190000Z
+DTEND:20270102T213000Z
+DTSTAMP:20261226T113146Z
+UID:1357c8e84564e106839a336145022342@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: BC 
+ Roma\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGiornata/Round
+ : 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:PalaBigi\, Reggio nell'Emilia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🇮🇹 Longobardi Scafati Basket @ Maxima Roma
 DTSTART:20270102T193000Z
 DTEND:20270102T220000Z
@@ -12981,21 +12997,6 @@ DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: APU Old
  rnata/Round: 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: 
  scheduled
 LOCATION:Palasport Taliercio\, Venezia
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 BC Roma @ UNA Hotels Reggio Emilia
-DTSTART:20270103T183000Z
-DTEND:20270103T210000Z
-DTSTAMP:20261213T051055Z
-UID:1357c8e84564e106839a336145022342@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: BC 
- Roma\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGiornata/Round
- : 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
-LOCATION:PalaBigi\, Reggio nell'Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751

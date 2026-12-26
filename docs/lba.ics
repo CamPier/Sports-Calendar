@@ -1744,6 +1744,21 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🇮🇹 BC Roma @ UNA Hotels Reggio Emilia
+DTSTART:20270102T190000Z
+DTEND:20270102T213000Z
+DTSTAMP:20261226T113142Z
+UID:1357c8e84564e106839a336145022342@basketball-calendar.github.io
+COLOR:#008751
+DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: BC 
+ Roma\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGiornata/Round
+ : 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+LOCATION:PalaBigi\, Reggio nell'Emilia
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#008751
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🇮🇹 Longobardi Scafati Basket @ Maxima Roma
 DTSTART:20270102T193000Z
 DTEND:20270102T220000Z
@@ -1818,21 +1833,6 @@ DESCRIPTION:Competizione: LBA\nCasa: Umana Reyer Venezia\nOspite: APU Old
  rnata/Round: 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: 
  scheduled
 LOCATION:Palasport Taliercio\, Venezia
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 BC Roma @ UNA Hotels Reggio Emilia
-DTSTART:20270103T183000Z
-DTEND:20270103T210000Z
-DTSTAMP:20261213T051051Z
-UID:1357c8e84564e106839a336145022342@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: BC 
- Roma\nCircuito/Arena: PalaBigi\nCittà: Reggio nell'Emilia\nGiornata/Round
- : 14� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
-LOCATION:PalaBigi\, Reggio nell'Emilia
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751

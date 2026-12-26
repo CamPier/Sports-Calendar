@@ -865,30 +865,31 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Oklahoma City Thunder @ Minnesota Timberwolves
+SUMMARY:🏀 Oklahoma City Thunder @ Minnesota Timberwolves (114-107)
 DTSTART:20261226T010000Z
 DTEND:20261226T033000Z
-DTSTAMP:20261226T023136Z
+DTSTAMP:20261226T113124Z
 UID:e1a5fceeae4d3051cd10a2963e86c934@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Minnesota Timberwolves\nOspite: Oklah
- oma City Thunder\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStat
- o: live
+ oma City Thunder\nCircuito/Arena: Target Center\nCittà: Minneapolis\nRisu
+ ltato: Minnesota Timberwolves 107 - 114 Oklahoma City Thunder\nStato: fini
+ shed
 LOCATION:Target Center\, Minneapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Golden State Warriors
+SUMMARY:🏀 Denver Nuggets @ Golden State Warriors (116-108)
 DTSTART:20261226T033000Z
 DTEND:20261226T060000Z
-DTSTAMP:20261219T013052Z
+DTSTAMP:20261226T113124Z
 UID:e5a7c8d4ea85e714fc774ad89ca6caa6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Denver
-  Nuggets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sche
- duled
+  Nuggets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRisultato: 
+ Golden State Warriors 108 - 116 Denver Nuggets\nStato: finished
 LOCATION:Chase Center\, San Francisco
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
