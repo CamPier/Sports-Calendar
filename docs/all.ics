@@ -762,56 +762,60 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Toronto Raptors @ Orlando Magic
+SUMMARY:🏀 Toronto Raptors @ Orlando Magic (84-94)
 DTSTART:20261227T000000Z
 DTEND:20261227T023000Z
-DTSTAMP:20261227T014723Z
+DTSTAMP:20261227T113957Z
 UID:4a767bc7f50fabb52d01aa332cb5988f@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Orlando Magic\nOspite: Toronto Raptor
- s\nCircuito/Arena: Kia Center\nCittà: Orlando\nStato: live
+ s\nCircuito/Arena: Kia Center\nCittà: Orlando\nRisultato: Orlando Magic 9
+ 4 - 84 Toronto Raptors\nStato: finished
 LOCATION:Kia Center\, Orlando
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Detroit Pistons @ Chicago Bulls
+SUMMARY:🏀 Detroit Pistons @ Chicago Bulls (115-106)
 DTSTART:20261227T010000Z
 DTEND:20261227T033000Z
-DTSTAMP:20261227T014723Z
+DTSTAMP:20261227T113957Z
 UID:0aeed8f3a03e268e0d43ebdda1c49f31@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Detroit Piston
- s\nCircuito/Arena: United Center\nCittà: Chicago\nStato: live
+ s\nCircuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bull
+ s 106 - 115 Detroit Pistons\nStato: finished
 LOCATION:United Center\, Chicago
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Phoenix Suns @ Dallas Mavericks
+SUMMARY:🏀 Phoenix Suns @ Dallas Mavericks (109-117)
 DTSTART:20261227T010000Z
 DTEND:20261227T033000Z
-DTSTAMP:20261227T014723Z
+DTSTAMP:20261227T113957Z
 UID:5b44b3c4034b5470385ea0fc8ca1ac32@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Phoenix Sun
- s\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: live
+ s\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultato: Da
+ llas Mavericks 117 - 109 Phoenix Suns\nStato: finished
 LOCATION:American Airlines Center\, Dallas
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Memphis Grizzlies @ LA Clippers
+SUMMARY:🏀 Memphis Grizzlies @ LA Clippers (122-100)
 DTSTART:20261227T033000Z
 DTEND:20261227T060000Z
-DTSTAMP:20261220T011839Z
+DTSTAMP:20261227T113957Z
 UID:34e1647ae618b7adec93c1b85c57569b@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Memphis Grizzlie
- s\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: scheduled
+ s\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clippers 
+ 100 - 122 Memphis Grizzlies\nStato: finished
 LOCATION:Intuit Dome\, Inglewood
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12754,14 +12758,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ BC Roma
 DTSTART:20261227T110000Z
 DTEND:20261227T133000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T113957Z
 UID:7bdbe2122023a7539767f5ca4a2df332@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Acqua S.Bernardo Can
  tù\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round:
-  13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+  13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
 LOCATION:Palazzetto dello Sport\, Roma
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
@@ -12769,15 +12773,15 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Napoli Basketball @ APU Old Wild West Udine
 DTSTART:20261227T110000Z
 DTEND:20261227T133000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T113957Z
 UID:f617d5117eba5bb10953b76d9bfaf9eb@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Napo
  li Basketball\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udine\nGio
  rnata/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: 
- scheduled
+ live
 LOCATION:PalaCarnera Credifriuli\, Udine
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
