@@ -12755,62 +12755,65 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ BC Roma
+SUMMARY:🇮🇹 Acqua S.Bernardo Cantù @ BC Roma (89-94)
 DTSTART:20261227T110000Z
 DTEND:20261227T133000Z
-DTSTAMP:20261227T113957Z
+DTSTAMP:20261227T182536Z
 UID:7bdbe2122023a7539767f5ca4a2df332@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Acqua S.Bernardo Can
  tù\nCircuito/Arena: Palazzetto dello Sport\nCittà: Roma\nGiornata/Round:
-  13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
+  13� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: BC Roma 
+ 94 - 89 Acqua S.Bernardo Cantù\nStato: finished
 LOCATION:Palazzetto dello Sport\, Roma
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Napoli Basketball @ APU Old Wild West Udine
+SUMMARY:🇮🇹 Napoli Basketball @ APU Old Wild West Udine (97-85)
 DTSTART:20261227T110000Z
 DTEND:20261227T133000Z
-DTSTAMP:20261227T113957Z
+DTSTAMP:20261227T182536Z
 UID:f617d5117eba5bb10953b76d9bfaf9eb@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: APU Old Wild West Udine\nOspite: Napo
  li Basketball\nCircuito/Arena: PalaCarnera Credifriuli\nCittà: Udine\nGio
- rnata/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: 
- live
+ rnata/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nRisulta
+ to: APU Old Wild West Udine 85 - 97 Napoli Basketball\nStato: finished
 LOCATION:PalaCarnera Credifriuli\, Udine
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Maxima Roma @ Armani Olimpia Milano
+SUMMARY:🇮🇹 Maxima Roma @ Armani Olimpia Milano (96-97)
 DTSTART:20261227T150000Z
 DTEND:20261227T173000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T182536Z
 UID:069ae6fa93f3aebe9e591ee0edf4e2bd@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: Maxima
   Roma\nCircuito/Arena: Unipol Forum\nCittà: Assago\nGiornata/Round: 13�
-  Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+  Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Armani Olimpia
+  Milano 97 - 96 Maxima Roma\nStato: finished
 LOCATION:Unipol Forum\, Assago
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Pallacanestro Trieste
+SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Pallacanestro Trieste (78-85)
 DTSTART:20261227T160000Z
 DTEND:20261227T183000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T182536Z
 UID:02cf35cf1192f24b278da3f3f5ec9223@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Pallacanestro Trieste\nOspite: Dolomi
  ti Energia Trentino\nCircuito/Arena: Generali Arena\nCittà: Trieste\nGior
- nata/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: s
- cheduled
+ nata/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nRisultat
+ o: Pallacanestro Trieste 85 - 78 Dolomiti Energia Trentino\nStato: finishe
+ d
 LOCATION:Generali Arena\, Trieste
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12820,15 +12823,14 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 Nutribullet Treviso Basket @ Openjobmetis Varese
 DTSTART:20261227T163000Z
 DTEND:20261227T190000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T182536Z
 UID:afb247eff7af192ef29d2fa477f2001f@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Openjobmetis Varese\nOspite: Nutribul
  let Treviso Basket\nCircuito/Arena: Itelyum Arena\nCittà: Varese\nGiornat
- a/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: sche
- duled
+ a/Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: live
 LOCATION:Itelyum Arena\, Varese
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
@@ -12836,15 +12838,15 @@ BEGIN:VEVENT
 SUMMARY:🇮🇹 UNA Hotels Reggio Emilia @ Longobardi Scafati Basket
 DTSTART:20261227T173000Z
 DTEND:20261227T200000Z
-DTSTAMP:20261213T051055Z
+DTSTAMP:20261227T182536Z
 UID:9aa2c32a2672d20b0b04cc55cf4191c6@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Longobardi Scafati Basket\nOspite: UN
  A Hotels Reggio Emilia\nCircuito/Arena: Beta Ricambi Arena PalaMangano\nCi
  ttà: Scafati\nGiornata/Round: 13� Giornata\nFase: LBA – Regular Seaso
- n 2026/27\nStato: scheduled
+ n 2026/27\nStato: live
 LOCATION:Beta Ricambi Arena PalaMangano\, Scafati
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
@@ -13914,118 +13916,6 @@ COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: Ope
  njobmetis Varese\nGiornata/Round: 22� Giornata\nFase: LBA – Regular Se
  ason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Maxima Roma @ Nutribullet Treviso Basket
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:a4bdbd9326c3ee39c84f58d0a9e7d655@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Nutribullet Treviso Basket\nOspite: M
- axima Roma\nGiornata/Round: 23� Giornata\nFase: LBA – Regular Season 2
- 026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Dolomiti Energia Trentino @ Openjobmetis Varese
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:3763c7a8033936982886c65ee03339bf@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Openjobmetis Varese\nOspite: Dolomiti
-  Energia Trentino\nGiornata/Round: 23� Giornata\nFase: LBA – Regular S
- eason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 APU Old Wild West Udine @ Armani Olimpia Milano
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:735f1993299a95e0909bdb8b0033a5bc@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Armani Olimpia Milano\nOspite: APU Ol
- d Wild West Udine\nGiornata/Round: 23� Giornata\nFase: LBA – Regular S
- eason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Napoli Basketball @ Tezenis Verona
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:4ecd0413f6f41a5bd789e5e7b39aa49a@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Napoli Basket
- ball\nGiornata/Round: 23� Giornata\nFase: LBA – Regular Season 2026/27
- \nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Pallacanestro Trieste @ UNA Hotels Reggio Emilia
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:4e97247065686153eb866dd9712f4a57@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: UNA Hotels Reggio Emilia\nOspite: Pal
- lacanestro Trieste\nGiornata/Round: 23� Giornata\nFase: LBA – Regular 
- Season 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Umana Reyer Venezia @ Bertram Derthona Tortona
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:05309425d45a1359cb804970ca4bfbd6@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Bertram Derthona Tortona\nOspite: Uma
- na Reyer Venezia\nGiornata/Round: 23� Giornata\nFase: LBA – Regular Se
- ason 2026/27\nStato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Virtus Costa Bologna @ BC Roma
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:6ef7d7da04275866119f6d3320aae32e@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: BC Roma\nOspite: Virtus Costa Bologna
- \nGiornata/Round: 23� Giornata\nFase: LBA – Regular Season 2026/27\nSt
- ato: scheduled
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#008751
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🇮🇹 Longobardi Scafati Basket @ Acqua S.Bernardo Cantù
-DTSTART:20270320T230000Z
-DTEND:20270321T013000Z
-DTSTAMP:20261213T051055Z
-UID:1f817c7a351619aa66b606663ea7d4b6@basketball-calendar.github.io
-COLOR:#008751
-DESCRIPTION:Competizione: LBA\nCasa: Acqua S.Bernardo Cantù\nOspite: Long
- obardi Scafati Basket\nGiornata/Round: 23� Giornata\nFase: LBA – Regul
- ar Season 2026/27\nStato: scheduled
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
