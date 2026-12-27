@@ -1589,31 +1589,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Bertram Derthona Tortona @ Virtus Costa Bologna
+SUMMARY:🇮🇹 Bertram Derthona Tortona @ Virtus Costa Bologna (104-109)
 DTSTART:20261226T190000Z
 DTEND:20261226T213000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261227T014718Z
 UID:6bf3801e50c16be96b7ab74b9f880d3d@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Virtus Costa Bologna\nOspite: Bertram
   Derthona Tortona\nCircuito/Arena: Unipol Hall\nCittà: Bologna\nGiornata/
- Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nStato: schedu
- led
+ Round: 13� Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Vi
+ rtus Costa Bologna 109 - 104 Bertram Derthona Tortona\nStato: finished
 LOCATION:Unipol Hall\, Bologna
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#008751
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇮🇹 Umana Reyer Venezia @ Tezenis Verona
+SUMMARY:🇮🇹 Umana Reyer Venezia @ Tezenis Verona (79-90)
 DTSTART:20261226T193000Z
 DTEND:20261226T220000Z
-DTSTAMP:20261213T051051Z
+DTSTAMP:20261227T014718Z
 UID:d0e6e25f516bf230b72550456ae5222b@basketball-calendar.github.io
 COLOR:#008751
 DESCRIPTION:Competizione: LBA\nCasa: Tezenis Verona\nOspite: Umana Reyer V
  enezia\nCircuito/Arena: Pala MAGIS\nCittà: Verona\nGiornata/Round: 13� 
- Giornata\nFase: LBA – Regular Season 2026/27\nStato: scheduled
+ Giornata\nFase: LBA – Regular Season 2026/27\nRisultato: Tezenis Verona 
+ 90 - 79 Umana Reyer Venezia\nStato: finished
 LOCATION:Pala MAGIS\, Verona
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

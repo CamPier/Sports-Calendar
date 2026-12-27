@@ -9,6 +9,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
+SUMMARY:🎾 ATP @ Brisbane International presented by ANZ
+DTSTART:20270103T050000Z
+DTEND:20270103T073000Z
+DTSTAMP:20261227T014722Z
+UID:b57d6fbb52bb46ec5845d706cd3a1df0@basketball-calendar.github.io
+COLOR:#4CAF50
+DESCRIPTION:Competizione: Tennis ATP\nCasa: Brisbane International present
+ ed by ANZ\nOspite: ATP\nGiornata/Round: Brisbane International presented b
+ y ANZ\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#4CAF50
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎾 WTA @ Open BLS de Limoges
 DTSTART:20261213T050000Z
 DTEND:20261213T073000Z
@@ -17,6 +31,20 @@ UID:7dc9026220cfce497ae44d47f162f3a9@basketball-calendar.github.io
 COLOR:#E91E8C
 DESCRIPTION:Competizione: Tennis WTA\nCasa: Open BLS de Limoges\nOspite: W
  TA\nGiornata/Round: Open BLS de Limoges\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#E91E8C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 WTA @ Brisbane International presented by ANZ
+DTSTART:20270103T050000Z
+DTEND:20270103T073000Z
+DTSTAMP:20261227T014722Z
+UID:7eedde75568829897f32aef5c22d61b2@basketball-calendar.github.io
+COLOR:#E91E8C
+DESCRIPTION:Competizione: Tennis WTA\nCasa: Brisbane International present
+ ed by ANZ\nOspite: WTA\nGiornata/Round: Brisbane International presented b
+ y ANZ\nStato: scheduled
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#E91E8C
