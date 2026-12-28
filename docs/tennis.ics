@@ -23,17 +23,31 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#4CAF50
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎾 WTA @ Open BLS de Limoges
-DTSTART:20261213T050000Z
-DTEND:20261213T073000Z
-DTSTAMP:20261212T203610Z
-UID:7dc9026220cfce497ae44d47f162f3a9@basketball-calendar.github.io
-COLOR:#E91E8C
-DESCRIPTION:Competizione: Tennis WTA\nCasa: Open BLS de Limoges\nOspite: W
- TA\nGiornata/Round: Open BLS de Limoges\nStato: scheduled
+SUMMARY:🎾 ATP @ ASB Classic
+DTSTART:20270104T050000Z
+DTEND:20270104T073000Z
+DTSTAMP:20261228T021722Z
+UID:fe6f6d44f7e8874b9c4602fb3308bae9@basketball-calendar.github.io
+COLOR:#4CAF50
+DESCRIPTION:Competizione: Tennis ATP\nCasa: ASB Classic\nOspite: ATP\nGior
+ nata/Round: ASB Classic\nStato: scheduled
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#E91E8C
+X-APPLE-CALENDAR-COLOR:#4CAF50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 ATP @ Bank of China Hong Kong Tennis Open
+DTSTART:20270104T050000Z
+DTEND:20270104T073000Z
+DTSTAMP:20261228T021722Z
+UID:080d9c13bf9609029b8be46d99a45492@basketball-calendar.github.io
+COLOR:#4CAF50
+DESCRIPTION:Competizione: Tennis ATP\nCasa: Bank of China Hong Kong Tennis
+  Open\nOspite: ATP\nGiornata/Round: Bank of China Hong Kong Tennis Open\nS
+ tato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#4CAF50
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎾 WTA @ Brisbane International presented by ANZ
@@ -45,6 +59,33 @@ COLOR:#E91E8C
 DESCRIPTION:Competizione: Tennis WTA\nCasa: Brisbane International present
  ed by ANZ\nOspite: WTA\nGiornata/Round: Brisbane International presented b
  y ANZ\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#E91E8C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 WTA @ ASB Classic
+DTSTART:20270104T050000Z
+DTEND:20270104T073000Z
+DTSTAMP:20261228T021722Z
+UID:d9951558e5d64e33c6409b95e9acb1f9@basketball-calendar.github.io
+COLOR:#E91E8C
+DESCRIPTION:Competizione: Tennis WTA\nCasa: ASB Classic\nOspite: WTA\nGior
+ nata/Round: ASB Classic\nStato: scheduled
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#E91E8C
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎾 WTA @ Workday Canberra International
+DTSTART:20270104T050000Z
+DTEND:20270104T073000Z
+DTSTAMP:20261228T021722Z
+UID:1b4b7a58e6f64a7c4c49e4e2409cc534@basketball-calendar.github.io
+COLOR:#E91E8C
+DESCRIPTION:Competizione: Tennis WTA\nCasa: Workday Canberra International
+ \nOspite: WTA\nGiornata/Round: Workday Canberra International\nStato: sche
+ duled
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#E91E8C
