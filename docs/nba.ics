@@ -792,17 +792,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Portland Trail Blazers @ Detroit Pistons
+SUMMARY:🏀 Portland Trail Blazers @ Detroit Pistons (97-104)
 DTSTART:20261228T000000Z
 DTEND:20261228T023000Z
-DTSTAMP:20261228T021710Z
+DTSTAMP:20261228T140005Z
 UID:091ad94ac0340806f766ebb77c121bb9@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Detroit Pistons\nOspite: Portland Tra
- il Blazers\nCircuito/Arena: Little Caesars Arena\nCittà: Detroit\nStato: 
- live
+ il Blazers\nCircuito/Arena: Little Caesars Arena\nCittà: Detroit\nRisulta
+ to: Detroit Pistons 104 - 97 Portland Trail Blazers\nStato: finished
 LOCATION:Little Caesars Arena\, Detroit
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -822,60 +822,63 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Indiana Pacers @ Denver Nuggets
+SUMMARY:🏀 Indiana Pacers @ Denver Nuggets (102-125)
 DTSTART:20261228T010000Z
 DTEND:20261228T033000Z
-DTSTAMP:20261228T021710Z
+DTSTAMP:20261228T140005Z
 UID:d5b8829fc55bd8f44101efc332da99ad@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Indiana Pacer
- s\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: live
+ s\nCircuito/Arena: Ball Arena\nCittà: Denver\nRisultato: Denver Nuggets 1
+ 25 - 102 Indiana Pacers\nStato: finished
 LOCATION:Ball Arena\, Denver
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ Golden State Warriors
+SUMMARY:🏀 Minnesota Timberwolves @ Golden State Warriors (104-105)
 DTSTART:20261228T013000Z
 DTEND:20261228T040000Z
-DTSTAMP:20261228T021710Z
+DTSTAMP:20261228T140005Z
 UID:bd60d99137e091d3b93d7cdd74fec098@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Minnes
- ota Timberwolves\nCircuito/Arena: Chase Center\nCittà: San Francisco\nSta
- to: live
+ ota Timberwolves\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRis
+ ultato: Golden State Warriors 105 - 104 Minnesota Timberwolves\nStato: fin
+ ished
 LOCATION:Chase Center\, San Francisco
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ LA Clippers
+SUMMARY:🏀 Philadelphia 76ers @ LA Clippers (119-117)
 DTSTART:20261228T020000Z
 DTEND:20261228T043000Z
-DTSTAMP:20261228T021710Z
+DTSTAMP:20261228T140005Z
 UID:4d007ba8bc9f583872a05413e3ca5813@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Philadelphia 76e
- rs\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nStato: live
+ rs\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clippers
+  117 - 119 Philadelphia 76ers\nStato: finished
 LOCATION:Intuit Dome\, Inglewood
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Memphis Grizzlies @ Los Angeles Lakers
+SUMMARY:🏀 Memphis Grizzlies @ Los Angeles Lakers (98-110)
 DTSTART:20261228T020000Z
 DTEND:20261228T043000Z
-DTSTAMP:20261228T021710Z
+DTSTAMP:20261228T140005Z
 UID:881f25897244afd0e0fa28ae8c1dfec0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Memphis G
- rizzlies\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: li
- ve
+ rizzlies\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nRisultato
+ : Los Angeles Lakers 110 - 98 Memphis Grizzlies\nStato: finished
 LOCATION:crypto.com Arena\, Los Angeles
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
