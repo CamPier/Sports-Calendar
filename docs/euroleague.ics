@@ -2865,15 +2865,17 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Fenerbahce Tarfin Istanbul
+SUMMARY:🇪🇺 Panathinaikos AKTOR Athens @ Fenerbahce Tarfin Istanbul (
+ 72-76)
 DTSTART:20261229T174500Z
 DTEND:20261229T201500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261229T204051Z
 UID:8ba39018227f4bb7d1b9b22feedbbac1@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Fenerbahce Tarfin Istanbul\nOs
  pite: Panathinaikos AKTOR Athens\nCircuito/Arena: ULKER SPORTS AND EVENT H
- ALL\nGiornata/Round: 20\nFase: Group Regular Season\nStato: scheduled
+ ALL\nGiornata/Round: 20\nFase: Group Regular Season\nRisultato: Fenerbahce
+  Tarfin Istanbul 76 - 72 Panathinaikos AKTOR Athens\nStato: finished
 LOCATION:ULKER SPORTS AND EVENT HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6635,15 +6637,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Bahcesehir College Istanbul @ PAOK Thessaloniki
+SUMMARY:⭐ Bahcesehir College Istanbul @ PAOK Thessaloniki (83-72)
 DTSTART:20261229T183000Z
 DTEND:20261229T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261229T204051Z
 UID:a39a8f62b5b59ee0d62332e2adbceaf2@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: PAOK Thessaloniki\nOspite: Bahces
  ehir College Istanbul\nCircuito/Arena: PAOK SPORTS ARENA\nGiornata/Round: 
- 12\nFase: Group D\nStato: scheduled
+ 12\nFase: Group D\nRisultato: PAOK Thessaloniki 72 - 83 Bahcesehir College
+  Istanbul\nStato: finished
 LOCATION:PAOK SPORTS ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6665,30 +6668,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Dolomiti Energia Trento @ Buducnost VOLI Podgorica
+SUMMARY:⭐ Dolomiti Energia Trento @ Buducnost VOLI Podgorica (80-99)
 DTSTART:20261229T180000Z
 DTEND:20261229T203000Z
-DTSTAMP:20261102T221444Z
+DTSTAMP:20261229T204051Z
 UID:2d0c6a9a6c0eac7540c378cf93118c91@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Buducnost VOLI Podgorica\nOspite:
   Dolomiti Energia Trento\nCircuito/Arena: M:TEL DVORANA MORACA\nGiornata/R
- ound: 12\nFase: Group C\nStato: scheduled
+ ound: 12\nFase: Group C\nRisultato: Buducnost VOLI Podgorica 99 - 80 Dolom
+ iti Energia Trento\nStato: finished
 LOCATION:M:TEL DVORANA MORACA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ London Lions @ Turk Telekom Ankara
+SUMMARY:⭐ London Lions @ Turk Telekom Ankara (69-92)
 DTSTART:20261229T163000Z
 DTEND:20261229T190000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261229T204051Z
 UID:09ca34076a4ed7029cd8369b65207913@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Turk Telekom Ankara\nOspite: Lond
  on Lions\nCircuito/Arena: ANKARA SPOR SALONU\nGiornata/Round: 12\nFase: Gr
- oup B\nStato: scheduled
+ oup B\nRisultato: Turk Telekom Ankara 92 - 69 London Lions\nStato: finishe
+ d
 LOCATION:ANKARA SPOR SALONU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
