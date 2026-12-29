@@ -838,31 +838,32 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ Phoenix Suns
+SUMMARY:🏀 Golden State Warriors @ Phoenix Suns (107-110)
 DTSTART:20261229T020000Z
 DTEND:20261229T043000Z
-DTSTAMP:20261229T042038Z
+DTSTAMP:20261229T132413Z
 UID:9a804b474ce1facc43c6541fbe3e7ade@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: Golden State Wa
- rriors\nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: l
- ive
+ rriors\nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nRisultat
+ o: Phoenix Suns 110 - 107 Golden State Warriors\nStato: finished
 LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ Denver Nuggets
+SUMMARY:🏀 Minnesota Timberwolves @ Denver Nuggets (113-101)
 DTSTART:20261229T033000Z
 DTEND:20261229T060000Z
-DTSTAMP:20261229T042038Z
+DTSTAMP:20261229T132413Z
 UID:c6620c00b3e1486cc2d9ff1c0304271e@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Denver Nuggets\nOspite: Minnesota Tim
- berwolves\nCircuito/Arena: Ball Arena\nCittà: Denver\nStato: live
+ berwolves\nCircuito/Arena: Ball Arena\nCittà: Denver\nRisultato: Denver N
+ uggets 101 - 113 Minnesota Timberwolves\nStato: finished
 LOCATION:Ball Arena\, Denver
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
