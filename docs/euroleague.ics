@@ -2790,15 +2790,16 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 FC Barcelona @ Anadolu Efes Istanbul
+SUMMARY:🇪🇺 FC Barcelona @ Anadolu Efes Istanbul (75-101)
 DTSTART:20261230T173000Z
 DTEND:20261230T200000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261230T200744Z
 UID:ad018c8f7898ddf23d9dc6c1bea6c10b@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Anadolu Efes Istanbul\nOspite:
   FC Barcelona\nCircuito/Arena: TURKCELL BASKETBALL DEVELOPMENT CENTER\nGio
- rnata/Round: 20\nFase: Group Regular Season\nStato: scheduled
+ rnata/Round: 20\nFase: Group Regular Season\nRisultato: Anadolu Efes Istan
+ bul 101 - 75 FC Barcelona\nStato: finished
 LOCATION:TURKCELL BASKETBALL DEVELOPMENT CENTER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6522,60 +6523,62 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Aris Thessaloniki @ Cedevita Olimpija Ljubljana
+SUMMARY:⭐ Aris Thessaloniki @ Cedevita Olimpija Ljubljana (78-85)
 DTSTART:20261230T173000Z
 DTEND:20261230T200000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261230T200744Z
 UID:8be3998b21e50825c31923fcdfd1c934@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Cedevita Olimpija Ljubljana\nOspi
  te: Aris Thessaloniki\nCircuito/Arena: ARENA STOZICE\nGiornata/Round: 12\n
- Fase: Group A\nStato: scheduled
+ Fase: Group A\nRisultato: Cedevita Olimpija Ljubljana 85 - 78 Aris Thessal
+ oniki\nStato: finished
 LOCATION:ARENA STOZICE
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Slask Wroclaw @ Tofas Bursa
+SUMMARY:⭐ Slask Wroclaw @ Tofas Bursa (66-105)
 DTSTART:20261230T170000Z
 DTEND:20261230T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261230T200744Z
 UID:9cc62a476076d4816e466b5c5ab41656@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Tofas Bursa\nOspite: Slask Wrocla
- w\nCircuito/Arena: TOFAS SPOR SALONU\nGiornata/Round: 12\nFase: Group C\nS
- tato: scheduled
+ w\nCircuito/Arena: TOFAS SPOR SALONU\nGiornata/Round: 12\nFase: Group C\nR
+ isultato: Tofas Bursa 105 - 66 Slask Wroclaw\nStato: finished
 LOCATION:TOFAS SPOR SALONU
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Skyliners Frankfurt @ U-BT Cluj-Napoca
+SUMMARY:⭐ Skyliners Frankfurt @ U-BT Cluj-Napoca (90-96)
 DTSTART:20261230T170000Z
 DTEND:20261230T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261230T200744Z
 UID:08b1fa401ccd22835ab97022b4a09343@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: U-BT Cluj-Napoca\nOspite: Skyline
  rs Frankfurt\nCircuito/Arena: BT ARENA\nGiornata/Round: 12\nFase: Group B\
- nStato: scheduled
+ nRisultato: U-BT Cluj-Napoca 96 - 90 Skyliners Frankfurt\nStato: finished
 LOCATION:BT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Recoletas Salud San Pablo Burgos @ Riga Zelli
+SUMMARY:⭐ Recoletas Salud San Pablo Burgos @ Riga Zelli (66-81)
 DTSTART:20261230T170000Z
 DTEND:20261230T193000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261230T200744Z
 UID:4e9b88a2a3ca033a4b51ee7cda5b015b@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Riga Zelli\nOspite: Recoletas Sal
  ud San Pablo Burgos\nCircuito/Arena: XIAOMI ARENA\nGiornata/Round: 12\nFas
- e: Group A\nStato: scheduled
+ e: Group A\nRisultato: Riga Zelli 81 - 66 Recoletas Salud San Pablo Burgos
+ \nStato: finished
 LOCATION:XIAOMI ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
