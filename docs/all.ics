@@ -763,87 +763,90 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Miami Heat @ Dallas Mavericks
+SUMMARY:🏀 Miami Heat @ Dallas Mavericks (99-115)
 DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
-DTSTAMP:20261230T025520Z
+DTSTAMP:20261230T123949Z
 UID:628f1cdc51a4647b77e8a9e23560b2f6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Miami Heat\
- nCircuito/Arena: American Airlines Center\nCittà: Dallas\nStato: live
+ nCircuito/Arena: American Airlines Center\nCittà: Dallas\nRisultato: Dall
+ as Mavericks 115 - 99 Miami Heat\nStato: finished
 LOCATION:American Airlines Center\, Dallas
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies
+SUMMARY:🏀 San Antonio Spurs @ Memphis Grizzlies (123-104)
 DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
-DTSTAMP:20261230T025520Z
+DTSTAMP:20261230T123949Z
 UID:691487f1effafd348524a7b868e13975@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: San Antoni
- o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nStato: live
+ o Spurs\nCircuito/Arena: FedExForum\nCittà: Memphis\nRisultato: Memphis G
+ rizzlies 104 - 123 San Antonio Spurs\nStato: finished
 LOCATION:FedExForum\, Memphis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Milwaukee Bucks @ Oklahoma City Thunder
+SUMMARY:🏀 Milwaukee Bucks @ Oklahoma City Thunder (104-116)
 DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
-DTSTAMP:20261230T025520Z
+DTSTAMP:20261230T123949Z
 UID:c6fdbf7553807006edefddda73e21d0f@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Milwau
- kee Bucks\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: li
- ve
+ kee Bucks\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nRisultato
+ : Oklahoma City Thunder 116 - 104 Milwaukee Bucks\nStato: finished
 LOCATION:Paycom Center\, Oklahoma City
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Brooklyn Nets @ Portland Trail Blazers
+SUMMARY:🏀 Brooklyn Nets @ Portland Trail Blazers (118-132)
 DTSTART:20261230T030000Z
 DTEND:20261230T053000Z
-DTSTAMP:20261223T024612Z
+DTSTAMP:20261230T123949Z
 UID:711f9ae87ad34e766c280c61a840b792@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Portland Trail Blazers\nOspite: Brook
- lyn Nets\nCircuito/Arena: Moda Center\nCittà: Portland\nStato: scheduled
+ lyn Nets\nCircuito/Arena: Moda Center\nCittà: Portland\nRisultato: Portla
+ nd Trail Blazers 132 - 118 Brooklyn Nets\nStato: finished
 LOCATION:Moda Center\, Portland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Sacramento Kings
+SUMMARY:🏀 Philadelphia 76ers @ Sacramento Kings (128-85)
 DTSTART:20261230T030000Z
 DTEND:20261230T053000Z
-DTSTAMP:20261223T024612Z
+DTSTAMP:20261230T123949Z
 UID:1129f0babebb2cd8582dd72457c76fdc@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Philadelphi
- a 76ers\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: sched
- uled
+ a 76ers\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultato: S
+ acramento Kings 85 - 128 Philadelphia 76ers\nStato: finished
 LOCATION:Golden 1 Center\, Sacramento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Houston Rockets @ Los Angeles Lakers
+SUMMARY:🏀 Houston Rockets @ Los Angeles Lakers (113-131)
 DTSTART:20261230T033000Z
 DTEND:20261230T060000Z
-DTSTAMP:20261223T024612Z
+DTSTAMP:20261230T123949Z
 UID:532a6a00983a1d79130c1b552224dff3@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Houston R
- ockets\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: sche
- duled
+ ockets\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nRisultato: 
+ Los Angeles Lakers 131 - 113 Houston Rockets\nStato: finished
 LOCATION:crypto.com Arena\, Los Angeles
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
