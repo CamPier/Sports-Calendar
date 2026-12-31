@@ -823,71 +823,75 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Washington Wizards @ Toronto Raptors
+SUMMARY:🏀 Washington Wizards @ Toronto Raptors (100-113)
 DTSTART:20261231T003000Z
 DTEND:20261231T030000Z
-DTSTAMP:20261231T025631Z
+DTSTAMP:20261231T125618Z
 UID:b00e09181d8a87d445cba1993f2271a5@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: Washington W
- izards\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nStato: live
+ izards\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nRisultato: Toro
+ nto Raptors 113 - 100 Washington Wizards\nStato: finished
 LOCATION:Scotiabank Arena\, Toronto
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Boston Celtics @ Chicago Bulls
+SUMMARY:🏀 Boston Celtics @ Chicago Bulls (115-100)
 DTSTART:20261231T010000Z
 DTEND:20261231T033000Z
-DTSTAMP:20261231T025631Z
+DTSTAMP:20261231T125618Z
 UID:b6dd89fe038216216844cea4f44bca04@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Chicago Bulls\nOspite: Boston Celtics
- \nCircuito/Arena: United Center\nCittà: Chicago\nStato: live
+ \nCircuito/Arena: United Center\nCittà: Chicago\nRisultato: Chicago Bulls
+  100 - 115 Boston Celtics\nStato: finished
 LOCATION:United Center\, Chicago
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Phoenix Suns
+SUMMARY:🏀 Philadelphia 76ers @ Phoenix Suns (117-123)
 DTSTART:20261231T020000Z
 DTEND:20261231T043000Z
-DTSTAMP:20261231T025631Z
+DTSTAMP:20261231T125618Z
 UID:e8731a37a9515f6da58c29a51c097b91@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: Philadelphia 76
- ers\nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: live
+ ers\nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nRisultato: 
+ Phoenix Suns 123 - 117 Philadelphia 76ers\nStato: finished
 LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 New York Knicks @ Utah Jazz
+SUMMARY:🏀 New York Knicks @ Utah Jazz (115-111)
 DTSTART:20261231T020000Z
 DTEND:20261231T043000Z
-DTSTAMP:20261231T025631Z
+DTSTAMP:20261231T125618Z
 UID:ca0a9d4c9490cabcad730d2a40d2891e@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Utah Jazz\nOspite: New York Knicks\nC
- ircuito/Arena: Delta Center\nCittà: Salt Lake City\nStato: live
+ ircuito/Arena: Delta Center\nCittà: Salt Lake City\nRisultato: Utah Jazz 
+ 111 - 115 New York Knicks\nStato: finished
 LOCATION:Delta Center\, Salt Lake City
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Houston Rockets @ Golden State Warriors
+SUMMARY:🏀 Houston Rockets @ Golden State Warriors (105-106)
 DTSTART:20261231T030000Z
 DTEND:20261231T053000Z
-DTSTAMP:20261224T025228Z
+DTSTAMP:20261231T125618Z
 UID:932c9a034a6feeaf49bb1e9089aa8870@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Housto
- n Rockets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sch
- eduled
+ n Rockets\nCircuito/Arena: Chase Center\nCittà: San Francisco\nRisultato:
+  Golden State Warriors 106 - 105 Houston Rockets\nStato: finished
 LOCATION:Chase Center\, San Francisco
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
