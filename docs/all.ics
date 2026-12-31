@@ -901,14 +901,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ Charlotte Hornets
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20261231T202756Z
 UID:a4b31cc16c3f1a991e61c258f40482f3@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: San Antoni
- o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: schedu
- led
+ o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: live
 LOCATION:Spectrum Center\, Charlotte
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -916,13 +915,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Milwaukee Bucks @ Atlanta Hawks
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20261231T202756Z
 UID:4613d528d9e005e02156344bb4d4b099@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Milwaukee Buck
- s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+ s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: live
 LOCATION:State Farm Arena\, Atlanta
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -930,13 +929,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 LA Clippers @ Cleveland Cavaliers
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20261231T202756Z
 UID:01565faf327dfa4e70bb012c5079f049@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: LA Clipp
- ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: scheduled
+ ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: live
 LOCATION:Rocket Arena\, Cleveland
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -944,14 +943,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Orlando Magic @ Indiana Pacers
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20261231T202756Z
 UID:fbd2021f7c3832b20403ab4528d283b1@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Orlando Magic
- \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: sche
- duled
+ \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: live
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -7650,21 +7648,6 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Siauliai Basketball @ La Laguna Tenerife
-DTSTART:20270113T200000Z
-DTEND:20270113T223000Z
-DTSTAMP:20261002T195652Z
-UID:e6841d1b40016952d73e2409c267c90a@basketball-calendar.github.io
-COLOR:#0080C8
-DESCRIPTION:Competizione: EuroCup\nCasa: La Laguna Tenerife\nOspite: Siaul
- iai Basketball\nCircuito/Arena: PABELLON SANTIAGO MARTIN\nGiornata/Round: 
- 14\nFase: Group B\nStato: scheduled
-LOCATION:PABELLON SANTIAGO MARTIN
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#0080C8
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⭐ Le Mans Sarthe Basket @ Recoletas Salud San Pablo Burgos
 DTSTART:20270113T193000Z
 DTEND:20270113T220000Z
@@ -7690,6 +7673,21 @@ DESCRIPTION:Competizione: EuroCup\nCasa: Napoli Basketball\nOspite: NINERS
   Chemnitz\nCircuito/Arena: ALCOTT ARENA\nGiornata/Round: 14\nFase: Group C
  \nStato: scheduled
 LOCATION:ALCOTT ARENA
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#0080C8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⭐ Siauliai Basketball @ La Laguna Tenerife
+DTSTART:20270113T190000Z
+DTEND:20270113T213000Z
+DTSTAMP:20261231T202756Z
+UID:e6841d1b40016952d73e2409c267c90a@basketball-calendar.github.io
+COLOR:#0080C8
+DESCRIPTION:Competizione: EuroCup\nCasa: La Laguna Tenerife\nOspite: Siaul
+ iai Basketball\nCircuito/Arena: PABELLON SANTIAGO MARTIN\nGiornata/Round: 
+ 14\nFase: Group B\nStato: scheduled
+LOCATION:PABELLON SANTIAGO MARTIN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8

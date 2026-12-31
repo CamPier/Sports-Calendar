@@ -901,14 +901,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ Charlotte Hornets
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-DTSTAMP:20261224T025228Z
+DTSTAMP:20261231T202739Z
 UID:a4b31cc16c3f1a991e61c258f40482f3@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: San Antoni
- o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: schedu
- led
+ o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: live
 LOCATION:Spectrum Center\, Charlotte
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -916,13 +915,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Milwaukee Bucks @ Atlanta Hawks
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025228Z
+DTSTAMP:20261231T202739Z
 UID:4613d528d9e005e02156344bb4d4b099@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Milwaukee Buck
- s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+ s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: live
 LOCATION:State Farm Arena\, Atlanta
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -930,13 +929,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 LA Clippers @ Cleveland Cavaliers
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025228Z
+DTSTAMP:20261231T202739Z
 UID:01565faf327dfa4e70bb012c5079f049@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: LA Clipp
- ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: scheduled
+ ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: live
 LOCATION:Rocket Arena\, Cleveland
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -944,14 +943,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Orlando Magic @ Indiana Pacers
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261224T025228Z
+DTSTAMP:20261231T202739Z
 UID:fbd2021f7c3832b20403ab4528d283b1@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Orlando Magic
- \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: sche
- duled
+ \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: live
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
