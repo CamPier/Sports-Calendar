@@ -2730,60 +2730,65 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Paris Basketball
+SUMMARY:🇪🇺 Crvena Zvezda Meridianbet Belgrade @ Paris Basketball (80
+ -73)
 DTSTART:20261230T194500Z
 DTEND:20261230T221500Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:d264c6e4d3b2fa2fd9ba1e2314b43ce6@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Paris Basketball\nOspite: Crve
  na Zvezda Meridianbet Belgrade\nCircuito/Arena: ACCOR ARENA\nGiornata/Roun
- d: 20\nFase: Group Regular Season\nStato: scheduled
+ d: 20\nFase: Group Regular Season\nRisultato: Paris Basketball 73 - 80 Crv
+ ena Zvezda Meridianbet Belgrade\nStato: finished
 LOCATION:ACCOR ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Armani Olimpia Milan @ Virtus Bologna
+SUMMARY:🇪🇺 Armani Olimpia Milan @ Virtus Bologna (100-84)
 DTSTART:20261230T193000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261211T214934Z
+DTSTAMP:20261231T025632Z
 UID:584b9c6acaa7fc407f66aae5fdd47e89@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: Virtus Bologna\nOspite: Armani
   Olimpia Milan\nCircuito/Arena: UNIPOL HALL\nGiornata/Round: 20\nFase: Gro
- up Regular Season\nStato: scheduled
+ up Regular Season\nRisultato: Virtus Bologna 84 - 100 Armani Olimpia Milan
+ \nStato: finished
 LOCATION:UNIPOL HALL
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ FC Bayern Munich
+SUMMARY:🇪🇺 Besiktas Fuzul Istanbul @ FC Bayern Munich (74-72)
 DTSTART:20261230T190000Z
 DTEND:20261230T213000Z
-DTSTAMP:20261120T135445Z
+DTSTAMP:20261231T025632Z
 UID:a9e21d5a7b2ac187793cc952c1ca540a@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: FC Bayern Munich\nOspite: Besi
  ktas Fuzul Istanbul\nCircuito/Arena: SAP GARDEN\nGiornata/Round: 20\nFase:
-  Group Regular Season\nStato: scheduled
+  Group Regular Season\nRisultato: FC Bayern Munich 72 - 74 Besiktas Fuzul 
+ Istanbul\nStato: finished
 LOCATION:SAP GARDEN
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#003DA5
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🇪🇺 Olympiacos Piraeus @ LDLC ASVEL Villeurbanne
+SUMMARY:🇪🇺 Olympiacos Piraeus @ LDLC ASVEL Villeurbanne (109-83)
 DTSTART:20261230T190000Z
 DTEND:20261230T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:ac623ce306fb50840d1af379a6fd74c2@basketball-calendar.github.io
 COLOR:#003DA5
 DESCRIPTION:Competizione: EuroLeague\nCasa: LDLC ASVEL Villeurbanne\nOspit
  e: Olympiacos Piraeus\nCircuito/Arena: LDLC ARENA\nGiornata/Round: 20\nFas
- e: Group Regular Season\nStato: scheduled
+ e: Group Regular Season\nRisultato: LDLC ASVEL Villeurbanne 83 - 109 Olymp
+ iacos Piraeus\nStato: finished
 LOCATION:LDLC ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6463,60 +6468,64 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Neptunas Klaipeda @ Napoli Basketball
+SUMMARY:⭐ Neptunas Klaipeda @ Napoli Basketball (73-82)
 DTSTART:20261230T190000Z
 DTEND:20261230T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:aa168229674e38651b0c5dda22c42176@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Napoli Basketball\nOspite: Neptun
  as Klaipeda\nCircuito/Arena: ALCOTT ARENA\nGiornata/Round: 12\nFase: Group
-  C\nStato: scheduled
+  C\nRisultato: Napoli Basketball 82 - 73 Neptunas Klaipeda\nStato: finishe
+ d
 LOCATION:ALCOTT ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Le Mans Sarthe Basket @ Hapoel Midtown Jerusalem
+SUMMARY:⭐ Le Mans Sarthe Basket @ Hapoel Midtown Jerusalem (83-93)
 DTSTART:20261230T190000Z
 DTEND:20261230T213000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:282c8f7043c37845de38d08ce107c66c@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: Hapoel Midtown Jerusalem\nOspite:
   Le Mans Sarthe Basket\nCircuito/Arena: HALA SPORTOVA RANKO ZERAVICA\nGior
- nata/Round: 12\nFase: Group A\nStato: scheduled
+ nata/Round: 12\nFase: Group A\nRisultato: Hapoel Midtown Jerusalem 93 - 83
+  Le Mans Sarthe Basket\nStato: finished
 LOCATION:HALA SPORTOVA RANKO ZERAVICA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Roma Basketball @ BOSNA BH Telecom Sarajevo
+SUMMARY:⭐ Roma Basketball @ BOSNA BH Telecom Sarajevo (80-79)
 DTSTART:20261230T183000Z
 DTEND:20261230T210000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:bcc624e029e6bb2f56f44bb9afd2d618@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: BOSNA BH Telecom Sarajevo\nOspite
  : Roma Basketball\nCircuito/Arena: ZETRA ARENA\nGiornata/Round: 12\nFase: 
- Group D\nStato: scheduled
+ Group D\nRisultato: BOSNA BH Telecom Sarajevo 79 - 80 Roma Basketball\nSta
+ to: finished
 LOCATION:ZETRA ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#0080C8
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ Lietkabelis Panevezys @ ratiopharm ulm
+SUMMARY:⭐ Lietkabelis Panevezys @ ratiopharm ulm (90-101)
 DTSTART:20261230T180000Z
 DTEND:20261230T203000Z
-DTSTAMP:20261002T195620Z
+DTSTAMP:20261231T025632Z
 UID:e5da11a7ef7b625ba0e204c3b01283a2@basketball-calendar.github.io
 COLOR:#0080C8
 DESCRIPTION:Competizione: EuroCup\nCasa: ratiopharm ulm\nOspite: Lietkabel
  is Panevezys\nCircuito/Arena: RATIOPHARM ARENA\nGiornata/Round: 12\nFase: 
- Group D\nStato: scheduled
+ Group D\nRisultato: ratiopharm ulm 101 - 90 Lietkabelis Panevezys\nStato: 
+ finished
 LOCATION:RATIOPHARM ARENA
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
