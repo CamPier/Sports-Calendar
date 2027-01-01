@@ -9,232 +9,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
 BEGIN:VEVENT
-SUMMARY:🏀 Detroit Pistons @ Atlanta Hawks (102-129)
-DTSTART:20261224T000000Z
-DTEND:20261224T023000Z
-DTSTAMP:20261224T025243Z
-UID:c0a63de4a8904d9f160aa65b8e503c1a@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Detroit Piston
- s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atlanta H
- awks 129 - 102 Detroit Pistons\nStato: finished
-LOCATION:State Farm Arena\, Atlanta
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Charlotte Hornets @ Orlando Magic (129-114)
-DTSTART:20261224T000000Z
-DTEND:20261224T023000Z
-DTSTAMP:20261224T025243Z
-UID:e59b4b842202c9aac70261841aac8401@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Orlando Magic\nOspite: Charlotte Horn
- ets\nCircuito/Arena: Kia Center\nCittà: Orlando\nRisultato: Orlando Magic
-  114 - 129 Charlotte Hornets\nStato: finished
-LOCATION:Kia Center\, Orlando
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Cleveland Cavaliers @ Washington Wizards (125-112)
-DTSTART:20261224T000000Z
-DTEND:20261224T023000Z
-DTSTAMP:20261224T025243Z
-UID:6b3903b43104c5f53ca26a062c14e2b0@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Washington Wizards\nOspite: Cleveland
-  Cavaliers\nCircuito/Arena: Capital One Arena\nCittà: Washington\nRisulta
- to: Washington Wizards 112 - 125 Cleveland Cavaliers\nStato: finished
-LOCATION:Capital One Arena\, Washington
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Portland Trail Blazers @ Boston Celtics (104-107)
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261224T121431Z
-UID:d91f835d79d181f6473b8aabe7a92a9a@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Boston Celtics\nOspite: Portland Trai
- l Blazers\nCircuito/Arena: TD Garden\nCittà: Boston\nRisultato: Boston Ce
- ltics 107 - 104 Portland Trail Blazers\nStato: finished
-LOCATION:TD Garden\, Boston
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Brooklyn Nets (94-90)
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261224T121431Z
-UID:ad49c62e22833b79f954aae04b3a9e8b@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Brooklyn Nets\nOspite: San Antonio Sp
- urs\nCircuito/Arena: Barclays Center\nCittà: Brooklyn\nRisultato: Brookly
- n Nets 90 - 94 San Antonio Spurs\nStato: finished
-LOCATION:Barclays Center\, Brooklyn
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Chicago Bulls @ Miami Heat (143-110)
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261224T121431Z
-UID:c2c8d7a88f4c22fb97131aa90b80ef6f@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Miami Heat\nOspite: Chicago Bulls\nCi
- rcuito/Arena: Kaseya Center\nCittà: Miami\nRisultato: Miami Heat 110 - 14
- 3 Chicago Bulls\nStato: finished
-LOCATION:Kaseya Center\, Miami
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Utah Jazz @ New York Knicks (127-114)
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261224T121431Z
-UID:96e56b8694c975cfcf5fa16796e427a7@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: New York Knicks\nOspite: Utah Jazz\nC
- ircuito/Arena: Madison Square Garden\nCittà: New York\nRisultato: New Yor
- k Knicks 114 - 127 Utah Jazz\nStato: finished
-LOCATION:Madison Square Garden\, New York
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Houston Rockets @ Philadelphia 76ers (124-97)
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261224T121431Z
-UID:ee1f4e71efcb0651b036ab3c73cb1fa1@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Philadelphia 76ers\nOspite: Houston R
- ockets\nCircuito/Arena: Xfinity Mobile Arena\nCittà: Philadelphia\nRisult
- ato: Philadelphia 76ers 97 - 124 Houston Rockets\nStato: finished
-LOCATION:Xfinity Mobile Arena\, Philadelphia
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Toronto Raptors @ Memphis Grizzlies (104-141)
-DTSTART:20261224T010000Z
-DTEND:20261224T033000Z
-DTSTAMP:20261224T121431Z
-UID:94f2b29e69a8eb1472c1097467dc850a@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Memphis Grizzlies\nOspite: Toronto Ra
- ptors\nCircuito/Arena: FedExForum\nCittà: Memphis\nRisultato: Memphis Gri
- zzlies 141 - 104 Toronto Raptors\nStato: finished
-LOCATION:FedExForum\, Memphis
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Minnesota Timberwolves @ Milwaukee Bucks (104-96)
-DTSTART:20261224T010000Z
-DTEND:20261224T033000Z
-DTSTAMP:20261224T121431Z
-UID:b3b9f131f0c71309dd5f2eec274410c4@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: Minnesota Ti
- mberwolves\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nRisultato: Mi
- lwaukee Bucks 96 - 104 Minnesota Timberwolves\nStato: finished
-LOCATION:Fiserv Forum\, Milwaukee
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Oklahoma City Thunder @ New Orleans Pelicans (108-98)
-DTSTART:20261224T010000Z
-DTEND:20261224T033000Z
-DTSTAMP:20261224T121431Z
-UID:b41e4ea652dfef90974640e64f8d185e@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Oklahom
- a City Thunder\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\
- nRisultato: New Orleans Pelicans 98 - 108 Oklahoma City Thunder\nStato: fi
- nished
-LOCATION:Smoothie King Center\, New Orleans
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Indiana Pacers @ Phoenix Suns (111-82)
-DTSTART:20261224T020000Z
-DTEND:20261224T043000Z
-DTSTAMP:20261224T121431Z
-UID:f6ca73aebb6928c1faa8d9a7f54743cb@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: Indiana Pacers\
- nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nRisultato: Phoe
- nix Suns 82 - 111 Indiana Pacers\nStato: finished
-LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Los Angeles Lakers (132-110)
-DTSTART:20261224T030000Z
-DTEND:20261224T053000Z
-DTSTAMP:20261224T121431Z
-UID:76510f7307508b18228c8817679304d3@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Denver Nu
- ggets\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nRisultato: L
- os Angeles Lakers 110 - 132 Denver Nuggets\nStato: finished
-LOCATION:crypto.com Arena\, Los Angeles
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Dallas Mavericks @ Sacramento Kings (117-111)
-DTSTART:20261224T030000Z
-DTEND:20261224T053000Z
-DTSTAMP:20261224T121431Z
-UID:f36198f18e98a18ff71e140587662502@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Dallas Mave
- ricks\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultato: Sac
- ramento Kings 111 - 117 Dallas Mavericks\nStato: finished
-LOCATION:Golden 1 Center\, Sacramento
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏀 Golden State Warriors @ LA Clippers (109-114)
-DTSTART:20261224T033000Z
-DTEND:20261224T060000Z
-DTSTAMP:20261224T121431Z
-UID:c210faa3f49ce068468ec98dcb8d4e5a@basketball-calendar.github.io
-COLOR:#C9082A
-DESCRIPTION:Competizione: NBA\nCasa: LA Clippers\nOspite: Golden State War
- riors\nCircuito/Arena: Intuit Dome\nCittà: Inglewood\nRisultato: LA Clipp
- ers 114 - 109 Golden State Warriors\nStato: finished
-LOCATION:Intuit Dome\, Inglewood
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#C9082A
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏀 San Antonio Spurs @ New York Knicks (93-91)
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
@@ -898,85 +672,90 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 San Antonio Spurs @ Charlotte Hornets
+SUMMARY:🏀 San Antonio Spurs @ Charlotte Hornets (115-93)
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-DTSTAMP:20261231T202756Z
+DTSTAMP:20270101T030321Z
 UID:a4b31cc16c3f1a991e61c258f40482f3@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: San Antoni
- o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: live
+ o Spurs\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nRisultato: Ch
+ arlotte Hornets 93 - 115 San Antonio Spurs\nStato: finished
 LOCATION:Spectrum Center\, Charlotte
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Milwaukee Bucks @ Atlanta Hawks
+SUMMARY:🏀 Milwaukee Bucks @ Atlanta Hawks (111-128)
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261231T202756Z
+DTSTAMP:20270101T030321Z
 UID:4613d528d9e005e02156344bb4d4b099@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Milwaukee Buck
- s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: live
+ s\nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nRisultato: Atlanta H
+ awks 128 - 111 Milwaukee Bucks\nStato: finished
 LOCATION:State Farm Arena\, Atlanta
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 LA Clippers @ Cleveland Cavaliers
+SUMMARY:🏀 LA Clippers @ Cleveland Cavaliers (123-135)
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261231T202756Z
+DTSTAMP:20270101T030321Z
 UID:01565faf327dfa4e70bb012c5079f049@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Cleveland Cavaliers\nOspite: LA Clipp
- ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nStato: live
+ ers\nCircuito/Arena: Rocket Arena\nCittà: Cleveland\nRisultato: Cleveland
+  Cavaliers 135 - 123 LA Clippers\nStato: finished
 LOCATION:Rocket Arena\, Cleveland
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Orlando Magic @ Indiana Pacers
+SUMMARY:🏀 Orlando Magic @ Indiana Pacers (135-110)
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261231T202756Z
+DTSTAMP:20270101T030321Z
 UID:fbd2021f7c3832b20403ab4528d283b1@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Indiana Pacers\nOspite: Orlando Magic
- \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nStato: live
+ \nCircuito/Arena: Gainbridge Fieldhouse\nCittà: Indianapolis\nRisultato: 
+ Indiana Pacers 110 - 135 Orlando Magic\nStato: finished
 LOCATION:Gainbridge Fieldhouse\, Indianapolis
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Denver Nuggets @ Minnesota Timberwolves
+SUMMARY:🏀 Denver Nuggets @ Minnesota Timberwolves (123-114)
 DTSTART:20261231T210000Z
 DTEND:20261231T233000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20270101T030321Z
 UID:be590d82869a5d6649207f9b81dee1f1@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Minnesota Timberwolves\nOspite: Denve
- r Nuggets\nCircuito/Arena: Target Center\nCittà: Minneapolis\nStato: sche
- duled
+ r Nuggets\nCircuito/Arena: Target Center\nCittà: Minneapolis\nRisultato: 
+ Minnesota Timberwolves 114 - 123 Denver Nuggets\nStato: finished
 LOCATION:Target Center\, Minneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Brooklyn Nets @ Sacramento Kings
+SUMMARY:🏀 Brooklyn Nets @ Sacramento Kings (129-105)
 DTSTART:20261231T230000Z
 DTEND:20270101T013000Z
-DTSTAMP:20261224T025243Z
+DTSTAMP:20270101T030321Z
 UID:ef7952165911249aba11280b4f91da91@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Brooklyn Ne
- ts\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: scheduled
+ ts\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nRisultato: Sacram
+ ento Kings 105 - 129 Brooklyn Nets\nStato: finished
 LOCATION:Golden 1 Center\, Sacramento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -986,14 +765,14 @@ BEGIN:VEVENT
 SUMMARY:🏀 Los Angeles Lakers @ New Orleans Pelicans
 DTSTART:20270101T010000Z
 DTEND:20270101T033000Z
-DTSTAMP:20261225T024321Z
+DTSTAMP:20270101T030321Z
 UID:c08b5dde8e697cb0bd0f1f95c94aff63@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Los Ang
  eles Lakers\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nSt
- ato: scheduled
+ ato: live
 LOCATION:Smoothie King Center\, New Orleans
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1001,14 +780,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 Miami Heat @ Oklahoma City Thunder
 DTSTART:20270101T010000Z
 DTEND:20270101T033000Z
-DTSTAMP:20261225T024321Z
+DTSTAMP:20270101T030321Z
 UID:cdc04909fe1a9d9a69c94053b2a028a2@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Miami 
- Heat\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: schedul
- ed
+ Heat\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: live
 LOCATION:Paycom Center\, Oklahoma City
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1016,14 +794,13 @@ BEGIN:VEVENT
 SUMMARY:🏀 New York Knicks @ Phoenix Suns
 DTSTART:20270101T020000Z
 DTEND:20270101T043000Z
-DTSTAMP:20261225T024321Z
+DTSTAMP:20270101T030321Z
 UID:741a527518c1cdf78922f21552cadea6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: New York Knicks
- \nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: schedul
- ed
+ \nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: live
 LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
@@ -1664,6 +1441,180 @@ DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: New Yo
  rk Knicks\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sch
  eduled
 LOCATION:Chase Center\, San Francisco
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Indiana Pacers @ Atlanta Hawks
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+DTSTAMP:20270101T030321Z
+UID:7830d44f58a22d619c06914705ac7191@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Atlanta Hawks\nOspite: Indiana Pacers
+ \nCircuito/Arena: State Farm Arena\nCittà: Atlanta\nStato: scheduled
+LOCATION:State Farm Arena\, Atlanta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Denver Nuggets @ Charlotte Hornets
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+DTSTAMP:20270101T030321Z
+UID:cc1ed1fb39bf0328e274c3321a22104c@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Charlotte Hornets\nOspite: Denver Nug
+ gets\nCircuito/Arena: Spectrum Center\nCittà: Charlotte\nStato: scheduled
+LOCATION:Spectrum Center\, Charlotte
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Cleveland Cavaliers @ Orlando Magic
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+DTSTAMP:20270101T030321Z
+UID:ed7dd4ca5290712fe1c2ef12c99583a1@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Orlando Magic\nOspite: Cleveland Cava
+ liers\nCircuito/Arena: Kia Center\nCittà: Orlando\nStato: scheduled
+LOCATION:Kia Center\, Orlando
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Oklahoma City Thunder @ Washington Wizards
+DTSTART:20270108T000000Z
+DTEND:20270108T023000Z
+DTSTAMP:20270101T030321Z
+UID:18cb6942df4c12c35fbd2b3f3f99a8ec@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Washington Wizards\nOspite: Oklahoma 
+ City Thunder\nCircuito/Arena: Capital One Arena\nCittà: Washington\nStato
+ : scheduled
+LOCATION:Capital One Arena\, Washington
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Miami Heat @ Brooklyn Nets
+DTSTART:20270108T003000Z
+DTEND:20270108T030000Z
+DTSTAMP:20270101T030321Z
+UID:dda97cea7d810825f5a59d04eb6b194b@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Brooklyn Nets\nOspite: Miami Heat\nCi
+ rcuito/Arena: Barclays Center\nCittà: Brooklyn\nStato: scheduled
+LOCATION:Barclays Center\, Brooklyn
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Minnesota Timberwolves @ Toronto Raptors
+DTSTART:20270108T003000Z
+DTEND:20270108T030000Z
+DTSTAMP:20270101T030321Z
+UID:770b5bc233d815edab8dd4ca5fad9b9c@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: Minnesota Ti
+ mberwolves\nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nStato: sche
+ duled
+LOCATION:Scotiabank Arena\, Toronto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Portland Trail Blazers @ Dallas Mavericks
+DTSTART:20270108T010000Z
+DTEND:20270108T033000Z
+DTSTAMP:20270101T030321Z
+UID:707794133ea967677658745c4b97aa10@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Dallas Mavericks\nOspite: Portland Tr
+ ail Blazers\nCircuito/Arena: American Airlines Center\nCittà: Dallas\nSta
+ to: scheduled
+LOCATION:American Airlines Center\, Dallas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 LA Clippers @ Milwaukee Bucks
+DTSTART:20270108T010000Z
+DTEND:20270108T033000Z
+DTSTAMP:20270101T030321Z
+UID:3d6dd4f39f34733d85ffea1c8e04fbf7@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: LA Clippers\
+ nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nStato: scheduled
+LOCATION:Fiserv Forum\, Milwaukee
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Memphis Grizzlies @ Houston Rockets
+DTSTART:20270108T013000Z
+DTEND:20270108T040000Z
+DTSTAMP:20270101T030321Z
+UID:b6fec33f655ef0d3b94beff1e32e6152@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Houston Rockets\nOspite: Memphis Griz
+ zlies\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nStato: sc
+ heduled
+LOCATION:Toyota Center (Houston)\, Houston
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Detroit Pistons @ Golden State Warriors
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+DTSTAMP:20270101T030321Z
+UID:ccbfbdc462236561e6c327c7c0300b85@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Golden State Warriors\nOspite: Detroi
+ t Pistons\nCircuito/Arena: Chase Center\nCittà: San Francisco\nStato: sch
+ eduled
+LOCATION:Chase Center\, San Francisco
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Boston Celtics @ Los Angeles Lakers
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+DTSTAMP:20270101T030321Z
+UID:8a02b2351d038acabce524b9063a0311@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Los Angeles Lakers\nOspite: Boston Ce
+ ltics\nCircuito/Arena: crypto.com Arena\nCittà: Los Angeles\nStato: sched
+ uled
+LOCATION:crypto.com Arena\, Los Angeles
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#C9082A
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏀 Chicago Bulls @ Sacramento Kings
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+DTSTAMP:20270101T030321Z
+UID:45d00559ae9c7f27e3f5ddbd1894d070@basketball-calendar.github.io
+COLOR:#C9082A
+DESCRIPTION:Competizione: NBA\nCasa: Sacramento Kings\nOspite: Chicago Bul
+ ls\nCircuito/Arena: Golden 1 Center\nCittà: Sacramento\nStato: scheduled
+LOCATION:Golden 1 Center\, Sacramento
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
@@ -23855,332 +23806,331 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#E10600
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍 PT GRAND PRIX OF THAILAND
-DTSTART:20260301T130000Z
-DTEND:20260301T150000Z
-DTSTAMP:20261229T204106Z
-UID:c3f837f68f53d45c035e7c35cc0549e7@basketball-calendar.github.io
+SUMMARY:🏍 GRAND PRIX OF THAILAND
+DTSTART:20270307T130000Z
+DTEND:20270307T150000Z
+DTSTAMP:20270101T030321Z
+UID:10a5ac52c973545a367c920c716a9981@basketball-calendar.github.io
 COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: PT GRAND PRIX OF THAILAND\nOspite:
-  Gara\nCircuito/Arena: Chang International Circuit\nGiornata/Round: Round 
- 1\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF THAILAND\nOspite: Ga
+ ra\nCircuito/Arena: Chang International Circuit\nGiornata/Round: Round 1\n
+ Fase: MotoGP\, Moto2\, Moto3\nStato: scheduled
 LOCATION:Chang International Circuit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#CC0000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍 ESTRELLA GALICIA 0\,0 GRAND PRIX OF BRAZIL
-DTSTART:20260322T130000Z
-DTEND:20260322T150000Z
-DTSTAMP:20261229T204106Z
-UID:445d533fba5933cd90589c27b9657837@basketball-calendar.github.io
+SUMMARY:🏍 GRAND PRIX OF QATAR
+DTSTART:20270314T130000Z
+DTEND:20270314T150000Z
+DTSTAMP:20270101T030321Z
+UID:fd825f172c5734813f40bfd5e45d6c74@basketball-calendar.github.io
 COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: ESTRELLA GALICIA 0\,0 GRAND PRIX O
- F BRAZIL\nOspite: Gara\nCircuito/Arena: Autódromo Internacional de Goiân
- ia – Ayrton Senna\nGiornata/Round: Round 2\nFase: MotoGP\, Moto2\, Moto3
- \nStato: finished
-LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 RED BULL GRAND PRIX OF THE UNITED STATES
-DTSTART:20260329T130000Z
-DTEND:20260329T150000Z
-DTSTAMP:20261229T204106Z
-UID:de79c10e2988f2a0d5cb5e687ab70609@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF THE UNITED 
- STATES\nOspite: Gara\nCircuito/Arena: Circuit Of The Americas\nGiornata/Ro
- und: Round 3\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:Circuit Of The Americas
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 ESTRELLA GALICIA 0\,0 GRAND PRIX OF SPAIN
-DTSTART:20260426T130000Z
-DTEND:20260426T150000Z
-DTSTAMP:20261229T204106Z
-UID:075765d3c3562277402689ab3cafdbba@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: ESTRELLA GALICIA 0\,0 GRAND PRIX O
- F SPAIN\nOspite: Gara\nCircuito/Arena: Circuito de Jerez - Ángel Nieto\nG
- iornata/Round: Round 4\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Circuito de Jerez - Ángel Nieto
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 MICHELIN® GRAND PRIX OF FRANCE
-DTSTART:20260510T130000Z
-DTEND:20260510T150000Z
-DTSTAMP:20261229T204106Z
-UID:982675f49db05561f341ad9c89f74186@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MICHELIN® GRAND PRIX OF FRANCE\nO
- spite: Gara\nCircuito/Arena: Le Mans\nGiornata/Round: Round 5\nFase: MotoG
- P\, Moto2\, Moto3\nStato: finished
-LOCATION:Le Mans
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 MONSTER ENERGY GRAND PRIX OF CATALUNYA
-DTSTART:20260517T130000Z
-DTEND:20260517T150000Z
-DTSTAMP:20261229T204106Z
-UID:5cd2af952b1a95e51d147ac42786a1b3@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MONSTER ENERGY GRAND PRIX OF CATAL
- UNYA\nOspite: Gara\nCircuito/Arena: Circuit de Barcelona-Catalunya\nGiorna
- ta/Round: Round 6\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Circuit de Barcelona-Catalunya
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 BREMBO GRAND PRIX OF ITALY
-DTSTART:20260531T130000Z
-DTEND:20260531T150000Z
-DTSTAMP:20261229T204106Z
-UID:a595a5f32118384cc28b71a2c57fa22a@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: BREMBO GRAND PRIX OF ITALY\nOspite
- : Gara\nCircuito/Arena: Autodromo Internazionale del Mugello\nGiornata/Rou
- nd: Round 7\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:Autodromo Internazionale del Mugello
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 GRAND PRIX OF HUNGARY
-DTSTART:20260607T130000Z
-DTEND:20260607T150000Z
-DTSTAMP:20261229T204106Z
-UID:d6d6ccbf9bd3f21b0c02efc96a818b0c@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF HUNGARY\nOspite: Gar
- a\nCircuito/Arena: Balaton Park\nGiornata/Round: Round 8\nFase: MotoGP\, M
- oto2\, Moto3\nStato: finished
-LOCATION:Balaton Park
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 MONSTER ENERGY GRAND PRIX OF CZECHIA
-DTSTART:20260621T130000Z
-DTEND:20260621T150000Z
-DTSTAMP:20261229T204106Z
-UID:1c83de031c862c91f2e43899fd9b37ee@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MONSTER ENERGY GRAND PRIX OF CZECH
- IA\nOspite: Gara\nCircuito/Arena: CREDITAS Autodrom Brno\nGiornata/Round: 
- Round 9\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:CREDITAS Autodrom Brno
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 TISSOT GRAND PRIX OF THE NETHERLANDS
-DTSTART:20260628T130000Z
-DTEND:20260628T150000Z
-DTSTAMP:20261229T204106Z
-UID:9b65260a93cddcd00f699edfacde3b5c@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: TISSOT GRAND PRIX OF THE NETHERLAN
- DS\nOspite: Gara\nCircuito/Arena: TT Circuit Assen\nGiornata/Round: Round 
- 10\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:TT Circuit Assen
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 LIQUI MOLY GRAND PRIX OF GERMANY
-DTSTART:20260712T130000Z
-DTEND:20260712T150000Z
-DTSTAMP:20261229T204106Z
-UID:6a7eb86353048ceffeae57d21b7c2bb8@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: LIQUI MOLY GRAND PRIX OF GERMANY\n
- Ospite: Gara\nCircuito/Arena: Sachsenring\nGiornata/Round: Round 11\nFase:
-  MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Sachsenring
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF GREAT BRITAIN
-DTSTART:20260809T130000Z
-DTEND:20260809T150000Z
-DTSTAMP:20261229T204106Z
-UID:b8aac4a15f6fe9012414b51faf39d8fe@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF GREAT 
- BRITAIN\nOspite: Gara\nCircuito/Arena: Silverstone Circuit\nGiornata/Round
- : Round 12\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:Silverstone Circuit
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 MICHELIN® GRAND PRIX OF ARAGON
-DTSTART:20260830T130000Z
-DTEND:20260830T150000Z
-DTSTAMP:20261229T204106Z
-UID:abff51467f0eacdc9b1aca5e0c1b8196@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MICHELIN® GRAND PRIX OF ARAGON\nO
- spite: Gara\nCircuito/Arena: MotorLand Aragón\nGiornata/Round: Round 13\n
- Fase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:MotorLand Aragón
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 RED BULL GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA
-DTSTART:20260913T130000Z
-DTEND:20260913T150000Z
-DTSTAMP:20261229T204106Z
-UID:fcb9e9f3a4e860914c9d1d6ea35b164c@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF SAN MARINO 
- AND THE RIMINI RIVIERA\nOspite: Gara\nCircuito/Arena: Misano World Circuit
-  Marco Simoncelli\nGiornata/Round: Round 14\nFase: MotoGP\, Moto2\, Moto3\
- nStato: finished
-LOCATION:Misano World Circuit Marco Simoncelli
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF AUSTRIA
-DTSTART:20260920T130000Z
-DTEND:20260920T150000Z
-DTSTAMP:20261229T204106Z
-UID:af9a362d5bff4bbbdaa8a8882b6d4e1c@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF AUSTRI
- A\nOspite: Gara\nCircuito/Arena: Red Bull Ring - Spielberg\nGiornata/Round
- : Round 15\nFase: MotoGP\, Moto2\, Moto3\, Baggers\nStato: finished
-LOCATION:Red Bull Ring - Spielberg
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 MOTUL GRAND PRIX OF JAPAN
-DTSTART:20261004T130000Z
-DTEND:20261004T150000Z
-DTSTAMP:20261229T204106Z
-UID:fe90727f178d76726b9c449e2695a5ed@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF JAPAN\nOspite:
-  Gara\nCircuito/Arena: Mobility Resort Motegi\nGiornata/Round: Round 16\nF
- ase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Mobility Resort Motegi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 PERTAMINA GRAND PRIX OF INDONESIA
-DTSTART:20261011T130000Z
-DTEND:20261011T150000Z
-DTSTAMP:20261229T204106Z
-UID:a72ab3e1d220dddc8a79b7d81f9bc684@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: PERTAMINA GRAND PRIX OF INDONESIA\
- nOspite: Gara\nCircuito/Arena: Pertamina Mandalika International Circuit\n
- Giornata/Round: Round 17\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Pertamina Mandalika International Circuit
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 RED BULL GRAND PRIX OF AUSTRALIA
-DTSTART:20261025T130000Z
-DTEND:20261025T150000Z
-DTSTAMP:20261229T204106Z
-UID:1931a5dbfcd406d4ea89b19e7929d517@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: RED BULL GRAND PRIX OF AUSTRALIA\n
- Ospite: Gara\nCircuito/Arena: Phillip Island\nGiornata/Round: Round 18\nFa
- se: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Phillip Island
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 PETRONAS GRAND PRIX OF MALAYSIA
-DTSTART:20261101T130000Z
-DTEND:20261101T150000Z
-DTSTAMP:20261229T204106Z
-UID:e89c7c515b9a9884811e9e734d784db4@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: PETRONAS GRAND PRIX OF MALAYSIA\nO
- spite: Gara\nCircuito/Arena: Petronas Sepang International Circuit\nGiorna
- ta/Round: Round 19\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
-LOCATION:Petronas Sepang International Circuit
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-APPLE-CALENDAR-COLOR:#CC0000
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍 QATAR AIRWAYS GRAND PRIX OF QATAR
-DTSTART:20261108T130000Z
-DTEND:20261108T150000Z
-DTSTAMP:20261229T204106Z
-UID:29254821dcd3ad528b1547d02c353d38@basketball-calendar.github.io
-COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: QATAR AIRWAYS GRAND PRIX OF QATAR\
- nOspite: Gara\nCircuito/Arena: Lusail International Circuit\nGiornata/Roun
- d: Round 20\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF QATAR\nOspite: Gara\
+ nCircuito/Arena: Lusail International Circuit\nGiornata/Round: Round 2\nFa
+ se: MotoGP\, Moto2\, Moto3\nStato: scheduled
 LOCATION:Lusail International Circuit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#CC0000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍 REPSOL GRAND PRIX OF PORTUGAL
-DTSTART:20261122T130000Z
-DTEND:20261122T150000Z
-DTSTAMP:20261229T204106Z
-UID:de554d9837b9a46d17d8ecde52976269@basketball-calendar.github.io
+SUMMARY:🏍 GRAND PRIX OF BRAZIL
+DTSTART:20270404T130000Z
+DTEND:20270404T150000Z
+DTSTAMP:20270101T030321Z
+UID:c375afccbe83187e4b06be53a0ecdf5f@basketball-calendar.github.io
 COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: REPSOL GRAND PRIX OF PORTUGAL\nOsp
- ite: Gara\nCircuito/Arena: Autódromo Internacional do Algarve\nGiornata/R
- ound: Round 21\nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF BRAZIL\nOspite: Gara
+ \nCircuito/Arena: Autódromo Internacional de Goiânia – Ayrton Senna\nG
+ iornata/Round: Round 3\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Autódromo Internacional de Goiânia – Ayrton Senna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF ARGENTINA
+DTSTART:20270411T130000Z
+DTEND:20270411T150000Z
+DTSTAMP:20270101T030321Z
+UID:41b0f949d134de39ea7de79df8d370d9@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF ARGENTINA\nOspite: G
+ ara\nCircuito/Arena: Autódromo Oscar y Juan Gálvez\nGiornata/Round: Roun
+ d 4\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Autódromo Oscar y Juan Gálvez
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF THE UNITED STATES
+DTSTART:20270425T130000Z
+DTEND:20270425T150000Z
+DTSTAMP:20270101T030321Z
+UID:8339683b8dbb69ac8c8f85bc01577ad9@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF THE UNITED STATES\nO
+ spite: Gara\nCircuito/Arena: Circuit Of The Americas\nGiornata/Round: Roun
+ d 5\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Circuit Of The Americas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF SPAIN
+DTSTART:20270509T130000Z
+DTEND:20270509T150000Z
+DTSTAMP:20270101T030321Z
+UID:165dfdb2b892c0a9e151aca55d49a83d@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF SPAIN\nOspite: Gara\
+ nCircuito/Arena: Circuito de Jerez - Ángel Nieto\nGiornata/Round: Round 6
+ \nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Circuito de Jerez - Ángel Nieto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF FRANCE
+DTSTART:20270516T130000Z
+DTEND:20270516T150000Z
+DTSTAMP:20270101T030321Z
+UID:651ccb8c0361d174d21796d95a9d437c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF FRANCE\nOspite: Gara
+ \nCircuito/Arena: Le Mans\nGiornata/Round: Round 7\nFase: MotoGP\, Moto2\,
+  Moto3\nStato: scheduled
+LOCATION:Le Mans
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF ITALY
+DTSTART:20270530T130000Z
+DTEND:20270530T150000Z
+DTSTAMP:20270101T030321Z
+UID:4daa2487bdf4442d3995654db4be2af4@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF ITALY\nOspite: Gara\
+ nCircuito/Arena: Autodromo Internazionale del Mugello\nGiornata/Round: Rou
+ nd 8\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Autodromo Internazionale del Mugello
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF CATALONIA
+DTSTART:20270613T130000Z
+DTEND:20270613T150000Z
+DTSTAMP:20270101T030321Z
+UID:6a4ec9831c17866e5ddccf3c3ee0eda5@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF CATALONIA\nOspite: G
+ ara\nCircuito/Arena: Circuit de Barcelona-Catalunya\nGiornata/Round: Round
+  9\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Circuit de Barcelona-Catalunya
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF THE NETHERLANDS
+DTSTART:20270627T130000Z
+DTEND:20270627T150000Z
+DTSTAMP:20270101T030321Z
+UID:f137e0638101da6ff30bd22c522426af@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF THE NETHERLANDS\nOsp
+ ite: Gara\nCircuito/Arena: TT Circuit Assen\nGiornata/Round: Round 10\nFas
+ e: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:TT Circuit Assen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF GERMANY
+DTSTART:20270711T130000Z
+DTEND:20270711T150000Z
+DTSTAMP:20270101T030321Z
+UID:8c74e8d794f1d6a2b0e0f459bb8f867c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF GERMANY\nOspite: Gar
+ a\nCircuito/Arena: Sachsenring\nGiornata/Round: Round 11\nFase: MotoGP\, M
+ oto2\, Moto3\nStato: scheduled
+LOCATION:Sachsenring
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF CZECHIA
+DTSTART:20270718T130000Z
+DTEND:20270718T150000Z
+DTSTAMP:20270101T030321Z
+UID:70d6ab2628088b6387f4e85d1159ae42@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF CZECHIA\nOspite: Gar
+ a\nCircuito/Arena: CREDITAS Autodrom Brno\nGiornata/Round: Round 12\nFase:
+  MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:CREDITAS Autodrom Brno
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF GREAT BRITAIN
+DTSTART:20270815T130000Z
+DTEND:20270815T150000Z
+DTSTAMP:20270101T030321Z
+UID:d0649ed144563993834581dbffa952f5@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF GREAT BRITAIN\nOspit
+ e: Gara\nCircuito/Arena: Silverstone Circuit\nGiornata/Round: Round 13\nFa
+ se: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Silverstone Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF AUSTRIA
+DTSTART:20270829T130000Z
+DTEND:20270829T150000Z
+DTSTAMP:20270101T030321Z
+UID:ad5c8e5b302a018b802aac1a47ab29fe@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF AUSTRIA\nOspite: Gar
+ a\nCircuito/Arena: Red Bull Ring - Spielberg\nGiornata/Round: Round 14\nFa
+ se: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Red Bull Ring - Spielberg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF SAN MARINO AND THE RIMINI RIVIERA
+DTSTART:20270912T130000Z
+DTEND:20270912T150000Z
+DTSTAMP:20270101T030321Z
+UID:882e97ef6ea630416a049d6f7b8e6a31@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF SAN MARINO AND THE R
+ IMINI RIVIERA\nOspite: Gara\nCircuito/Arena: Misano World Circuit Marco Si
+ moncelli\nGiornata/Round: Round 15\nFase: MotoGP\, Moto2\, Moto3\nStato: s
+ cheduled
+LOCATION:Misano World Circuit Marco Simoncelli
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF ARAGON
+DTSTART:20270919T130000Z
+DTEND:20270919T150000Z
+DTSTAMP:20270101T030321Z
+UID:998a41a9a4b3aa33f4fb062f21ee7de7@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF ARAGON\nOspite: Gara
+ \nCircuito/Arena: MotorLand Aragón\nGiornata/Round: Round 16\nFase: MotoG
+ P\, Moto2\, Moto3\nStato: scheduled
+LOCATION:MotorLand Aragón
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF PORTUGAL
+DTSTART:20271003T130000Z
+DTEND:20271003T150000Z
+DTSTAMP:20270101T030321Z
+UID:819950d88eaee9ad24f50e35c34c0ac0@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF PORTUGAL\nOspite: Ga
+ ra\nCircuito/Arena: Autódromo Internacional do Algarve\nGiornata/Round: R
+ ound 17\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
 LOCATION:Autódromo Internacional do Algarve
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#CC0000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍 MOTUL GRAND PRIX OF VALENCIA
-DTSTART:20261129T130000Z
-DTEND:20261129T150000Z
-DTSTAMP:20261229T204106Z
-UID:eafc5c2ed4ed1f94395c7bd19470ca67@basketball-calendar.github.io
+SUMMARY:🏍 GRAND PRIX OF JAPAN
+DTSTART:20271017T130000Z
+DTEND:20271017T150000Z
+DTSTAMP:20270101T030321Z
+UID:ef92ae22eed124b3858c7715c7d458b0@basketball-calendar.github.io
 COLOR:#CC0000
-DESCRIPTION:Competizione: MotoGP\nCasa: MOTUL GRAND PRIX OF VALENCIA\nOspi
- te: Gara\nCircuito/Arena: Circuit Ricardo Tormo\nGiornata/Round: Round 22\
- nFase: MotoGP\, Moto2\, Moto3\nStato: finished
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF JAPAN\nOspite: Gara\
+ nCircuito/Arena: Mobility Resort Motegi\nGiornata/Round: Round 18\nFase: M
+ otoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Mobility Resort Motegi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF MALAYSIA
+DTSTART:20271024T130000Z
+DTEND:20271024T150000Z
+DTSTAMP:20270101T030321Z
+UID:f34cf5064616a705ef865101c35f7f15@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF MALAYSIA\nOspite: Ga
+ ra\nCircuito/Arena: Petronas Sepang International Circuit\nGiornata/Round:
+  Round 19\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Petronas Sepang International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF INDONESIA
+DTSTART:20271031T130000Z
+DTEND:20271031T150000Z
+DTSTAMP:20270101T030321Z
+UID:a0c24a9a8c9068de7025b1b7ed751b62@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF INDONESIA\nOspite: G
+ ara\nCircuito/Arena: Pertamina Mandalika International Circuit\nGiornata/R
+ ound: Round 20\nFase: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Pertamina Mandalika International Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF AUSTRALIA
+DTSTART:20271114T130000Z
+DTEND:20271114T150000Z
+DTSTAMP:20270101T030321Z
+UID:6ebf722e8db3e3ed7c34321e60bb180c@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF AUSTRALIA\nOspite: G
+ ara\nCircuito/Arena: Adelaide Street Circuit\nGiornata/Round: Round 21\nFa
+ se: MotoGP\, Moto2\, Moto3\nStato: scheduled
+LOCATION:Adelaide Street Circuit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-APPLE-CALENDAR-COLOR:#CC0000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏍 GRAND PRIX OF VALENCIA
+DTSTART:20271128T130000Z
+DTEND:20271128T150000Z
+DTSTAMP:20270101T030321Z
+UID:f55c96e577884f18bbd89f41cd607db8@basketball-calendar.github.io
+COLOR:#CC0000
+DESCRIPTION:Competizione: MotoGP\nCasa: GRAND PRIX OF VALENCIA\nOspite: Ga
+ ra\nCircuito/Arena: Circuit Ricardo Tormo\nGiornata/Round: Round 22\nFase:
+  MotoGP\, Moto2\, Moto3\nStato: scheduled
 LOCATION:Circuit Ricardo Tormo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

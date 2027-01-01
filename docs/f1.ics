@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//Basketball Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:Calendario Formula 1 2026: tutte le sessioni (FP1\, FP2\, FP3
+X-WR-CALDESC:Calendario Formula 1 2027: tutte le sessioni (FP1\, FP2\, FP3
  \, Qualifiche\, Gara)
-X-WR-CALNAME:Formula 1 2026
+X-WR-CALNAME:Formula 1 2027
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:UTC
