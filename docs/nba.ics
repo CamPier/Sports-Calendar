@@ -762,45 +762,48 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Los Angeles Lakers @ New Orleans Pelicans
+SUMMARY:🏀 Los Angeles Lakers @ New Orleans Pelicans (116-111)
 DTSTART:20270101T010000Z
 DTEND:20270101T033000Z
-DTSTAMP:20270101T030300Z
+DTSTAMP:20270101T132914Z
 UID:c08b5dde8e697cb0bd0f1f95c94aff63@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: New Orleans Pelicans\nOspite: Los Ang
- eles Lakers\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nSt
- ato: live
+ eles Lakers\nCircuito/Arena: Smoothie King Center\nCittà: New Orleans\nRi
+ sultato: New Orleans Pelicans 111 - 116 Los Angeles Lakers\nStato: finishe
+ d
 LOCATION:Smoothie King Center\, New Orleans
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Miami Heat @ Oklahoma City Thunder
+SUMMARY:🏀 Miami Heat @ Oklahoma City Thunder (109-114)
 DTSTART:20270101T010000Z
 DTEND:20270101T033000Z
-DTSTAMP:20270101T030300Z
+DTSTAMP:20270101T132914Z
 UID:cdc04909fe1a9d9a69c94053b2a028a2@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Oklahoma City Thunder\nOspite: Miami 
- Heat\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nStato: live
+ Heat\nCircuito/Arena: Paycom Center\nCittà: Oklahoma City\nRisultato: Okl
+ ahoma City Thunder 114 - 109 Miami Heat\nStato: finished
 LOCATION:Paycom Center\, Oklahoma City
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 New York Knicks @ Phoenix Suns
+SUMMARY:🏀 New York Knicks @ Phoenix Suns (102-121)
 DTSTART:20270101T020000Z
 DTEND:20270101T043000Z
-DTSTAMP:20270101T030300Z
+DTSTAMP:20270101T132914Z
 UID:741a527518c1cdf78922f21552cadea6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Phoenix Suns\nOspite: New York Knicks
- \nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nStato: live
+ \nCircuito/Arena: Mortgage Matchup Center\nCittà: Phoenix\nRisultato: Pho
+ enix Suns 121 - 102 New York Knicks\nStato: finished
 LOCATION:Mortgage Matchup Center\, Phoenix
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
