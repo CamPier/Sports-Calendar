@@ -778,73 +778,77 @@ TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Orlando Magic @ Detroit Pistons
+SUMMARY:🏀 Orlando Magic @ Detroit Pistons (104-119)
 DTSTART:20270102T003000Z
 DTEND:20270102T030000Z
-DTSTAMP:20270102T025005Z
+DTSTAMP:20270102T120028Z
 UID:414073b23bea3c7ee60eeefc7d003fef@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Detroit Pistons\nOspite: Orlando Magi
- c\nCircuito/Arena: Little Caesars Arena\nCittà: Detroit\nStato: live
+ c\nCircuito/Arena: Little Caesars Arena\nCittà: Detroit\nRisultato: Detro
+ it Pistons 119 - 104 Orlando Magic\nStato: finished
 LOCATION:Little Caesars Arena\, Detroit
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 LA Clippers @ Toronto Raptors
+SUMMARY:🏀 LA Clippers @ Toronto Raptors (95-130)
 DTSTART:20270102T003000Z
 DTEND:20270102T030000Z
-DTSTAMP:20270102T025005Z
+DTSTAMP:20270102T120028Z
 UID:d832a5e97cd4b592d7d5abb0d8deccf4@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Toronto Raptors\nOspite: LA Clippers\
- nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nStato: live
+ nCircuito/Arena: Scotiabank Arena\nCittà: Toronto\nRisultato: Toronto Rap
+ tors 130 - 95 LA Clippers\nStato: finished
 LOCATION:Scotiabank Arena\, Toronto
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Philadelphia 76ers @ Milwaukee Bucks
+SUMMARY:🏀 Philadelphia 76ers @ Milwaukee Bucks (113-101)
 DTSTART:20270102T010000Z
 DTEND:20270102T033000Z
-DTSTAMP:20270102T025005Z
+DTSTAMP:20270102T120028Z
 UID:8360ef166a100706c5d18ec6f0ce10b0@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Milwaukee Bucks\nOspite: Philadelphia
-  76ers\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nStato: live
+  76ers\nCircuito/Arena: Fiserv Forum\nCittà: Milwaukee\nRisultato: Milwau
+ kee Bucks 101 - 113 Philadelphia 76ers\nStato: finished
 LOCATION:Fiserv Forum\, Milwaukee
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Dallas Mavericks @ Houston Rockets
+SUMMARY:🏀 Dallas Mavericks @ Houston Rockets (114-104)
 DTSTART:20270102T013000Z
 DTEND:20270102T040000Z
-DTSTAMP:20270102T025005Z
+DTSTAMP:20270102T120028Z
 UID:bed5133072882d9a2fd9db574b5e0ac6@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Houston Rockets\nOspite: Dallas Maver
- icks\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nStato: liv
- e
+ icks\nCircuito/Arena: Toyota Center (Houston)\nCittà: Houston\nRisultato:
+  Houston Rockets 104 - 114 Dallas Mavericks\nStato: finished
 LOCATION:Toyota Center (Houston)\, Houston
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏀 Boston Celtics @ Utah Jazz
+SUMMARY:🏀 Boston Celtics @ Utah Jazz (121-107)
 DTSTART:20270102T023000Z
 DTEND:20270102T050000Z
-DTSTAMP:20270102T025005Z
+DTSTAMP:20270102T120028Z
 UID:e2265c236cc39cefd87cf7dcdc11e1fa@basketball-calendar.github.io
 COLOR:#C9082A
 DESCRIPTION:Competizione: NBA\nCasa: Utah Jazz\nOspite: Boston Celtics\nCi
- rcuito/Arena: Delta Center\nCittà: Salt Lake City\nStato: live
+ rcuito/Arena: Delta Center\nCittà: Salt Lake City\nRisultato: Utah Jazz 1
+ 07 - 121 Boston Celtics\nStato: finished
 LOCATION:Delta Center\, Salt Lake City
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#C9082A
 END:VEVENT

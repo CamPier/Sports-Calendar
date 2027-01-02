@@ -2408,13 +2408,13 @@ BEGIN:VEVENT
 SUMMARY:⚽ Genoa @ Cagliari
 DTSTART:20270102T113000Z
 DTEND:20270102T140000Z
-DTSTAMP:20261002T195642Z
+DTSTAMP:20270102T120041Z
 UID:b809d68c14bcc0ef444a06b77cc8d7c2@basketball-calendar.github.io
 COLOR:#1A56DB
 DESCRIPTION:Competizione: Serie A\nCasa: Cagliari\nOspite: Genoa\nCircuito
- /Arena: Unipol Domus\nCittà: Cagliari\nStato: scheduled
+ /Arena: Unipol Domus\nCittà: Cagliari\nStato: live
 LOCATION:Unipol Domus\, Cagliari
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 X-APPLE-CALENDAR-COLOR:#1A56DB
 END:VEVENT
